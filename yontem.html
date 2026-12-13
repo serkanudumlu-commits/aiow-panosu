@@ -1,0 +1,34 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500&display=swap"><link rel="stylesheet" href="style.css"><meta property="og:title" content="Yöntem ve Sınırlar · AI of Wall Street"><meta property="og:description" content="Verinin kaynağı, etiketler, hesap yöntemleri ve bu panonun ölçemedikleri."><meta property="og:type" content="website"><meta property="og:locale" content="tr_TR"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#0b5cab"><title>Yöntem ve Sınırlar · AI of Wall Street</title><meta name="description" content="Verinin kaynağı, etiketler, hesap yöntemleri ve bu panonun ölçemedikleri."></head>
+<body data-page="yontem"><div class="wrap">
+<nav><b>AI of Wall Street</b><a href="index.html">Tasfiye Takip</a><a href="zaman.html">Zaman Çizelgesi</a><a href="akis.html">Akış Günlüğü</a><a href="yontem.html" aria-current="page">Yöntem</a></nav>
+<header><h1>Yöntem ve Sınırlar</h1><p class="mut">Bu pano, önce kanıt ilkesiyle çalışır: gözlenen veriyi, hesaplanan veriyi ve bilinmeyeni birbirinden ayırır.</p></header>
+<section class="card note"><p><b>Bilgilendirme amaçlıdır.</b> Bu sayfalar yatırım tavsiyesi, tahmin veya hukuki görüş değildir. Hiçbir fon için al/sat/bekle önerisi yoktur.</p></section>
+<section><h2>Veri kaynakları</h2><div class="card"><ul>
+<li><b>TEFAS</b> (tefas.gov.tr): günlük fiyat, pay sayısı, yatırımcı sayısı ve portföy büyüklüğü. Kullanılan uç nokta belgelenmiş bir API değildir; veri gecikebilir, eksik gelebilir.</li>
+<li><b>SPK bültenleri</b> (2026/60, 2026/61, 2026/62) ve SPK duyuruları: tasfiye kararı, fon listesi, süre uzatması. 131. fon (Tera Hisse Senedi (TL) Fonu) güncellenen listeden alındı; bu fon 2026/60 listesinde yok ve kaynağı ikincildir.</li>
+<li><b>KAP ve TEFAS fon sayfaları</b>: KSA kodunun fon unvanı doğrulaması.</li>
+<li><b>İkincil kaynaklar</b> (haber siteleri, hukuk bürosu yazıları): yalnızca ödeme tarihleri ve basın aktarımları için; sayfada "ikincil kaynak" diye işaretlenir.</li></ul></div></section>
+<section><h2>Kanıt etiketleri</h2><div class="card tw"><table><thead><tr><th>Etiket</th><th>Anlamı</th></tr></thead><tbody>
+<tr><td>OBSERVED</td><td>Kaynakta doğrudan görülen değer (fiyat, pay sayısı, yatırımcı sayısı, SPK listesi).</td></tr>
+<tr><td>DERIVED</td><td>Gözlenen değerlerden hesaplanan değer. Örn. akış = pay farkı × fiyat. Doğrulanmış nakit akışı değildir.</td></tr>
+<tr><td>ESTIMATE / SCENARIO</td><td>Bu panoda kullanılmaz; tahmin ve senaryo üretilmez.</td></tr></tbody></table></div></section>
+<section><h2>Temel kurallar</h2><div class="card"><ul>
+<li><b>Eksik veri sıfır değildir.</b> Veri olmayan günler çizilmez, eksenden atlanır (ör. 6 Şubat–9 Mart 2026 ve Mayıs sonu).</li>
+<li><b>Sıfır satırlar</b> (fiyat, pay ve büyüklük 0) gerçek değer sayılmaz, hesaplardan çıkarılır. Tek başına tasfiye kanıtı da değildir; tasfiye durumu SPK listesinden gelir.</li>
+<li><b>Eşleşme düzeyleri:</b> BİREBİR (SPK adı = TEFAS unvanı), KAP/TEFAS ADI (yalnızca "(TL)" eki farkı, unvan sayfaları kontrol edildi), OLASI (elle doğrulanmalı).</li>
+<li><b>Kapsam:</b> SPK listesi 131 fon, TEFAS'ta bulunan 129. İki fon (biri özel fon olabilir) TEFAS yatırım fonu listesinde yok.</li></ul></div></section>
+<section><h2>Hesap yöntemleri</h2><div class="card"><ul>
+<li><b>Büyüklük ayrıştırması:</b> toplam değişim = fiyat etkisi [(bitiş fiyatı − başlangıç fiyatı) × başlangıç payı] + pay değişimi [(pay farkı) × bitiş fiyatı] + TEFAS'ta sıfıra düşüp toplamdan çıkan fon büyüklüğü.</li>
+<li><b>En sert düşüş:</b> pencere içindeki tepeden dibe en büyük fiyat kaybı (19.07–16.09.2026).</li>
+<li><b>Karar sonrası NAV çöküşü:</b> bir fonun fiyatı önceki geçerli güne göre tek günde %50'den fazla düşmüşse sayılır.</li>
+<li><b>Olay örtüşmesi:</b> çöküş gününden önceki 3 gün içinde bilinen bir olay var mı; sonuç, olayların tüm işlem günlerine oranıyla karşılaştırılır (rastlantı düzeyi).</li></ul></div></section>
+<section><h2>Bu pano neyi ölçemez</h2><div class="card"><ul>
+<li><b>Nedenleri.</b> Fiyatın neden düştüğü (değerleme, işlem, satış baskısı), kimin çıktığı veya girdiği bu veriden bilinmez.</li>
+<li><b>Gerçek nakit akışı.</b> Pay farkı × fiyat bir türetilmiş tahmindir.</li>
+<li><b>22 Eylül 2026 sonrası pay ve yatırımcı hareketi.</b> Bu tarihten sonra TEFAS'ta pay ve yatırımcı sayısı gün gün neredeyse hiç değişmiyor (fonların %99'unda aynı), fiyat ise güncelleniyor. Bu yüzden o dönemde büyüklük değişimi neredeyse tamamen fiyat etkisidir.</li>
+<li><b>NAV ile piyasa fiyatı farkı.</b> TEFAS'ın borsa bülten fiyatı alanı bu fonlar için boş.</li>
+<li><b>Veri boşlukları.</b> 5 Şubat – 9 Mart 2026 arasında TEFAS bu verileri döndürmüyor; bu aralıktaki değişimler tek bir sıçrama gibi görünür, günlük okunmamalıdır. 26 Mayıs – 1 Haziran arası Kurban Bayramı tatilidir, eksik veri değildir. Eksik gün sıfır sayılmaz.</li>
+<li><b>Aynı yatırımcının birden çok fonu.</b> Fon bazlı yatırımcı toplamı tekil yatırımcı sayısı değildir (SPK/MKK'ya göre tekil: 455.758).</li></ul></div></section>
+<section><h2>Güncelleme</h2><div class="card"><p>Veri her iş günü otomatik toplanır, testler geçerse yayınlanır. Her sayfanın altında veri günü yazar. Bir sayı kaynağıyla çelişiyorsa kaynak esastır.</p></div></section>
+<footer>Kaynak: TEFAS, SPK, KAP. Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir.</footer>
+</div></body></html>

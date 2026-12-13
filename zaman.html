@@ -1,0 +1,191 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500&display=swap"><link rel="stylesheet" href="style.css"><meta property="og:title" content="Dondurulma Zaman Çizelgesi · AI of Wall Street"><meta property="og:description" content="Tasfiye listesindeki fonların TEFAS verisinde sıfıra düştüğü günler ve o güne kadar yatırımcı ile büyüklük seyri."><meta property="og:type" content="website"><meta property="og:locale" content="tr_TR"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#0b5cab"><title>Dondurulma Zaman Çizelgesi · AI of Wall Street</title><meta name="description" content="Tasfiye listesindeki fonların TEFAS verisinde sıfıra düştüğü günler ve o güne kadar yatırımcı ile büyüklük seyri."></head>
+<body><div class="wrap">
+<nav><b>AI of Wall Street</b><a href="index.html">Tasfiye Takip</a><a href="zaman.html" aria-current="page">Zaman Çizelgesi</a><a href="akis.html">Akış Günlüğü</a><a href="yontem.html">Yöntem</a></nav>
+<header><h1>Dondurulma Zaman Çizelgesi</h1><p id="cumle" class="mut">—</p></header>
+<p id="err" class="card bad" hidden></p>
+<section class="card note"><p><b>Nasıl okunur.</b> "Sıfır" TEFAS'ın fiyat, pay ve büyüklük alanlarını 0 döndürmesidir. Bu, fonun tasfiye durumunu tek başına kanıtlamaz; durum SPK listesinden gelir. Dikey çizgi 17.09.2026 SPK karar tarihidir. Sıfır satırlar grafiklerde veri olarak çizilmez, boşluk bırakılır.</p></section>
+<section><h2>Günlük veri veren fon sayısı</h2><div class="card"><div id="g1"></div><p class="mut">TEFAS'ın o gün sıfır olmayan değer döndürdüğü tasfiye fonu sayısı (toplam <span id="g1n">—</span>).</p></div></section>
+<section id="sifir"><h2>Sıfıra düşen fonlar</h2><div class="card tw"><table><thead><tr><th>Kod</th><th>Şirket</th><th>Son geçerli gün</th><th>İlk sıfır gün</th><th class="n">Son geçerli büyüklük (TL)</th><th class="n">Yatırımcı</th><th class="n">Karar gününe göre</th></tr></thead><tbody id="tb"></tbody></table></div></section>
+<section><h2>Şirket toplam büyüklüğü</h2><label for="sirsec" class="mut">Şirket seç</label><br><select id="sirsec" style="padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg);font:inherit;max-width:100%"></select>
+<div class="card" style="margin-top:8px"><div id="g5"></div><p class="mut" id="g5n"></p><p class="mut">O günkü geçerli satırların toplamı (TL). Sıfıra düşen fon o günden sonra toplamdan çıkar; bu yüzden düşüş her zaman fonlardan para çıkışı anlamına gelmez. Veri olmayan günler (6 Şubat–9 Mart arası) eksenden atlanır; grafikte gri bant olarak işaretlenir ve çizgi orada kopar.</p></div></section>
+<section id="sert"><h2>Karar öncesi en sert fiyat düşüşleri</h2>
+<p class="mut" id="sertc" style="margin-bottom:8px">—</p>
+<label class="mut"><input type="checkbox" id="sy" checked> Sadece hisse senedi yoğun fonlar</label>
+<div class="card tw" style="margin-top:8px"><table><thead><tr><th>Kod</th><th>Şirket</th><th>Tepe</th><th>Dip</th><th class="n">Düşüş</th><th class="n">Süre</th><th>Seyir</th></tr></thead><tbody id="stb"></tbody></table></div>
+<p class="mut"><span id="ssay"></span> Pencere 19.07–16.09.2026 (karar gününden önceki 60 gün). Düşüş, pencere içindeki en büyük tepeden dibe fiyat değişimidir. Sıfır satırlar hesaba girmez. Fiyat düşüşünün nedeni (değerleme, işlem, satış baskısı) bu veriden bilinmez.</p></section>
+<section id="dalga"><h2>Karardan sonra toplu NAV çöküşleri</h2>
+<p class="mut" id="dc" style="margin-bottom:4px">—</p><p class="mut" id="dc2" style="margin-bottom:8px"></p>
+<div class="card tw"><table><thead><tr><th>Gün</th><th class="n">Fon</th><th>Şirketler</th><th class="n">Önceki büyüklük (TL)</th><th class="n">Sonraki büyüklük (TL)</th><th>En büyük fon</th><th>Önceki 1–3 günde açıklanan olay</th></tr></thead><tbody id="dtb"></tbody></table></div>
+<p class="mut">Bir fonun bir önceki geçerli güne göre fiyatı tek günde %50'den fazla düşmüşse sayılır. Büyüklük, o fonların önceki ve sonraki günkü toplamıdır. Olay sütunu zamanlama örtüşmesini gösterir, neden-sonuç kanıtı değildir. Ödeme tarihleri çoğunlukla ikincil bir hukuk bürosu sayfasından alındı; resmî SPK sayfaları bu tarihleri fon bazında vermiyor.</p></section>
+<section id="once"><h2>Önce fiyat mı düştü, pay mı azaldı?</h2>
+<p class="mut" id="oc" style="margin-bottom:8px">—</p>
+<div class="card tw"><table><thead><tr><th>Grup (tüm tasfiye fonları)</th><th class="n">Fon</th><th class="n">Fiyat %10 düştü</th><th class="n">Pay %10 azaldı</th><th class="n">İkisi de</th><th class="n">Pay önce</th><th class="n">Pay sonra</th><th class="n">Medyan fark (gün)</th></tr></thead><tbody id="otb"></tbody></table></div>
+<p class="mut">Fiyat eşiği: günlük fiyatın o ana kadarki tepenin %10 altına ilk indiği gün. Pay eşiği: pay sayısının kendi tepesinin %10 altına ilk indiği gün. Pencere 19.07–16.09.2026. "Pay sonra" pay azalmasının fiyat düşüşünden sonra başladığını gösterir. Gözlemdir; neden-sonuç göstermez. Borsa bülten fiyatı (borsaBultenFiyat) TEFAS'ın bu fonlar için döndürdüğü verilerde tüm satırlarda boş, bu yüzden NAV ile piyasa fiyatı karşılaştırması yapılamadı.</p></section>
+<section id="uyari"><h2>Fiyat düşüşünden önce pay ve yatırımcı hareketi</h2>
+<p class="mut" id="uc" style="margin-bottom:8px">—</p>
+<div class="card tw"><table><thead><tr><th>Grup (hisse yoğun fonlar)</th><th class="n">Fon</th><th class="n">Tepeden önce pay ↓ %5+</th><th class="n">Tepeden önce yatırımcı ↓ %5+</th><th class="n">Düşüş sırasında pay ↓ %5+</th><th class="n">Düşüş sırasında yatırımcı ↓ %5+</th></tr></thead><tbody id="utb"></tbody></table></div>
+<h2 style="margin-top:16px">En sert 15 fonun ayrıntısı</h2>
+<div class="card tw"><table><thead><tr><th>Kod</th><th>Şirket</th><th class="n">Düşüş</th><th>Tepe günü</th><th class="n">Tepeden önce pay</th><th class="n">Tepeden önce yatırımcı</th><th class="n">Düşüşte pay</th><th class="n">Düşüşte yatırımcı</th></tr></thead><tbody id="udt"></tbody></table></div>
+<p class="mut">"Tepeden önce" = fiyat tepesinden önceki 10 işlem günü. "Düşüşte" = tepeden dibe. Bu geriye dönük bir gözlemdir, tahmin değildir ve bir uyarı sinyali olduğunu kanıtlamaz. Küçük fonlarda (10-50 yatırımcı) tek kişilik hareket yüzdeyi büyütür. Tepe günü pencerenin ilk günüyse (19.07) düşüş daha önce başlamış olabilir.</p></section>
+<section id="yat"><h2>Şirket fonlarında yatırımcı sayısı</h2>
+<h3 style="margin:16px 0 8px">Yatırımcı sayısı 2 katına çıkan fonlar (tüm tasfiye fonları)</h3>
+<p class="mut" id="ytc" style="margin-bottom:8px">—</p>
+<div class="card tw"><table><thead><tr><th>Kod</th><th>Şirket</th><th class="n">31.07</th><th class="n">16.09</th><th class="n">Kat</th><th>%25 artışın ilk günü</th><th class="n">16.09 büyüklük (TL)</th></tr></thead><tbody id="ytt"></tbody></table></div>
+<label for="ysir" class="mut">Şirket seç</label><br><select id="ysir" style="padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg);font:inherit;max-width:100%"></select>
+<p class="mut" id="yc" style="margin:8px 0">—</p>
+<div class="card tw"><table><thead><tr><th>Kod</th><th class="n">31.07</th><th class="n">14.08</th><th class="n">31.08</th><th class="n">14.09</th><th class="n">16.09</th><th class="n">31.07 → 16.09</th></tr></thead><tbody id="ytb"></tbody></table></div>
+<label for="yfon" class="mut" style="margin-top:12px;display:block">Fon seç (günlük yatırımcı değişimi, 01.08–24.09.2026)</label><select id="yfon" style="padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg);font:inherit;max-width:100%"></select>
+<div class="card" style="margin-top:8px"><b>Yatırımcı sayısı</b><div id="yg1"></div><b>Fiyat</b><div id="yg2"></div><b>Pay sayısı</b><div id="yg3"></div><p class="mut">Seçili fon, 31.07–24.09.2026. Üç grafik aynı tarih ekseninde. Dikey çizgi 17.09 SPK karar günü. Pay sayısı × fiyat = büyüklük; pay değişimi türetilmiş akıştır, nakit çıkışı kanıtı değildir.</p></div>
+<div class="card tw" style="margin-top:8px"><table><thead><tr><th>Tarih</th><th class="n">Yatırımcı</th><th class="n">Günlük değişim</th><th class="n">Büyüklük (TL)</th><th class="n">Fiyat</th></tr></thead><tbody id="yd"></tbody></table></div>
+<p class="mut" id="yfz">—</p><p class="mut">Yatırımcı sayısı TEFAS'ın kisiSayisi alanıdır (gözlem). Günlük değişim ardışık iki geçerli gün arasındaki farktır; net giriş ile çıkışı ayırmaz ve fonlar arası geçişi göstermez. Bir fondaki artışın nedeni (yönlendirme, kampanya, fonlar arası geçiş vb.) bu veriden bilinmez. Aynı kişi birden fazla fonda sayılabilir, bu yüzden fon toplamları şirketin tekil yatırımcı sayısı değildir.</p></section>
+<section id="ayr"><h2>Büyüklük değişiminin ayrıştırması</h2>
+<p class="mut" style="margin-bottom:8px">Şirket toplamındaki değişim üç parçaya bölünür: fiyat etkisi, pay sayısı değişimi (türetilmiş akış) ve TEFAS'ta sıfıra düşüp toplamdan çıkan fonlar.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:8px">
+<label class="mut">Şirket<br><select id="asir" style="padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg);font:inherit"></select></label>
+<label class="mut">Başlangıç<br><select id="aa" style="padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg);font:inherit"></select></label>
+<label class="mut">Bitiş<br><select id="ab" style="padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg);font:inherit"></select></label></div>
+<p class="card note" id="afz" hidden></p>
+<div class="kpis" id="ak"></div>
+<div class="card tw" style="margin-top:12px"><table><thead><tr><th>Kod</th><th class="n">Başlangıç (TL)</th><th class="n">Fiyat etkisi</th><th class="n">Pay değişimi</th><th class="n">Sıfıra düşen</th><th class="n">Toplam değişim</th></tr></thead><tbody id="atb"></tbody></table></div>
+<p class="mut">Fiyat etkisi = (bitiş fiyatı − başlangıç fiyatı) × başlangıç payı. Pay değişimi = (pay farkı) × bitiş fiyatı; bu TÜRETİLMİŞ bir akış tahminidir, doğrulanmış nakit çıkışı değildir. Sıfıra düşen = bitiş gününde TEFAS'ta geçersiz satır döndüren fonun son geçerli büyüklüğü. Nedenler (fiyat neden düştü, kim çıktı) bu veriden bilinmez.</p></section>
+<section><h2>Fon ayrıntısı</h2><label for="sec" class="mut">Fon seç</label><br><select id="sec" style="padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg);font:inherit;max-width:100%"></select>
+<div class="card" style="margin-top:8px"><b>Portföy büyüklüğü (TL)</b><div id="g2"></div><b>Yatırımcı sayısı</b><div id="g3"></div><b>Fiyat</b><div id="g4"></div></div></section>
+<footer>Kaynak: TEFAS (Kasım 2025 – Aralık 2026, eksik aylar var). Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir.</footer>
+</div>
+<script>
+const nf=new Intl.NumberFormat('tr-TR'),$=s=>document.querySelector(s);
+const short=v=>{const a=Math.abs(v),g=v<0?'-':'';return g+(a>=1e9?(a/1e9).toFixed(1).replace('.',',')+' mlr':a>=1e6?(a/1e6).toFixed(1).replace('.',',')+' mn':nf.format(Math.round(a)))};
+const NS='http://www.w3.org/2000/svg';
+function chart(box,days,vals,karar,fmt,type){
+ box.replaceChildren();const W=Math.max(280,box.clientWidth||600),H=150,m={l:70,r:10,t:8,b:20};
+ const pts=vals.map((v,i)=>v==null?null:v),def=pts.filter(v=>v!=null);
+ const s=document.createElementNS(NS,'svg');s.setAttribute('width',W);s.setAttribute('height',H);s.setAttribute('role','img');
+ const mx=def.length?Math.max(...def):1,mn=type==='bar'?0:(def.length?Math.min(...def):0),sp=(mx-mn)||1;
+ const X=i=>m.l+i/(days.length-1)*(W-m.l-m.r),Y=v=>H-m.b-(v-mn)/sp*(H-m.t-m.b);
+ const add=(t,a,tx)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(tx!=null)e.textContent=tx;s.append(e);return e};
+ [0,.5,1].forEach(f=>{const v=mn+sp*f,y=Y(v);add('line',{x1:m.l,x2:W-m.r,y1:y,y2:y,stroke:'var(--line)'});add('text',{x:m.l-6,y:y+4,'text-anchor':'end',fill:'var(--mut)','font-size':11},fmt(v))});
+ [0,Math.floor(days.length/2),days.length-1].forEach(i=>add('text',{x:X(i),y:H-4,'text-anchor':i===0?'start':i===days.length-1?'end':'middle',fill:'var(--mut)','font-size':11},days[i].slice(2)));
+ const gaps=[];for(let i=1;i<days.length;i++){if((new Date(days[i])-new Date(days[i-1]))/864e5>10)gaps.push(i)}
+ gaps.forEach(i=>{const x1=X(i-1),x2=X(i);add('rect',{x:x1,y:m.t,width:Math.max(3,x2-x1),height:H-m.t-m.b,fill:'var(--mut)',opacity:.18}).append(Object.assign(document.createElementNS(NS,'title'),{textContent:'Veri yok: '+days[i-1]+' – '+days[i]}))});
+ const ki=days.indexOf(karar);if(ki>=0){add('line',{x1:X(ki),x2:X(ki),y1:m.t,y2:H-m.b,stroke:'var(--warn)','stroke-dasharray':'4 3'})}
+ if(type==='bar'){const bw=Math.max(2,(W-m.l-m.r)/days.length-1);pts.forEach((v,i)=>{if(v!=null)add('rect',{x:X(i)-bw/2,y:Y(v),width:bw,height:H-m.b-Y(v),fill:'var(--accent)'})})}
+ else{let d='';pts.forEach((v,i)=>{if(v==null){d+=' ';return}d+=(d.trim()===''||pts[i-1]==null||gaps.includes(i)?'M':'L')+X(i).toFixed(1)+','+Y(v).toFixed(1)});add('path',{d,fill:'none',stroke:'var(--accent)','stroke-width':2})}
+ s.setAttribute('aria-label',def.length?`Son değer ${fmt(def[def.length-1])}, en yüksek ${fmt(mx)}`:'Veri yok');box.append(s)}
+fetch('zaman.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(z=>{
+ const days=z.gunler,codes=Object.keys(z.fonlar),K=z.karar_tarihi;
+ const info=codes.map(c=>{const f=z.fonlar[c],v=f.s.filter(r=>r[5]),l=v[v.length-1],lastRow=f.s[f.s.length-1];
+  const zs=l?f.s.find(r=>r[0]>l[0]&&!r[5]):null;return{c,f,l,zero:zs&&lastRow&&!lastRow[5]?zs[0]:null,lastInv:lastRow&&lastRow[3]}});
+ const cnt=days.map(d=>codes.filter(c=>{const r=z.fonlar[c].s.find(r=>r[0]===d);return r&&r[5]}).length);
+ const fr=info.filter(x=>x.zero).sort((a,b)=>a.zero<b.zero?-1:1);
+ $('#cumle').textContent=`${codes.length} tasfiye fonundan ${fr.length}'i TEFAS'ta sıfıra düşmüş durumda; ilk sıfır gün ${fr[0]?fr[0].zero:'—'}, son ${fr.length?fr[fr.length-1].zero:'—'}.`;
+ const tb=$('#tb');fr.forEach(x=>{const tr=document.createElement('tr');const gun=Math.round((new Date(x.zero)-new Date(K))/864e5);
+  [x.c,x.f.sirket,x.l[0],x.zero,nf.format(Math.round(x.l[4])),nf.format(x.lastInv),(gun>=0?'+':'')+gun+' gün'].forEach((t,i)=>{const td=document.createElement('td');td.textContent=t;if(i>3)td.className='n';tr.append(td)});tb.append(tr)});
+ const sec=$('#sec');info.sort((a,b)=>(b.l?b.l[4]:0)-(a.l?a.l[4]:0)).forEach(x=>{const o=new Option(`${x.c} · ${x.f.sirket} · ${short(x.l?x.l[4]:0)} TL`,x.c);sec.add(o)});
+ function det(){const f=z.fonlar[sec.value],m={};f.s.forEach(r=>m[r[0]]=r);
+  const g=i=>days.map(d=>{const r=m[d];return r&&r[5]?r[i]:null});
+  chart($('#g2'),days,g(4),K,short,'line');chart($('#g3'),days,g(3),K,nf.format,'line');chart($('#g4'),days,g(1),K,v=>v.toLocaleString('tr-TR',{maximumFractionDigits:v>=100?0:v>=1?2:4}),'line')}
+ $('#g1n').textContent=codes.length;
+ function all(){chart($('#g1'),days,cnt,K,v=>String(Math.round(v)),'bar');det()}
+ const sirk=[...new Set(codes.map(c=>z.fonlar[c].sirket))];const ss=$('#sirsec');
+ sirk.map(n=>[n,codes.filter(c=>z.fonlar[c].sirket===n).length]).forEach(([n,k])=>ss.add(new Option(n+' ('+k+' fon)',n)));
+ const tot={};codes.forEach(c=>z.fonlar[c].s.forEach(r=>{if(r[5]){const k=z.fonlar[c].sirket+'|'+r[0];tot[k]=(tot[k]||0)+r[4]}}));
+ function sir(){chart($('#g5'),days,days.map(d=>tot[ss.value+'|'+d]??null),K,short,'line');
+  const ge=codes.filter(c=>z.fonlar[c].sirket===ss.value).map(c=>{const v=z.fonlar[c].s.filter(r=>r[5]);return v.length?{c,d:v[0][0],a:v[0][4],n:v.length}:null}).filter(x=>x&&x.d>days[0]).sort((a,b)=>a.d<b.d?-1:1);
+  $('#g5n').textContent=ge.length?'Veri kapsamı uyarısı: '+ge.map(x=>`${x.c} fonunun TEFAS'ta geçerli verisi ${x.d} tarihinde başlıyor (ilk gün ${short(x.a)} TL; toplam ${x.n} işlem günü)`).join('; ')+'. Bu tarihlerdeki yukarı sıçrama büyümeyi değil, fonun toplama o gün girmesini gösterebilir; önceki dönem için bu fonun verisi elimizde yok.':''}
+ ss.value='TERA';ss.onchange=sir;
+
+
+ function mdd(rows,a,b){const pts=rows.filter(r=>r[0]>=a&&r[0]<=b&&r[5]&&r[1]>0);if(pts.length<2)return null;let pk=pts[0],best=null;
+  for(let i=1;i<pts.length;i++){const r=pts[i];if(r[1]>pk[1])pk=r;const dd=r[1]/pk[1]-1;if(!best||dd<best.dd)best={dd,pk:pk[0],pp:pk[1],tr:r[0],tp:r[1]}}return best}
+ const WA='2026-07-19',WB='2026-09-16';
+ const sw=codes.map(c=>{const f=z.fonlar[c],m=mdd(f.s,WA,WB);return m?{c,f,m,yogun:(f.unvan||'').includes('YOĞUN'),sp:f.s.filter(r=>r[0]>=WA&&r[0]<=WB&&r[5]).map(r=>r[1])}:null}).filter(Boolean).sort((a,b)=>a.m.dd-b.m.dd);
+ function spk(v){const W=80,H=22,mn=Math.min(...v),mx=Math.max(...v),sp=(mx-mn)||1;const e=document.createElementNS(NS,'svg');e.setAttribute('width',W);e.setAttribute('height',H);e.setAttribute('role','img');e.setAttribute('aria-label','Fiyat seyri');
+  const pl=document.createElementNS(NS,'polyline');pl.setAttribute('points',v.map((y,i)=>(i/(v.length-1)*W).toFixed(1)+','+(H-2-(y-mn)/sp*(H-4)).toFixed(1)).join(' '));pl.setAttribute('fill','none');pl.setAttribute('stroke','var(--bad)');pl.setAttribute('stroke-width','1.5');e.append(pl);return e}
+ const px=v=>v.toLocaleString('tr-TR',{maximumFractionDigits:v>=100?0:v>=1?2:3});
+ function sert(){const only=$('#sy').checked,list=sw.filter(x=>!only||x.yogun),tb=$('#stb');tb.replaceChildren();
+  list.slice(0,40).forEach(x=>{const tr=document.createElement('tr'),days=Math.round((new Date(x.m.tr)-new Date(x.m.pk))/864e5);
+   [x.c,x.f.sirket,x.m.pk.slice(5)+' · '+px(x.m.pp),x.m.tr.slice(5)+' · '+px(x.m.tp),(x.m.dd*100).toFixed(1).replace('.',',')+'%',days+' gün'].forEach((t,i)=>{const td=document.createElement('td');td.textContent=t;if(i>3)td.className='n';if(i===4)td.className='n bad';tr.append(td)});
+   const td=document.createElement('td');if(x.sp.length>1)td.append(spk(x.sp));tr.append(td);tb.append(tr)});
+  const h50=list.filter(x=>x.m.dd<-.5).length,h20=list.filter(x=>x.m.dd<-.2).length;
+  $('#sertc').textContent=`${list.length} fon içinde ${h50} tanesi pencerede %50'den fazla, ${h20} tanesi %20'den fazla fiyat kaybetmiş görünüyor.`;
+  $('#ssay').textContent=list.length>40?`En sert 40 fon gösteriliyor (toplam ${list.length}).`:''}
+ $('#sy').onchange=sert;sert();
+
+ function pctc(a,b){return !a||b==null?null:b/a-1}
+ function prof(rows,a,b,lead){const v=rows.filter(r=>r[5]),m=mdd(v,a,b);if(!m)return null;const ip=v.findIndex(r=>r[0]===m.pk),it=v.findIndex(r=>r[0]===m.tr),il=ip-lead;if(il<0)return null;const pk=v[ip],tr=v[it],lo=v[il];
+  return{dd:m.dd,pk:m.pk,ps:pctc(lo[2],pk[2]),pi:pctc(lo[3],pk[3]),ds:pctc(pk[2],tr[2]),di:pctc(pk[3],tr[3])}}
+ const PR0=codes.filter(c=>(z.fonlar[c].unvan||'').includes('YOĞUN')).map(c=>({c,sh:z.fonlar[c].sirket,p:prof(z.fonlar[c].s,WA,WB,10)}));const PR=PR0.filter(x=>x.p);const PRX=PR0.filter(x=>!x.p).map(x=>x.c);
+ const fp=v=>v==null?'—':(v*100).toFixed(1).replace('.',',')+'%';
+ const grp=[['Düşüş %50\'den fazla',x=>x.p.dd<-.5],['Düşüş %20–50',x=>x.p.dd>=-.5&&x.p.dd<=-.2],['Düşüş %20\'den az',x=>x.p.dd>-.2]];
+ const utb=$('#utb');grp.forEach(([n,f])=>{const g=PR.filter(f),tr=document.createElement('tr');
+  const cnt=k=>{const k2=g.filter(x=>x.p[k]!=null&&x.p[k]<-.05).length;return k2+' ('+(g.length?(k2/g.length*100).toFixed(0):0)+'%)'};
+  [n,g.length,cnt('ps'),cnt('pi'),cnt('ds'),cnt('di')].forEach((t,i)=>{const td=document.createElement('td');td.textContent=t;if(i)td.className='n';tr.append(td)});utb.append(tr)});
+ const udt=$('#udt');PR.sort((a,b)=>a.p.dd-b.p.dd).slice(0,15).forEach(x=>{const tr=document.createElement('tr');
+  [x.c,x.sh,fp(x.p.dd),x.p.pk,fp(x.p.ps),fp(x.p.pi),fp(x.p.ds),fp(x.p.di)].forEach((t,i)=>{const td=document.createElement('td');td.textContent=t;if(i===2||i>3)td.className='n';tr.append(td)});udt.append(tr)});
+ {const A=PR.filter(grp[0][1]),C=PR.filter(grp[2][1]),r=(g,k)=>g.length?g.filter(x=>x.p[k]!=null&&x.p[k]<-.05).length/g.length:0;
+  $('#uc').textContent=(PRX.length?`Tepeden önce 10 işlem günlük geçmişi olmayan ${PRX.length} fon (${PRX.join(', ')}) bu karşılaştırmadan çıkarıldı. `:'')+`Tepeden önceki 10 işlem gününde payı %5'ten fazla azalan fon oranı: sert düşenlerde %${(r(A,'ps')*100).toFixed(0)}, az düşenlerde %${(r(C,'ps')*100).toFixed(0)}. Yatırımcı sayısında: %${(r(A,'pi')*100).toFixed(0)} ve %${(r(C,'pi')*100).toFixed(0)}.${Math.abs(r(A,'ps')-r(C,'ps'))<.1&&Math.abs(r(A,'pi')-r(C,'pi'))<.1?' İki grup arasındaki fark 10 puandan küçük: bu veride tepeden önceki pay ve yatırımcı hareketi sert düşen fonları düşmeyenlerden ayırmıyor.':' İki grup arasında 10 puandan büyük fark var; küçük örneklem nedeniyle dikkatle yorumlanmalı.'}`}
+
+ function ons(rows,a,b,col){let pk=null;for(const r of rows){if(!(r[0]>=a&&r[0]<=b&&r[5])||!(r[col]>0))continue;if(pk===null||r[col]>pk)pk=r[col];if(r[col]<=pk*.9)return r[0]}return null}
+ const OR=codes.map(c=>{const rows=z.fonlar[c].s,m=mdd(rows,WA,WB);return m?{dd:m.dd,po:ons(rows,WA,WB,1),so:ons(rows,WA,WB,2)}:null}).filter(Boolean);
+ const dd2=(a,b)=>Math.round((new Date(b)-new Date(a))/864e5);
+ const med=v=>{if(!v.length)return null;const q=v.slice().sort((x,y)=>x-y),h=q.length>>1;return q.length%2?q[h]:(q[h-1]+q[h])/2};
+ const otb=$('#otb');let allOnc=null;
+ [['Tümü',()=>true],['Düşüş %50\'den fazla',x=>x.dd<-.5],['Düşüş %30\'dan fazla',x=>x.dd<-.3],['Düşüş %5\'ten az',x=>x.dd>-.05]].forEach(([n,f],gi)=>{
+  const g=OR.filter(f),both=g.filter(x=>x.po&&x.so),df=both.map(x=>dd2(x.po,x.so)),tr=document.createElement('tr'),
+   o={n:g.length,po:g.filter(x=>x.po).length,so:g.filter(x=>x.so).length,b:both.length,pre:df.filter(d=>d<0).length,post:df.filter(d=>d>0).length,m:med(df)};
+  if(gi===2)allOnc=o;
+  [n,o.n,o.po,o.so,o.b,o.pre,o.post,o.m==null?'—':String(o.m).replace('.',',')].forEach((t,i)=>{const td=document.createElement('td');td.textContent=t;if(i)td.className='n';tr.append(td)});otb.append(tr)});
+ if(allOnc&&allOnc.b)$('#oc').textContent=`Fiyatı %30'dan fazla düşen ${allOnc.n} fondan ${allOnc.so} tanesinde pay da %10 azalmış; bunların ${allOnc.post} tanesinde pay azalması fiyat düşüşünden sonra başlamış (medyan ${allOnc.m} gün sonra), ${allOnc.pre} tanesinde önce.`;
+
+ {const W={};codes.forEach(c=>{const f=z.fonlar[c],v=f.s.filter(r=>r[5]);for(let i=1;i<v.length;i++){const a=v[i-1],b=v[i];if(b[0]>K&&a[1]>0&&b[1]/a[1]-1<-.5){const w=W[b[0]]||(W[b[0]]={n:0,o:0,s:0,co:new Set(),top:null});w.n++;w.o+=a[4];w.s+=b[4];w.co.add(f.sirket);if(!w.top||a[4]>w.top[1])w.top=[c,a[4]]}}});
+  const ds=Object.keys(W).sort(),tb=$('#dtb');
+  ds.forEach(d=>{const w=W[d],tr=document.createElement('tr');[d,w.n,[...w.co].join(', '),nf.format(Math.round(w.o)),nf.format(Math.round(w.s)),w.top[0]+' ('+short(w.top[1])+' TL)'].forEach((t,i)=>{const td=document.createElement('td');td.textContent=t;if(i===1||i===3||i===4)td.className='n';tr.append(td)});const tdo=document.createElement('td');tdo.className='u';tdo.id='o'+d;tr.append(tdo);tb.append(tr)});
+  fetch('olaylar.json').then(r=>r.json()).then(ol=>{let eslesen=0;ds.forEach(d=>{const t=document.getElementById('o'+d);const m=ol.filter(e=>{const g=Math.round((new Date(d)-new Date(e.tarih))/864e5);return g>=0&&g<=3});if(m.length){eslesen++;m.forEach(e=>{const a=document.createElement('a');a.href=e.url;a.textContent=e.tarih.slice(5)+': '+e.olay+(e.kaynak_turu==='ikincil'?' (ikincil kaynak)':'');a.style.display='block';t.append(a)})}else t.textContent='—'});const kap=d=>ol.some(e=>{const g=Math.round((new Date(d)-new Date(e.tarih))/864e5);return g>=0&&g<=3}),gs=days.filter(d=>d>K),kg=gs.filter(kap).length;$('#dc2').textContent=`${ds.length} çöküş gününün ${eslesen} tanesinde (%${Math.round(eslesen/ds.length*100)}) önceki 3 gün içinde bilinen bir olay var. Karardan sonraki tüm işlem günlerinin ise %${Math.round(kg/gs.length*100)}'inde var. Yani genel örtüşme rastlantı düzeyinde; tek tek güçlü eşleşmeler (ör. 9 Ekim'deki 17 fon, 8 Ekim'de ödeme yapılan 17 fon) ayrıca değerlendirilmeli.`}).catch(()=>{});
+  $('#dc').textContent=ds.length?`Karar gününden sonra ${ds.length} farklı günde fonlar tek günde fiyatın yarısından fazlasını kaybetmiş; toplam ${ds.reduce((a,d)=>a+W[d].n,0)} fon-gün.`:'Karardan sonra tek günde %50 üzeri düşüş yok.'}
+ function dFund(rows,a,b){const m={};rows.forEach(r=>m[r[0]]=r);const ra=m[a];if(!ra||!ra[5])return null;const rb=m[b];let end,drop=0;
+  if(rb&&rb[5])end=rb;else{const v=rows.filter(r=>r[0]>a&&r[0]<=b&&r[5]);end=v.length?v[v.length-1]:ra;drop=end[4]}
+  const price=(end[1]-ra[1])*ra[2],share=(end[2]-ra[2])*end[1];return{a:ra[4],price,share,zero:-drop,total:(rb&&rb[5]?rb[4]:0)-ra[4]}}
+ const as=$('#asir'),aa=$('#aa'),ab=$('#ab');
+ sirk.forEach(n=>as.add(new Option(n,n)));days.forEach(d=>{aa.add(new Option(d,d));ab.add(new Option(d,d))});
+ function peak(n){let b=null,bv=-1;days.forEach(d=>{if(d<=K){const v=tot[n+'|'+d]||0;if(v>bv){bv=v;b=d}}});return b}
+ function ayr(){const a=aa.value,b=ab.value,acc={a:0,price:0,share:0,zero:0,total:0},rows=[];
+  codes.filter(c=>z.fonlar[c].sirket===as.value).forEach(c=>{const d=dFund(z.fonlar[c].s,a,b);if(d){rows.push([c,d]);for(const k in acc)acc[k]+=d[k]}});
+  const afz=$('#afz'),FZ='2026-09-22';
+  if(b>FZ){afz.hidden=false;afz.textContent=a>FZ?`Uyarı: seçtiğin aralığın tamamı 22 Eylül sonrasında. Bu dönemde TEFAS'ta pay ve yatırımcı sayısı güncellenmiyor görünüyor (fonların %99'unda gün gün aynı), bu yüzden pay değişimi ≈ 0 çıkar ve büyüklük değişimi neredeyse tamamen fiyattan gelir. Gerçek giriş/çıkış bu veriyle ölçülemez.`:`Uyarı: aralığın 22 Eylül sonrasına denk gelen kısmında TEFAS'ta pay ve yatırımcı verisi donuk görünüyor. Pay değişimi (türetilmiş akış) bu kısım için güvenilmez; gerçek çıkış/giriş eksik ölçülmüş olabilir.`}else{afz.hidden=true;afz.textContent=''}
+  const ak=$('#ak');ak.replaceChildren();
+  if(a>=b){ak.textContent='Bitiş tarihi başlangıçtan sonra olmalı.';$('#atb').replaceChildren();return}
+  [['Başlangıç büyüklüğü',acc.a],['Fiyat etkisi',acc.price],['Pay değişimi (türetilmiş akış)',acc.share],['Sıfıra düşen fonlar',acc.zero],['Toplam değişim',acc.total]].forEach(([l,v])=>{const c=document.createElement('div');c.className='card';const bg=document.createElement('span');bg.className='big';bg.textContent=(v>0&&l!=='Başlangıç büyüklüğü'?'+':'')+short(v)+' TL';const lb=document.createElement('span');lb.className='lab';lb.textContent=l;c.append(bg,lb);ak.append(c)});
+  const tb=$('#atb');tb.replaceChildren();rows.sort((x,y)=>x[1].total-y[1].total).forEach(([c,d])=>{const tr=document.createElement('tr');[c,d.a,d.price,d.share,d.zero,d.total].forEach((v,i)=>{const td=document.createElement('td');td.textContent=i?short(v):v;if(i)td.className='n';tr.append(td)});tb.append(tr)})}
+ {const R=[];codes.forEach(c=>{const f=z.fonlar[c],v=f.s.filter(r=>r[5]),a=v.filter(r=>r[0]<='2026-07-31').pop(),b=v.filter(r=>r[0]<='2026-09-16').pop();if(!a||!b||!(a[3]>0))return;
+   const on=v.find(r=>r[0]>a[0]&&r[0]<=b[0]&&r[3]>=a[3]*1.25);R.push({c,sh:f.sirket,a:a[3],b:b[3],k:b[3]/a[3],on:on?on[0]:null,aum:b[4]})});
+  const D=R.filter(x=>x.k>=2).sort((x,y)=>(y.b-y.a)-(x.b-x.a)),net=R.reduce((t,x)=>t+x.b-x.a,0),top=D.reduce((t,x)=>t+x.b-x.a,0);
+  const tb=$('#ytt');D.forEach(x=>{const tr=document.createElement('tr');[x.c,x.sh,nf.format(x.a),nf.format(x.b),x.k.toFixed(1).replace('.',',')+'x',x.on||'—',nf.format(Math.round(x.aum))].forEach((t,i)=>{const td=document.createElement('td');td.textContent=t;if(i>1&&i!==5)td.className='n';tr.append(td)});tb.append(tr)});
+  const bs=[...new Set(D.map(x=>x.sh))];
+  $('#ytc').textContent=`31.07–16.09 arasında ${R.length} fonun ${D.length} tanesinde yatırımcı sayısı en az 2 katına çıkmış (${bs.join(', ')}). Bu fonlardaki toplam artış ${nf.format(top)} kişi; tüm fonlardaki net artış ${nf.format(net)} kişi (%${net>0?Math.round(top/net*100):0}). Bu artış şirketle ve fonla sınırlı görünüyor; nedeni bu veriden bilinmez.`}
+ {let pu=0,pt=0,qu=0,qt=0,xu=0,na=0,lc={};codes.forEach(c=>{const v=z.fonlar[c].s.filter(r=>r[5]),pre=v.filter(r=>r[0]>='2026-07-01'&&r[0]<=K);let ch=false;for(let i=1;i<pre.length;i++)if(pre[i][3]!==pre[i-1][3])ch=true;if(!ch)return;na++;
+   for(let i=1;i<pre.length;i++){pt++;if(pre[i][3]===pre[i-1][3])pu++}const po=v.filter(r=>r[0]>K);for(let i=1;i<po.length;i++){qt++;if(po[i][3]===po[i-1][3])qu++;if(po[i][2]===po[i-1][2])xu++}
+   let l=null;for(let i=1;i<v.length;i++)if(v[i][3]!==v[i-1][3])l=v[i][0];if(l)lc[l]=(lc[l]||0)+1});
+  const pr=(a,b)=>b?Math.round(a/b*100):0,ln=Object.keys(lc).filter(d=>d>=K&&d<='2026-09-23').reduce((t,d)=>t+lc[d],0);
+  $('#yfz').textContent=qt?`Güvenilirlik notu: karardan önce yatırımcı sayısı değişen ${na} fonda ardışık gün çiftlerinin %${pr(pu,pt)}'inde yatırımcı sayısı aynı; karardan sonra %${pr(qu,qt)}'inde aynı, pay sayısı da %${pr(xu,qt)}'inde aynı. ${na} fonun ${ln} tanesinde yatırımcı sayısı son kez 17–23 Eylül arasında değişmiş. Yani bu tarihten sonra TEFAS'ta yatırımcı ve pay sütunları güncellenmiyor görünüyor; büyüklük değişimi neredeyse tamamen fiyattan gelir ve gerçek çıkış/giriş bu veriyle ölçülemez.`:''}
+ const YD=['2026-07-31','2026-08-14','2026-08-31','2026-09-14','2026-09-16'],ysr=$('#ysir'),yf=$('#yfon');
+ sirk.forEach(n=>ysr.add(new Option(n,n)));ysr.value='TERA';
+ function yat(){const cs=codes.filter(c=>z.fonlar[c].sirket===ysr.value),tb=$('#ytb');tb.replaceChildren();
+  const rows=cs.map(c=>{const m={};z.fonlar[c].s.forEach(r=>{if(r[5])m[r[0]]=r[3]});const v=YD.map(d=>m[d]??null);return{c,v,d:v[0]!=null&&v[4]!=null?v[4]-v[0]:null}}).filter(x=>x.v.some(t=>t!=null)).sort((a,b)=>(b.d??-1e12)-(a.d??-1e12));
+  rows.forEach(x=>{const tr=document.createElement('tr');[x.c,...x.v.map(t=>t==null?'—':nf.format(t)),x.d==null?'—':(x.d>0?'+':'')+nf.format(x.d)].forEach((t,i)=>{const td=document.createElement('td');td.textContent=t;if(i)td.className='n';tr.append(td)});tb.append(tr)});
+  const g=rows.filter(x=>x.d!=null&&x.v[0]>0&&x.d/x.v[0]>1);
+  $('#yc').textContent=rows.length?`${rows.length} fonun yatırımcı sayısı gösteriliyor. 31.07–16.09 arasında yatırımcı sayısı en az 2 katına çıkan fon: ${g.length?g.map(x=>x.c+' ('+nf.format(x.v[0])+' → '+nf.format(x.v[4])+')').join(', '):'yok'}.`:'Bu şirket için bu tarihlerde veri yok.';
+  yf.replaceChildren();rows.forEach(x=>yf.add(new Option(x.c+' · '+(z.fonlar[x.c].unvan||'').slice(0,50),x.c)));ydet()}
+ function ydet(){const f=z.fonlar[yf.value],tb=$('#yd');tb.replaceChildren();if(!f)return;
+  {const yd=days.filter(d=>d>='2026-07-31'&&d<='2026-09-24'),m={};f.s.forEach(r=>m[r[0]]=r);const g=i=>yd.map(d=>{const r=m[d];return r&&r[5]?r[i]:null});
+   chart($('#yg1'),yd,g(3),K,nf.format,'line');chart($('#yg2'),yd,g(1),K,v=>v.toLocaleString('tr-TR',{maximumFractionDigits:v>=100?0:v>=1?2:4}),'line');chart($('#yg3'),yd,g(2),K,short,'line')}
+const v=f.s.filter(r=>r[5]&&r[0]>='2026-07-31'&&r[0]<='2026-09-24');
+  for(let i=1;i<v.length;i++){const r=v[i],dl=r[3]-v[i-1][3],tr=document.createElement('tr');[r[0],nf.format(r[3]),(dl>0?'+':'')+nf.format(dl),nf.format(Math.round(r[4])),r[1].toLocaleString('tr-TR',{maximumFractionDigits:3})].forEach((t,k)=>{const td=document.createElement('td');td.textContent=t;if(k)td.className='n';tr.append(td)});tb.append(tr)}}
+ ysr.onchange=yat;yf.onchange=ydet;yat();
+ if(yf.querySelector('option[value="THF"]')){yf.value='THF';ydet()}
+ function sets(){aa.value=peak(as.value)||days[0];const lastBefore=days.filter(d=>d<K).pop();ab.value=lastBefore;ayr()}
+ as.value='PUSULA';as.onchange=sets;aa.onchange=ab.onchange=ayr;sets();
+ sec.onchange=det;
+ const hk=(location.hash.match(/^#fon-([A-Z0-9]{2,6})$/)||[])[1];if(hk&&z.fonlar[hk]){sec.value=hk;setTimeout(()=>sec.closest('section').scrollIntoView(),0)}
+ all();sir();addEventListener('resize',()=>{all();sir()});
+}).catch(e=>{$('#err').hidden=false;$('#err').textContent='Veri yüklenemedi ('+e.message+'). Sayfayı yenile.'});
+</script><script src="durum.js"></script></body></html>

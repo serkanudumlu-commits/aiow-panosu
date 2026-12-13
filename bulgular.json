@@ -1,0 +1,60 @@
+{
+ "karar": "2026-09-17",
+ "pencere": [
+  "2026-07-19",
+  "2026-09-16"
+ ],
+ "bulgular": [
+  {
+   "baslik": "Sıfıra düşen fonlar",
+   "link": "zaman.html#sifir",
+   "metin": "129 tasfiye fonundan 10 tanesi TEFAS'ta sıfır satır döndürüyor; ilk sıfır gün 2026-09-15, son 2026-10-06. Sıfırlar fon fon farklı günlerde başlamış, tek bir günde değil."
+  },
+  {
+   "baslik": "Pusula büyüklüğü karar öncesi düştü",
+   "link": "zaman.html#ayr",
+   "metin": "Pusula fonlarının toplamı 2026-08-31 tarihinde 385,3 milyar TL iken 2026-09-16 tarihinde 64,1 milyar TL'ye indi. Toplam değişimin %57'i fiyat etkisi, %40'i pay azalması (türetilmiş akış), %2'i sıfıra düşen fonlar."
+  },
+  {
+   "baslik": "Hisse yoğun fonlarda sert fiyat kaybı",
+   "link": "zaman.html#sert",
+   "metin": "Karardan önceki 60 günde 111 hisse yoğun fonun 24 tanesi %50'den fazla, 56 tanesi %20'den fazla fiyat kaybetmiş görünüyor."
+  },
+  {
+   "baslik": "Pay ve yatırımcı hareketi önceden ayırt etmiyor",
+   "link": "zaman.html#uyari",
+   "metin": "Fiyat tepesinden önceki 10 işlem gününde payı %5'ten fazla azalan fon oranı sert düşenlerde %13, az düşenlerde %13. Fark 10 puandan küçük; bu veride akış, fiyat çöküşünü önceden göstermiyor."
+  },
+  {
+   "baslik": "Önce fiyat düştü, pay sonra azaldı",
+   "link": "zaman.html#once",
+   "metin": "Fiyatı %30'dan fazla düşen 39 fondan 12 tanesinde pay da %10 azalmış; bunların 11 tanesinde pay azalması fiyat düşüşünden sonra başlamış (medyan 21,5 gün sonra)."
+  },
+  {
+   "baslik": "Karardan sonra toplu NAV çöküşleri",
+   "link": "zaman.html#dalga",
+   "metin": "Karar gününden sonra 30 farklı günde, toplam 134 fon-gün tek günde fiyatın yarısından fazlasını kaybetti. En büyük dalgalar: 2026-09-24 (2 fon), 2026-10-19 (24 fon), 2026-10-26 (4 fon). Bu fonların o günlerdeki toplam büyüklüğü 104,9 milyar TL'den 13,4 milyar TL'ye indi."
+  },
+  {
+   "baslik": "Yatırımcı artışı birkaç fonda yoğunlaştı",
+   "link": "zaman.html#yat",
+   "metin": "31.07–16.09 arasında 129 fonun 4 tanesinde yatırımcı sayısı en az 2 katına çıktı: THF (TERA; 6.541 → 206.326), DOH (TERA; 2.786 → 41.799), BPZ (BULLS; 953 → 2.496), DUH (HEDEF; 107 → 446). Bu fonlar tüm fonlardaki net yatırımcı artışının %88'ini oluşturuyor. Nedeni bu veriden bilinmez."
+  },
+  {
+   "baslik": "Karardan sonra pay ve yatırımcı sayısı donuyor",
+   "link": "zaman.html#yat",
+   "metin": "Karardan önce yatırımcı sayısı değişen 97 fonda ardışık gün çiftlerinin %54'inde yatırımcı sayısı aynıydı; karardan sonra %99'inde aynı, pay sayısı %99'inde aynı. Yatırımcı sayısının son değiştiği gün çoğu fonda 17–22 Eylül. Bu yüzden karardan sonraki büyüklük değişimi neredeyse tamamen fiyat etkisidir; yatırımcı ve pay sütunları bu dönemde güncellenmiyor görünüyor."
+  },
+  {
+   "baslik": "Tasfiye dışı en büyük göreli hareket: GAL",
+   "link": "akis.html",
+   "metin": "2026-12-11 gününde GAL (GARANTİ PORTFÖY İKİNCİ PARA PİYASASI (TL) FONU) fonunda türetilmiş net çıkış 26,2 mlr TL: pay sayısı %28,9 azaldı, yatırımcı sayısı -147 değişti (57.932 yatırımcı). Pay hareketi büyük, yatırımcı sayısı değişimi küçükse hareket az sayıda büyük hesapta yoğunlaşmış olabilir; bu veriden bilinmez. Büyüklüğü 5 mlr TL üstü fonlar arasından seçilir."
+  }
+ ],
+ "sinirlar": [
+  "Fon listesi SPK 2026/60 bülteninden (130 fon) ve güncellenen 131'lik listeden (131. fon: Tera, ikincil kaynak) okundu; 131 fondan 128'i birebir, 1'i (KSA) KAP ve TEFAS unvanıyla doğrulandı, 2'si TEFAS yatırım fonu listesinde bulunamadı. Analizler TEFAS'ta bulunan 129 fonu kapsar.",
+  "Pay değişimi × fiyat türetilmiş bir akıştır, doğrulanmış nakit akışı değildir.",
+  "Fiyat düşüşlerinin ve pay hareketlerinin nedenleri bu veriden bilinmez.",
+  "borsaBultenFiyat alanı bu fonlar için boş; NAV-piyasa fiyatı farkı ölçülemedi."
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "tarih": "2026-12-11",
+ "onceki": "2026-12-10",
+ "tasfiye": {
+  "veri_veren": 119,
+  "onceki_veri_veren": 119,
+  "yeni_sifir": [],
+  "nav_cokusu": [],
+  "en_buyuk_fiyat_hareketi": [
+   {
+    "kod": "DFI",
+    "sirket": "ATLAS",
+    "degisim": 0.0626,
+    "fiyat": 0.268451,
+    "onceki_buyukluk_tl": 1259370128
+   },
+   {
+    "kod": "PHB",
+    "sirket": "PUSULA",
+    "degisim": -0.0449,
+    "fiyat": 0.254614,
+    "onceki_buyukluk_tl": 1403014657
+   },
+   {
+    "kod": "KSA",
+    "sirket": "HEDEF",
+    "degisim": 0.0277,
+    "fiyat": 0.030163,
+    "onceki_buyukluk_tl": 86778913
+   },
+   {
+    "kod": "HPH",
+    "sirket": "HEDEF",
+    "degisim": 0.0233,
+    "fiyat": 0.006015,
+    "onceki_buyukluk_tl": 9702638
+   },
+   {
+    "kod": "HIM",
+    "sirket": "HEDEF",
+    "degisim": 0.0158,
+    "fiyat": 0.261834,
+    "onceki_buyukluk_tl": 17403565
+   }
+  ],
+  "mikro_fon_sayisi": 32,
+  "mikro_esik_tl": 1000000,
+  "ortak_fonlar_buyukluk_tl": 79429905108,
+  "ortak_fonlar_onceki_buyukluk_tl": 79434098675
+ },
+ "aktif": {
+  "n": 1889,
+  "giris": [
+   {
+    "kod": "GJH",
+    "unvan": "GARANTİ PORTFÖY PARA PİYASASI SERBEST (TL) FON",
+    "akis_tl": 22222520691,
+    "buyukluk_tl": 98635114167.62
+   },
+   {
+    "kod": "ILH",
+    "unvan": "İŞ PORTFÖY BİRİNCİ PARA PİYASASI SERBEST (TL) FON",
+    "akis_tl": 8026138322,
+    "buyukluk_tl": 108586956343.63
+   },
+   {
+    "kod": "GNP",
+    "unvan": "GARANTİ PORTFÖY NEMA PARA PİYASASI (TL) FONU",
+    "akis_tl": 1947898198,
+    "buyukluk_tl": 2655248032.43
+   }
+  ],
+  "cikis": [
+   {
+    "kod": "GAL",
+    "unvan": "GARANTİ PORTFÖY İKİNCİ PARA PİYASASI (TL) FONU",
+    "akis_tl": -26223721502,
+    "buyukluk_tl": 64647938022.5
+   },
+   {
+    "kod": "ONK",
+    "unvan": "AK PORTFÖY ONİKİNCİ SERBEST (DÖVİZ-AVRO) FON",
+    "akis_tl": -3151236616,
+    "buyukluk_tl": 92851376074.92
+   },
+   {
+    "kod": "FBI",
+    "unvan": "FİBA PORTFÖY BİRİNCİ SERBEST (DÖVİZ) FON",
+    "akis_tl": -3097182033,
+    "buyukluk_tl": 11258395467.09
+   }
+  ],
+  "not": "Akış = pay farkı × fiyat; türetilmiş değerdir, doğrulanmış nakit akışı değildir."
+ },
+ "gecmis": [
+  {
+   "tarih": "2026-12-11",
+   "veri_veren": 119,
+   "yeni_sifir": 0,
+   "nav_cokusu": 0,
+   "buyukluk_degisimi_tl": -4193567
+  },
+  {
+   "tarih": "2026-12-10",
+   "veri_veren": 119,
+   "yeni_sifir": 0,
+   "nav_cokusu": 0,
+   "buyukluk_degisimi_tl": 63211359
+  },
+  {
+   "tarih": "2026-12-09",
+   "veri_veren": 119,
+   "yeni_sifir": 0,
+   "nav_cokusu": 0,
+   "buyukluk_degisimi_tl": 20776151
+  },
+  {
+   "tarih": "2026-12-08",
+   "veri_veren": 119,
+   "yeni_sifir": 0,
+   "nav_cokusu": 0,
+   "buyukluk_degisimi_tl": -103538448
+  },
+  {
+   "tarih": "2026-12-07",
+   "veri_veren": 119,
+   "yeni_sifir": 0,
+   "nav_cokusu": 0,
+   "buyukluk_degisimi_tl": -263688365
+  },
+  {
+   "tarih": "2026-12-04",
+   "veri_veren": 119,
+   "yeni_sifir": 0,
+   "nav_cokusu": 0,
+   "buyukluk_degisimi_tl": 78365650
+  },
+  {
+   "tarih": "2026-12-03",
+   "veri_veren": 119,
+   "yeni_sifir": 0,
+   "nav_cokusu": 0,
+   "buyukluk_degisimi_tl": 129165110
+  },
+  {
+   "tarih": "2026-12-02",
+   "veri_veren": 119,
+   "yeni_sifir": 0,
+   "nav_cokusu": 0,
+   "buyukluk_degisimi_tl": 224019870
+  },
+  {
+   "tarih": "2026-12-01",
+   "veri_veren": 118,
+   "yeni_sifir": 0,
+   "nav_cokusu": 0,
+   "buyukluk_degisimi_tl": -167348482
+  },
+  {
+   "tarih": "2026-11-30",
+   "veri_veren": 118,
+   "yeni_sifir": 1,
+   "nav_cokusu": 3,
+   "buyukluk_degisimi_tl": -6920326095
+  }
+ ]
+}
