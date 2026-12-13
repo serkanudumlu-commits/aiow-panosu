@@ -5,7 +5,7 @@
 <p id="err" class="card bad" hidden></p>
 <section class="card note"><p><b>Nasıl okunur.</b> "Sıfır" TEFAS'ın fiyat, pay ve büyüklük alanlarını 0 döndürmesidir. Bu, fonun tasfiye durumunu tek başına kanıtlamaz; durum SPK listesinden gelir. Dikey çizgi 17.09.2026 SPK karar tarihidir. Sıfır satırlar grafiklerde veri olarak çizilmez, boşluk bırakılır.</p></section>
 <section><h2>Günlük veri veren fon sayısı</h2><div class="card"><div id="g1"></div><p class="mut">TEFAS'ın o gün sıfır olmayan değer döndürdüğü tasfiye fonu sayısı (toplam <span id="g1n">—</span>).</p></div></section>
-<section id="sifir"><h2>Sıfıra düşen fonlar</h2><div class="card tw"><table><thead><tr><th>Kod</th><th>Şirket</th><th>Son geçerli gün</th><th>İlk sıfır gün</th><th class="n">Son geçerli büyüklük (TL)</th><th class="n">Yatırımcı</th><th class="n">Karar gününe göre</th></tr></thead><tbody id="tb"></tbody></table></div></section>
+<section id="sifir"><h2>Sıfıra düşen fonlar</h2><input type="search" id="sq" placeholder="Kod veya şirket ara" aria-label="Sıfıra düşen fonlarda ara"><span class="mut" id="sn" role="status" style="margin-left:8px"></span><div class="card tw"><table><thead><tr><th>Kod</th><th>Şirket</th><th>Son geçerli gün</th><th>İlk sıfır gün</th><th class="n">Son geçerli büyüklük (TL)</th><th class="n">Yatırımcı</th><th class="n">Karar gününe göre</th></tr></thead><tbody id="tb"></tbody></table></div></section>
 <section><h2>Şirket toplam büyüklüğü</h2><label for="sirsec" class="mut">Şirket seç</label><br><select id="sirsec" style="padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg);font:inherit;max-width:100%"></select>
 <div class="card" style="margin-top:8px"><div id="g5"></div><p class="mut" id="g5n"></p><p class="mut">O günkü geçerli satırların toplamı (TL). Sıfıra düşen fon o günden sonra toplamdan çıkar; bu yüzden düşüş her zaman fonlardan para çıkışı anlamına gelmez. Veri olmayan günler (6 Şubat–9 Mart arası) eksenden atlanır; grafikte gri bant olarak işaretlenir ve çizgi orada kopar.</p></div></section>
 <section id="sert"><h2>Karar öncesi en sert fiyat düşüşleri</h2>
@@ -78,8 +78,13 @@ fetch('zaman.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}
  const cnt=days.map(d=>codes.filter(c=>{const r=z.fonlar[c].s.find(r=>r[0]===d);return r&&r[5]}).length);
  const fr=info.filter(x=>x.zero).sort((a,b)=>a.zero<b.zero?-1:1);
  $('#cumle').textContent=`${codes.length} tasfiye fonundan ${fr.length}'i TEFAS'ta sıfıra düşmüş durumda; ilk sıfır gün ${fr[0]?fr[0].zero:'—'}, son ${fr.length?fr[fr.length-1].zero:'—'}.`;
- const tb=$('#tb');fr.forEach(x=>{const tr=document.createElement('tr');const gun=Math.round((new Date(x.zero)-new Date(K))/864e5);
-  [x.c,x.f.sirket,x.l[0],x.zero,nf.format(Math.round(x.l[4])),nf.format(x.lastInv),(gun>=0?'+':'')+gun+' gün'].forEach((t,i)=>{const td=document.createElement('td');td.textContent=t;if(i>3)td.className='n';tr.append(td)});tb.append(tr)});
+ const tb=$('#tb');const FR=fr.map(x=>({x,c:x.c,s:x.f.sirket,a:x.l[0],b:x.zero,v:x.l[4],y:x.lastInv,g:Math.round((new Date(x.zero)-new Date(K))/864e5)}));
+ let fk='b',fd=1,fq='';
+ function drawS(){tb.replaceChildren();const R=FR.filter(r=>!fq||(r.c+' '+r.s).toLowerCase().includes(fq)).sort((p,q)=>{const a=p[fk],b=q[fk];return (a>b?1:a<b?-1:0)*fd});
+  R.forEach(r=>{const tr=document.createElement('tr');[r.c,r.s,r.a,r.b,nf.format(Math.round(r.v)),nf.format(r.y),(r.g>=0?'+':'')+r.g+' gün'].forEach((t,i)=>{const td=document.createElement('td');td.textContent=t;if(i>3)td.className='n';tr.append(td)});tb.append(tr)});
+  const sn=$('#sn');if(sn)sn.textContent=R.length?R.length+' / '+FR.length+' fon':'Eşleşen fon yok'}
+ [['c'],['s'],['a'],['b'],['v'],['y'],['g']].forEach(([k],i)=>{const h=$('#sifir thead').rows[0].cells[i];h.tabIndex=0;h.style.cursor='pointer';h.setAttribute('role','button');h.onclick=h.onkeydown=ev=>{if(ev.type==='keydown'&&ev.key!=='Enter')return;fd=fk===k?-fd:(i>3?-1:1);fk=k;drawS()}});
+ $('#sq').oninput=e=>{fq=e.target.value.toLowerCase();drawS()};drawS();
  const sec=$('#sec');info.sort((a,b)=>(b.l?b.l[4]:0)-(a.l?a.l[4]:0)).forEach(x=>{const o=new Option(`${x.c} · ${x.f.sirket} · ${short(x.l?x.l[4]:0)} TL`,x.c);sec.add(o)});
  function det(){const f=z.fonlar[sec.value],m={};f.s.forEach(r=>m[r[0]]=r);
   const g=i=>days.map(d=>{const r=m[d];return r&&r[5]?r[i]:null});
