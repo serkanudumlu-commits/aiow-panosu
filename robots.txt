@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://serkanudumlu-commits.github.io/aiow-panosu/sitemap.xml
