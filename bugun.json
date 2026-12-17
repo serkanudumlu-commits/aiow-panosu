@@ -1,98 +1,113 @@
 {
- "tarih": "2026-12-16",
- "onceki": "2026-12-15",
+ "tarih": "2026-12-17",
+ "onceki": "2026-12-16",
  "tasfiye": {
   "veri_veren": 119,
   "onceki_veri_veren": 119,
   "yeni_sifir": [],
-  "nav_cokusu": [],
+  "nav_cokusu": [
+   {
+    "kod": "HGH",
+    "sirket": "HEDEF",
+    "degisim": -0.9725,
+    "fiyat": 0.000104,
+    "onceki_buyukluk_tl": 2166
+   }
+  ],
   "en_buyuk_fiyat_hareketi": [
    {
-    "kod": "KSA",
-    "sirket": "HEDEF",
-    "degisim": -0.1691,
-    "fiyat": 0.025585,
-    "onceki_buyukluk_tl": 91037268
+    "kod": "PKM",
+    "sirket": "PUSULA",
+    "degisim": -0.0776,
+    "fiyat": 0.924713,
+    "onceki_buyukluk_tl": 313173176
+   },
+   {
+    "kod": "PGH",
+    "sirket": "PUSULA",
+    "degisim": -0.0532,
+    "fiyat": 0.292766,
+    "onceki_buyukluk_tl": 410728845
    },
    {
     "kod": "PHB",
     "sirket": "PUSULA",
-    "degisim": -0.0599,
-    "fiyat": 0.260402,
-    "onceki_buyukluk_tl": 1457797619
+    "degisim": -0.0434,
+    "fiyat": 0.249099,
+    "onceki_buyukluk_tl": 1370447949
    },
    {
     "kod": "HPH",
     "sirket": "HEDEF",
-    "degisim": 0.0214,
-    "fiyat": 0.006486,
-    "onceki_buyukluk_tl": 10480686
+    "degisim": 0.0216,
+    "fiyat": 0.006626,
+    "onceki_buyukluk_tl": 10705243
    },
    {
-    "kod": "HYV",
+    "kod": "HIM",
     "sirket": "HEDEF",
-    "degisim": 0.0096,
-    "fiyat": 0.001152,
-    "onceki_buyukluk_tl": 1056510
-   },
-   {
-    "kod": "DFI",
-    "sirket": "ATLAS",
-    "degisim": -0.0089,
-    "fiyat": 0.276798,
-    "onceki_buyukluk_tl": 1392212664
+    "degisim": 0.0154,
+    "fiyat": 0.270969,
+    "onceki_buyukluk_tl": 18018412
    }
   ],
   "mikro_fon_sayisi": 32,
   "mikro_esik_tl": 1000000,
-  "ortak_fonlar_buyukluk_tl": 79433339555,
-  "ortak_fonlar_onceki_buyukluk_tl": 79551248937
+  "ortak_fonlar_buyukluk_tl": 79205799226,
+  "ortak_fonlar_onceki_buyukluk_tl": 79433339555
  },
  "aktif": {
-  "n": 1892,
+  "n": 1890,
   "giris": [
+   {
+    "kod": "ALE",
+    "unvan": "AK PORTFÖY PARA PİYASASI (TL) FONU",
+    "akis_tl": 10150441700,
+    "buyukluk_tl": 89566125161.15
+   },
    {
     "kod": "GAL",
     "unvan": "GARANTİ PORTFÖY İKİNCİ PARA PİYASASI (TL) FONU",
-    "akis_tl": 17589839273,
-    "buyukluk_tl": 80432594617.55
+    "akis_tl": 2988805877,
+    "buyukluk_tl": 83501645291
    },
    {
-    "kod": "TZV",
-    "unvan": "ZİRAAT PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU",
-    "akis_tl": 2811675673,
-    "buyukluk_tl": 28129728501
-   },
-   {
-    "kod": "VK6",
-    "unvan": "V PORTFÖY VAKIFBANK PARA PİYASASI (TL) FONU",
-    "akis_tl": 1537987572,
-    "buyukluk_tl": 74907199166.77
+    "kod": "FI5",
+    "unvan": "QNB PORTFÖY PARA PİYASASI (TL) FONU",
+    "akis_tl": 2166513607,
+    "buyukluk_tl": 113342733354.28
    }
   ],
   "cikis": [
    {
-    "kod": "GJH",
-    "unvan": "GARANTİ PORTFÖY PARA PİYASASI SERBEST (TL) FON",
-    "akis_tl": -18278819315,
-    "buyukluk_tl": 80047233075.78
-   },
-   {
     "kod": "ILH",
     "unvan": "İŞ PORTFÖY BİRİNCİ PARA PİYASASI SERBEST (TL) FON",
-    "akis_tl": -5670201674,
-    "buyukluk_tl": 107176824571.72
+    "akis_tl": -2786882223,
+    "buyukluk_tl": 104497388568.05
    },
    {
-    "kod": "PUC",
-    "unvan": "AK PORTFÖY BİRİNCİ KISA VADELİ SERBEST (TL)  FON",
-    "akis_tl": -5017019512,
-    "buyukluk_tl": 25667402052.57
+    "kod": "PUR",
+    "unvan": "AK PORTFÖY BİRİNCİ PARA PİYASASI SERBEST (TL) FON",
+    "akis_tl": -2702506137,
+    "buyukluk_tl": 96352827466.8
+   },
+   {
+    "kod": "GJH",
+    "unvan": "GARANTİ PORTFÖY PARA PİYASASI SERBEST (TL) FON",
+    "akis_tl": -2680087878,
+    "buyukluk_tl": 77447372313.98
    }
   ],
   "not": "Akış = pay farkı × fiyat; türetilmiş değerdir, doğrulanmış nakit akışı değildir."
  },
  "gecmis": [
+  {
+   "tarih": "2026-12-17",
+   "veri_veren": 119,
+   "yeni_sifir": 0,
+   "nav_cokusu": 1,
+   "buyukluk_degisimi_tl": -227540330
+  },
   {
    "tarih": "2026-12-16",
    "veri_veren": 119,
@@ -155,13 +170,6 @@
    "yeni_sifir": 0,
    "nav_cokusu": 0,
    "buyukluk_degisimi_tl": 78365650
-  },
-  {
-   "tarih": "2026-12-03",
-   "veri_veren": 119,
-   "yeni_sifir": 0,
-   "nav_cokusu": 0,
-   "buyukluk_degisimi_tl": 129165110
   }
  ]
 }
