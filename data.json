@@ -1,7 +1,7 @@
 {
  "uretim": "2026-12-21",
  "veri_tarihi": "2026-12-21",
- "kaynak_sha256": "78be23ccc1bb904f44024befafccbcab99672aa6719cea1efa0848c8713fa3a0",
+ "kaynak_sha256": "108c082540c7b7e5c09d6f8060f8d5f92d776a54e669e23e3320b33ccfe5d773",
  "fon_sayisi": 2054,
  "tasfiye": [
   {
@@ -159,14 +159,13 @@
    "unvan": "PUSULA PORTFÖY PARA PİYASASI (TL) FONU",
    "sirket": "PUSULA",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 3.006124,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 3.003397,
    "yatirimci": 38751,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 37475118800.26,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 37441115025.36,
+   "ilk_sifir_tarih": null,
    "spark": [
-    3.280431,
     3.280866,
     3.281011,
     3.281156,
@@ -225,23 +224,23 @@
     3.016808,
     3.0168,
     3.006145,
-    3.006124
+    3.006124,
+    3.003397
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "PNU",
    "unvan": "PUSULA PORTFÖY İKİNCİ PARA PİYASASI (TL) FONU",
    "sirket": "PUSULA",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 1.257857,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 1.257851,
    "yatirimci": 20164,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 16787302681.36,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 16787225811.94,
+   "ilk_sifir_tarih": null,
    "spark": [
-    1.283763,
     1.284004,
     1.284084,
     1.284164,
@@ -300,9 +299,10 @@
     1.257863,
     1.257861,
     1.257859,
-    1.257857
+    1.257857,
+    1.257851
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "PSE",
@@ -609,14 +609,13 @@
    "unvan": "PUSULA PORTFÖY KUZEY HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "PUSULA",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.892777,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.892427,
    "yatirimci": 17,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 3801710718.55,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 3800222104.72,
+   "ilk_sifir_tarih": null,
    "spark": [
-    11.114344,
     12.27655,
     13.210654,
     13.161849,
@@ -675,9 +674,10 @@
     0.894306,
     0.89364,
     0.893664,
-    0.892777
+    0.892777,
+    0.892427
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "TLV",
@@ -834,14 +834,13 @@
    "unvan": "PUSULA PORTFÖY BEŞİNCİ HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "PUSULA",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.248119,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.249725,
    "yatirimci": 15,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 1305805199.39,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 1314253592.68,
+   "ilk_sifir_tarih": null,
    "spark": [
-    0.370107,
     0.331429,
     0.286471,
     0.245983,
@@ -900,9 +899,10 @@
     0.277,
     0.260402,
     0.249099,
-    0.248119
+    0.248119,
+    0.249725
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "DFI",
@@ -1134,14 +1134,13 @@
    "unvan": "PUSULA PORTFÖY GÜNEY HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "PUSULA",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.292033,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.292366,
    "yatirimci": 12,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 387914436.12,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 388356536.99,
+   "ilk_sifir_tarih": null,
    "spark": [
-    0.935883,
     0.842706,
     0.756096,
     0.679976,
@@ -1200,23 +1199,23 @@
     0.309819,
     0.309208,
     0.292766,
-    0.292033
+    0.292033,
+    0.292366
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "PKM",
    "unvan": "PUSULA PORTFÖY PARA PİYASASI KATILIM (TL) FONU",
    "sirket": "PUSULA",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.925596,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.926954,
    "yatirimci": 348,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 289152080.07,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 289576285.52,
+   "ilk_sifir_tarih": null,
    "spark": [
-    1.105643,
     1.108449,
     1.109318,
     1.110086,
@@ -1275,9 +1274,10 @@
     1.001612,
     1.002489,
     0.924713,
-    0.925596
+    0.925596,
+    0.926954
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "SNY",
@@ -1434,14 +1434,13 @@
    "unvan": "HEDEF PORTFÖY PUSULA HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.076366,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.076584,
    "yatirimci": 13,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 87907231.23,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 88157660.42,
+   "ilk_sifir_tarih": null,
    "spark": [
-    0.528929,
     0.513306,
     0.470375,
     0.431628,
@@ -1500,23 +1499,23 @@
     0.076212,
     0.076286,
     0.076293,
-    0.076366
+    0.076366,
+    0.076584
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "KSA",
    "unvan": "HEDEF PORTFÖY KISA VADELİ SERBEST (TL) FON",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_KAP_TEFAS_ADI",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.025872,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.026319,
    "yatirimci": 3894,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 76493336.12,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 77815858.7,
+   "ilk_sifir_tarih": null,
    "spark": [
-    4.262219,
     4.268981,
     4.27104,
     4.273193,
@@ -1575,9 +1574,10 @@
     0.030791,
     0.025585,
     0.025722,
-    0.025872
+    0.025872,
+    0.026319
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "LAI",
@@ -1734,14 +1734,13 @@
    "unvan": "HEDEF PORTFÖY PARA PİYASASI SERBEST FON",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.010411,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.010421,
    "yatirimci": 1813,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 51721017.57,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 51769890.25,
+   "ilk_sifir_tarih": null,
    "spark": [
-    1.453663,
     1.455049,
     1.455102,
     1.455269,
@@ -1800,23 +1799,23 @@
     0.010401,
     0.010405,
     0.010408,
-    0.010411
+    0.010411,
+    0.010421
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "NFK",
    "unvan": "HEDEF PORTFÖY NEHİR HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.187582,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.188128,
    "yatirimci": 60,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 47542577.73,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 47680929.14,
+   "ilk_sifir_tarih": null,
    "spark": [
-    4.309689,
     4.36866,
     4.271388,
     4.240731,
@@ -1875,23 +1874,23 @@
     0.187249,
     0.187435,
     0.1874,
-    0.187582
+    0.187582,
+    0.188128
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "HDH",
    "unvan": "HEDEF PORTFÖY DOĞU HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 7.833174,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 7.841095,
    "yatirimci": 16,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 23408579.16,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 23432248.82,
+   "ilk_sifir_tarih": null,
    "spark": [
-    1669.949956,
     1525.364598,
     1382.590514,
     1261.861365,
@@ -1950,23 +1949,23 @@
     7.838649,
     7.848641,
     7.83869,
-    7.833174
+    7.833174,
+    7.841095
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "HIM",
    "unvan": "HEDEF PORTFÖY BİRİNCİ İSTATİSTİKSEL ARBİTRAJ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.271196,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.271912,
    "yatirimci": 186,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 18311327.97,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 18359669.6,
+   "ilk_sifir_tarih": null,
    "spark": [
-    4.099562,
     4.101853,
     4.107979,
     4.110337,
@@ -2025,9 +2024,10 @@
     0.266623,
     0.266857,
     0.270969,
-    0.271196
+    0.271196,
+    0.271912
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "BAC",
@@ -2180,81 +2180,6 @@
    "son_gun_sifir": true
   },
   {
-   "kod": "HPH",
-   "unvan": "HEDEF PORTFÖY PARA PİYASASI KATILIM FONU",
-   "sirket": "HEDEF",
-   "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.00678,
-   "yatirimci": 6593,
-   "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 11190853.3,
-   "ilk_sifir_tarih": "2026-12-21",
-   "spark": [
-    2.444926,
-    2.446161,
-    2.447385,
-    2.450967,
-    2.451718,
-    2.452763,
-    2.453659,
-    2.454414,
-    2.45664,
-    2.457092,
-    2.457546,
-    2.457984,
-    2.458839,
-    2.460803,
-    2.463114,
-    2.464177,
-    2.465227,
-    2.46603,
-    2.465815,
-    2.468684,
-    2.47283,
-    2.47388,
-    2.474911,
-    0.675299,
-    0.61769,
-    0.617898,
-    0.618304,
-    0.618839,
-    0.62909,
-    0.607395,
-    0.60788,
-    0.60804,
-    0.608618,
-    0.609435,
-    0.60981,
-    0.610169,
-    0.610542,
-    0.611199,
-    0.611959,
-    0.612473,
-    0.613055,
-    0.613559,
-    0.614171,
-    0.615413,
-    0.61597,
-    0.616485,
-    0.616952,
-    0.004635,
-    0.00473,
-    0.004903,
-    0.005273,
-    0.00552,
-    0.005683,
-    0.005878,
-    0.006015,
-    0.00616,
-    0.00635,
-    0.006486,
-    0.006626,
-    0.00678
-   ],
-   "son_gun_sifir": true
-  },
-  {
    "kod": "BTJ",
    "unvan": "ATLAS PORTFÖY İSTATİSTİKSEL ARBİTRAJ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "ATLAS",
@@ -2330,18 +2255,92 @@
    "son_gun_sifir": false
   },
   {
+   "kod": "HPH",
+   "unvan": "HEDEF PORTFÖY PARA PİYASASI KATILIM FONU",
+   "sirket": "HEDEF",
+   "kanit": "ESLESTI_BIREBIR",
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.006184,
+   "yatirimci": 6593,
+   "yatirimci_tarih": "2026-12-21",
+   "buyukluk_tl": 10207496.21,
+   "ilk_sifir_tarih": null,
+   "spark": [
+    2.446161,
+    2.447385,
+    2.450967,
+    2.451718,
+    2.452763,
+    2.453659,
+    2.454414,
+    2.45664,
+    2.457092,
+    2.457546,
+    2.457984,
+    2.458839,
+    2.460803,
+    2.463114,
+    2.464177,
+    2.465227,
+    2.46603,
+    2.465815,
+    2.468684,
+    2.47283,
+    2.47388,
+    2.474911,
+    0.675299,
+    0.61769,
+    0.617898,
+    0.618304,
+    0.618839,
+    0.62909,
+    0.607395,
+    0.60788,
+    0.60804,
+    0.608618,
+    0.609435,
+    0.60981,
+    0.610169,
+    0.610542,
+    0.611199,
+    0.611959,
+    0.612473,
+    0.613055,
+    0.613559,
+    0.614171,
+    0.615413,
+    0.61597,
+    0.616485,
+    0.616952,
+    0.004635,
+    0.00473,
+    0.004903,
+    0.005273,
+    0.00552,
+    0.005683,
+    0.005878,
+    0.006015,
+    0.00616,
+    0.00635,
+    0.006486,
+    0.006626,
+    0.00678,
+    0.006184
+   ],
+   "son_gun_sifir": false
+  },
+  {
    "kod": "HDA",
    "unvan": "HEDEF PORTFÖY DÖRDÜNCÜ İSTATİSTİKSEL ARBİTRAJ HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.310921,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.311547,
    "yatirimci": 480,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 7527907.08,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 7543062.32,
+   "ilk_sifir_tarih": null,
    "spark": [
-    3.20471,
     3.20602,
     3.209113,
     3.210418,
@@ -2400,9 +2399,10 @@
     0.310626,
     0.31084,
     0.31074,
-    0.310921
+    0.310921,
+    0.311547
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "LGO",
@@ -2484,14 +2484,13 @@
    "unvan": "HEDEF PORTFÖY UFUK HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.045924,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.046009,
    "yatirimci": 356,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 5344215.95,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 5354145.92,
+   "ilk_sifir_tarih": null,
    "spark": [
-    1.04054,
     1.055364,
     1.009159,
     1.049764,
@@ -2550,23 +2549,23 @@
     0.045886,
     0.045915,
     0.045902,
-    0.045924
+    0.045924,
+    0.046009
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "HVC",
    "unvan": "HEDEF PORTFÖY ROTA HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 1.577861,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 1.580202,
    "yatirimci": 16,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 4303977.47,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 4310365.26,
+   "ilk_sifir_tarih": null,
    "spark": [
-    22.830992,
     23.049167,
     23.594851,
     23.594207,
@@ -2625,9 +2624,10 @@
     1.577216,
     1.578023,
     1.577347,
-    1.577861
+    1.577861,
+    1.580202
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "KHD",
@@ -2709,14 +2709,13 @@
    "unvan": "HEDEF PORTFÖY MODEL HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.028799,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.028862,
    "yatirimci": 1547,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 4111555.85,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 4120468.47,
+   "ilk_sifir_tarih": null,
    "spark": [
-    1.831454,
     1.876346,
     1.83135,
     1.812492,
@@ -2775,9 +2774,10 @@
     0.028768,
     0.028789,
     0.028784,
-    0.028799
+    0.028799,
+    0.028862
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "BDI",
@@ -2859,14 +2859,13 @@
    "unvan": "HEDEF PORTFÖY KATILIM HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.145691,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.145539,
    "yatirimci": 65,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 3600310.07,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 3596541.77,
+   "ilk_sifir_tarih": null,
    "spark": [
-    5.485672,
     5.517143,
     5.41923,
     5.320275,
@@ -2925,23 +2924,23 @@
     0.14551,
     0.145571,
     0.145636,
-    0.145691
+    0.145691,
+    0.145539
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "PKD",
    "unvan": "PUSULA PORTFÖY İKİNCİ KATILIM HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "PUSULA",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.463831,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.463067,
    "yatirimci": 91,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 2908658.69,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 2903869.15,
+   "ilk_sifir_tarih": null,
    "spark": [
-    0.868285,
     0.876625,
     0.858285,
     0.845185,
@@ -3000,23 +2999,23 @@
     0.46372,
     0.463639,
     0.463703,
-    0.463831
+    0.463831,
+    0.463067
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "HPL",
    "unvan": "HEDEF PORTFÖY ÇINAR HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.009232,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.00924,
    "yatirimci": 24,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 2694126.5,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 2696394.34,
+   "ilk_sifir_tarih": null,
    "spark": [
-    0.107192,
     0.115114,
     0.229872,
     0.03494,
@@ -3075,23 +3074,23 @@
     0.009226,
     0.009229,
     0.009232,
-    0.009232
+    0.009232,
+    0.00924
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "HFI",
    "unvan": "HEDEF PORTFÖY İKİNCİ KATILIM HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.066279,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.066136,
    "yatirimci": 125,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 2274931.1,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 2270003.89,
+   "ilk_sifir_tarih": null,
    "spark": [
-    1.645538,
     1.641286,
     1.632594,
     1.623439,
@@ -3150,23 +3149,23 @@
     0.066288,
     0.066288,
     0.06629,
-    0.066279
+    0.066279,
+    0.066136
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "HLR",
    "unvan": "HEDEF PORTFÖY ADA HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.101654,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.101987,
    "yatirimci": 13,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 2197935.56,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 2205118.74,
+   "ilk_sifir_tarih": null,
    "spark": [
-    56.5691,
     50.819543,
     45.689585,
     41.116781,
@@ -3225,9 +3224,10 @@
     0.101424,
     0.101535,
     0.101579,
-    0.101654
+    0.101654,
+    0.101987
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "BSH",
@@ -3309,14 +3309,13 @@
    "unvan": "HEDEF PORTFÖY ECE HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 3.196822,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 3.195477,
    "yatirimci": 16,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 1853095.58,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 1852315.67,
+   "ilk_sifir_tarih": null,
    "spark": [
-    138.294613,
     136.27791,
     121.418624,
     114.24158,
@@ -3375,9 +3374,10 @@
     3.209879,
     3.209642,
     3.198462,
-    3.196822
+    3.196822,
+    3.195477
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "POU",
@@ -3459,14 +3459,13 @@
    "unvan": "PUSULA PORTFÖY BİRİNCİ HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "PUSULA",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.00062,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.000637,
    "yatirimci": 12,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 1486342.53,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 1528329.91,
+   "ilk_sifir_tarih": null,
    "spark": [
-    1.060621,
     1.085651,
     1.04257,
     1.007651,
@@ -3525,9 +3524,10 @@
     0.000603,
     0.000608,
     0.000614,
-    0.00062
+    0.00062,
+    0.000637
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "KHA",
@@ -4580,6 +4580,81 @@
    "son_gun_sifir": false
   },
   {
+   "kod": "HYV",
+   "unvan": "HEDEF PORTFÖY PARA PİYASASI (TL) FONU",
+   "sirket": "HEDEF",
+   "kanit": "ESLESTI_BIREBIR",
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.001206,
+   "yatirimci": 6244,
+   "yatirimci_tarih": "2026-12-21",
+   "buyukluk_tl": 1116627.78,
+   "ilk_sifir_tarih": null,
+   "spark": [
+    6.558127,
+    6.56311,
+    6.563483,
+    6.563332,
+    6.56442,
+    6.56613,
+    6.571659,
+    6.603446,
+    6.604461,
+    6.613013,
+    6.633183,
+    6.639722,
+    6.658963,
+    6.664132,
+    6.670825,
+    6.69072,
+    6.697765,
+    0.198244,
+    0.198462,
+    0.198681,
+    0.199338,
+    0.199558,
+    0.199777,
+    0.200218,
+    0.200775,
+    0.200996,
+    0.201217,
+    0.201439,
+    0.201661,
+    0.202328,
+    0.20255,
+    0.202773,
+    0.202996,
+    0.203219,
+    0.203891,
+    0.204115,
+    0.204339,
+    0.204555,
+    0.204775,
+    0.205382,
+    0.205587,
+    0.205792,
+    0.205782,
+    0.205988,
+    0.000978,
+    0.000989,
+    0.001,
+    0.001011,
+    0.001021,
+    0.001054,
+    0.001065,
+    0.001075,
+    0.001086,
+    0.001097,
+    0.00113,
+    0.001141,
+    0.001152,
+    0.001163,
+    0.001173,
+    0.001206
+   ],
+   "son_gun_sifir": false
+  },
+  {
    "kod": "DHI",
    "unvan": "PARDUS PORTFÖY DOKUZUNCU HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "PARDUS",
@@ -4955,156 +5030,6 @@
    "son_gun_sifir": false
   },
   {
-   "kod": "HYV",
-   "unvan": "HEDEF PORTFÖY PARA PİYASASI (TL) FONU",
-   "sirket": "HEDEF",
-   "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.001173,
-   "yatirimci": 6244,
-   "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 1086139.24,
-   "ilk_sifir_tarih": "2026-12-21",
-   "spark": [
-    6.544481,
-    6.558127,
-    6.56311,
-    6.563483,
-    6.563332,
-    6.56442,
-    6.56613,
-    6.571659,
-    6.603446,
-    6.604461,
-    6.613013,
-    6.633183,
-    6.639722,
-    6.658963,
-    6.664132,
-    6.670825,
-    6.69072,
-    6.697765,
-    0.198244,
-    0.198462,
-    0.198681,
-    0.199338,
-    0.199558,
-    0.199777,
-    0.200218,
-    0.200775,
-    0.200996,
-    0.201217,
-    0.201439,
-    0.201661,
-    0.202328,
-    0.20255,
-    0.202773,
-    0.202996,
-    0.203219,
-    0.203891,
-    0.204115,
-    0.204339,
-    0.204555,
-    0.204775,
-    0.205382,
-    0.205587,
-    0.205792,
-    0.205782,
-    0.205988,
-    0.000978,
-    0.000989,
-    0.001,
-    0.001011,
-    0.001021,
-    0.001054,
-    0.001065,
-    0.001075,
-    0.001086,
-    0.001097,
-    0.00113,
-    0.001141,
-    0.001152,
-    0.001163,
-    0.001173
-   ],
-   "son_gun_sifir": true
-  },
-  {
-   "kod": "HPI",
-   "unvan": "HEDEF PORTFÖY İDEAL HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
-   "sirket": "HEDEF",
-   "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.031405,
-   "yatirimci": 14,
-   "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 1080780.29,
-   "ilk_sifir_tarih": "2026-12-21",
-   "spark": [
-    1.848055,
-    1.752748,
-    1.553615,
-    1.502132,
-    1.328175,
-    1.171824,
-    1.030845,
-    0.979395,
-    0.992689,
-    0.918923,
-    1.00137,
-    1.125949,
-    1.181605,
-    1.085484,
-    1.065292,
-    1.05847,
-    0.993381,
-    0.873806,
-    0.827243,
-    0.033248,
-    0.033222,
-    0.033145,
-    0.03312,
-    0.033094,
-    0.033043,
-    0.032668,
-    0.032642,
-    0.032617,
-    0.032591,
-    0.032566,
-    0.03249,
-    0.032463,
-    0.032437,
-    0.032411,
-    0.032384,
-    0.032305,
-    0.032279,
-    0.03223,
-    0.032172,
-    0.032146,
-    0.032067,
-    0.032041,
-    0.032015,
-    0.031989,
-    0.031963,
-    0.031885,
-    0.03186,
-    0.031834,
-    0.031808,
-    0.031783,
-    0.031706,
-    0.03168,
-    0.031655,
-    0.03163,
-    0.031604,
-    0.031528,
-    0.031503,
-    0.031478,
-    0.031453,
-    0.031405
-   ],
-   "son_gun_sifir": true
-  },
-  {
    "kod": "PO7",
    "unvan": "PARDUS PORTFÖY ONYEDİNCİ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "PARDUS",
@@ -5176,6 +5101,81 @@
     0.000707,
     0.000708,
     0.000712
+   ],
+   "son_gun_sifir": false
+  },
+  {
+   "kod": "HPI",
+   "unvan": "HEDEF PORTFÖY İDEAL HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
+   "sirket": "HEDEF",
+   "kanit": "ESLESTI_BIREBIR",
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.03133,
+   "yatirimci": 14,
+   "yatirimci_tarih": "2026-12-21",
+   "buyukluk_tl": 1078202.03,
+   "ilk_sifir_tarih": null,
+   "spark": [
+    1.752748,
+    1.553615,
+    1.502132,
+    1.328175,
+    1.171824,
+    1.030845,
+    0.979395,
+    0.992689,
+    0.918923,
+    1.00137,
+    1.125949,
+    1.181605,
+    1.085484,
+    1.065292,
+    1.05847,
+    0.993381,
+    0.873806,
+    0.827243,
+    0.033248,
+    0.033222,
+    0.033145,
+    0.03312,
+    0.033094,
+    0.033043,
+    0.032668,
+    0.032642,
+    0.032617,
+    0.032591,
+    0.032566,
+    0.03249,
+    0.032463,
+    0.032437,
+    0.032411,
+    0.032384,
+    0.032305,
+    0.032279,
+    0.03223,
+    0.032172,
+    0.032146,
+    0.032067,
+    0.032041,
+    0.032015,
+    0.031989,
+    0.031963,
+    0.031885,
+    0.03186,
+    0.031834,
+    0.031808,
+    0.031783,
+    0.031706,
+    0.03168,
+    0.031655,
+    0.03163,
+    0.031604,
+    0.031528,
+    0.031503,
+    0.031478,
+    0.031453,
+    0.031405,
+    0.03133
    ],
    "son_gun_sifir": false
   },
@@ -7284,14 +7284,13 @@
    "unvan": "HEDEF PORTFÖY DORUK HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.017294,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.017317,
    "yatirimci": 17,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 995276.1,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 996566.97,
+   "ilk_sifir_tarih": null,
    "spark": [
-    17.252665,
     17.625128,
     16.795818,
     16.812694,
@@ -7350,9 +7349,10 @@
     0.017286,
     0.017293,
     0.0173,
-    0.017294
+    0.017294,
+    0.017317
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "MGE",
@@ -7659,14 +7659,13 @@
    "unvan": "HEDEF PORTFÖY BAŞAK HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.069912,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.069487,
    "yatirimci": 809,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 754574.97,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 749987,
+   "ilk_sifir_tarih": null,
    "spark": [
-    2.926561,
     2.927486,
     2.759751,
     2.686308,
@@ -7725,23 +7724,23 @@
     0.070469,
     0.070311,
     0.070142,
-    0.069912
+    0.069912,
+    0.069487
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "PDG",
    "unvan": "PUSULA PORTFÖY DOĞU HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "PUSULA",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.001344,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.001338,
    "yatirimci": 11,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 706544.5,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 703313.68,
+   "ilk_sifir_tarih": null,
    "spark": [
-    0.197864,
     0.178522,
     0.161119,
     0.145507,
@@ -7800,23 +7799,23 @@
     0.001351,
     0.001348,
     0.001346,
-    0.001344
+    0.001344,
+    0.001338
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "HMV",
    "unvan": "HEDEF PORTFÖY MAVİ HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.000707,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.000739,
    "yatirimci": 13,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 627061.11,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 655779.17,
+   "ilk_sifir_tarih": null,
    "spark": [
-    16.940937,
     17.092256,
     17.055045,
     15.497041,
@@ -7875,9 +7874,10 @@
     0.000675,
     0.000686,
     0.000697,
-    0.000707
+    0.000707,
+    0.000739
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "CAH",
@@ -8259,14 +8259,13 @@
    "unvan": "HEDEF PORTFÖY GÜNEY HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.004532,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.00451,
    "yatirimci": 12,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 494415.47,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 492079.55,
+   "ilk_sifir_tarih": null,
    "spark": [
-    22.511156,
     20.313879,
     20.413326,
     21.129683,
@@ -8325,23 +8324,23 @@
     0.004561,
     0.004553,
     0.004546,
-    0.004532
+    0.004532,
+    0.00451
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "HPZ",
    "unvan": "HEDEF PORTFÖY ZEN HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 46.953651,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 46.436565,
    "yatirimci": 18,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 454229.62,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 449227.33,
+   "ilk_sifir_tarih": null,
    "spark": [
-    529.844214,
     532.715718,
     525.450862,
     518.548253,
@@ -8400,23 +8399,23 @@
     47.552655,
     47.380202,
     47.207845,
-    46.953651
+    46.953651,
+    46.436565
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "HMK",
    "unvan": "HEDEF PORTFÖY EGE HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 1.749826,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 1.731674,
    "yatirimci": 37,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 426808.9,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 422381.31,
+   "ilk_sifir_tarih": null,
    "spark": [
-    214.633747,
     211.510014,
     203.145792,
     197.124871,
@@ -8475,9 +8474,10 @@
     1.771287,
     1.765226,
     1.759126,
-    1.749826
+    1.749826,
+    1.731674
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "PST",
@@ -8559,14 +8559,13 @@
    "unvan": "HEDEF PORTFÖY KUZEY HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.007752,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.007748,
    "yatirimci": 12,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 334493.33,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 334298.97,
+   "ilk_sifir_tarih": null,
    "spark": [
-    40.865767,
     37.484428,
     35.031624,
     33.062774,
@@ -8625,9 +8624,10 @@
     0.007775,
     0.007774,
     0.007772,
-    0.007752
+    0.007752,
+    0.007748
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "YLZ",
@@ -8635,10 +8635,10 @@
    "sirket": "BULLS",
    "kanit": "ESLESTI_BIREBIR",
    "son_gecerli_tarih": "2026-12-21",
-   "son_gecerli_fiyat": 0.556544,
+   "son_gecerli_fiyat": 0.556545,
    "yatirimci": 10,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 278664.61,
+   "buyukluk_tl": 278665.03,
    "ilk_sifir_tarih": null,
    "spark": [
     6.640418,
@@ -8700,7 +8700,7 @@
     0.549995,
     0.55088,
     0.551769,
-    0.556544
+    0.556545
    ],
    "son_gun_sifir": false
   },
@@ -9159,14 +9159,13 @@
    "unvan": "HEDEF PORTFÖY ATLAS İSTATİSTİKSEL ARBİTRAJ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.086807,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.082718,
    "yatirimci": 73,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 126341.35,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 120390.07,
+   "ilk_sifir_tarih": null,
    "spark": [
-    1.873817,
     1.870994,
     1.871018,
     1.86984,
@@ -9225,23 +9224,23 @@
     0.091442,
     0.090078,
     0.088714,
-    0.086807
+    0.086807,
+    0.082718
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "HDK",
    "unvan": "HEDEF PORTFÖY VEGA İSTATİSTİKSEL ARBİTRAJ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.023473,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.021901,
    "yatirimci": 120,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 87668.51,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 81798.78,
+   "ilk_sifir_tarih": null,
    "spark": [
-    3.061431,
     3.058077,
     3.062652,
     3.062297,
@@ -9300,9 +9299,85 @@
     0.025258,
     0.024733,
     0.024209,
-    0.023473
+    0.023473,
+    0.021901
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
+  },
+  {
+   "kod": "HGH",
+   "unvan": "HEDEF PORTFÖY GÜNEŞ HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
+   "sirket": "HEDEF",
+   "kanit": "ESLESTI_BIREBIR",
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.038018,
+   "yatirimci": 19,
+   "yatirimci_tarih": "2026-12-21",
+   "buyukluk_tl": 21763.06,
+   "ilk_sifir_tarih": null,
+   "spark": [
+    1.740591,
+    1.727742,
+    1.726401,
+    1.724083,
+    1.725925,
+    1.723099,
+    1.711095,
+    1.709243,
+    1.711159,
+    1.707165,
+    1.705742,
+    1.698608,
+    1.696394,
+    1.693474,
+    1.690975,
+    1.689195,
+    1.680655,
+    1.675107,
+    0.231286,
+    0.227394,
+    0.223704,
+    0.212739,
+    0.209086,
+    0.205425,
+    0.198107,
+    0.169157,
+    0.165483,
+    0.161809,
+    0.158136,
+    0.154464,
+    0.143448,
+    0.139766,
+    0.136084,
+    0.132402,
+    0.128714,
+    0.117653,
+    0.113967,
+    0.108898,
+    0.103314,
+    0.099627,
+    0.088567,
+    0.084875,
+    0.081184,
+    0.077493,
+    0.073803,
+    0.062734,
+    0.059046,
+    0.055358,
+    0.051671,
+    0.047984,
+    0.036927,
+    0.033242,
+    0.029558,
+    0.025875,
+    0.022192,
+    0.011145,
+    0.007464,
+    0.003784,
+    0.000104,
+    0.038018
+   ],
+   "son_gun_sifir": false
   },
   {
    "kod": "PMH",
@@ -9459,14 +9534,13 @@
    "unvan": "HEDEF PORTFÖY ALGO EVEREST İSTATİSTİKSEL ARBİTRAJ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "sirket": "HEDEF",
    "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-18",
-   "son_gecerli_fiyat": 0.000107,
+   "son_gecerli_tarih": "2026-12-21",
+   "son_gecerli_fiyat": 0.000113,
    "yatirimci": 1316,
    "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 11727.34,
-   "ilk_sifir_tarih": "2026-12-21",
+   "buyukluk_tl": 12391,
+   "ilk_sifir_tarih": null,
    "spark": [
-    3.373824,
     3.38213,
     3.380193,
     3.392549,
@@ -9525,9 +9599,10 @@
     0.000108,
     0.00011,
     0.000112,
-    0.000107
+    0.000107,
+    0.000113
    ],
-   "son_gun_sifir": true
+   "son_gun_sifir": false
   },
   {
    "kod": "BBO",
@@ -9603,84 +9678,20 @@
     4.7e-05
    ],
    "son_gun_sifir": false
-  },
-  {
-   "kod": "HGH",
-   "unvan": "HEDEF PORTFÖY GÜNEŞ HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
-   "sirket": "HEDEF",
-   "kanit": "ESLESTI_BIREBIR",
-   "son_gecerli_tarih": "2026-12-17",
-   "son_gecerli_fiyat": 0.000104,
-   "yatirimci": 19,
-   "yatirimci_tarih": "2026-12-21",
-   "buyukluk_tl": 59.46,
-   "ilk_sifir_tarih": "2026-12-18",
-   "spark": [
-    1.740733,
-    1.740591,
-    1.727742,
-    1.726401,
-    1.724083,
-    1.725925,
-    1.723099,
-    1.711095,
-    1.709243,
-    1.711159,
-    1.707165,
-    1.705742,
-    1.698608,
-    1.696394,
-    1.693474,
-    1.690975,
-    1.689195,
-    1.680655,
-    1.675107,
-    0.231286,
-    0.227394,
-    0.223704,
-    0.212739,
-    0.209086,
-    0.205425,
-    0.198107,
-    0.169157,
-    0.165483,
-    0.161809,
-    0.158136,
-    0.154464,
-    0.143448,
-    0.139766,
-    0.136084,
-    0.132402,
-    0.128714,
-    0.117653,
-    0.113967,
-    0.108898,
-    0.103314,
-    0.099627,
-    0.088567,
-    0.084875,
-    0.081184,
-    0.077493,
-    0.073803,
-    0.062734,
-    0.059046,
-    0.055358,
-    0.051671,
-    0.047984,
-    0.036927,
-    0.033242,
-    0.029558,
-    0.025875,
-    0.022192,
-    0.011145,
-    0.007464,
-    0.003784,
-    0.000104
-   ],
-   "son_gun_sifir": true
   }
  ],
  "akis_giris": [
+  {
+   "kod": "KKT",
+   "unvan": "KUVEYT TÜRK PORTFÖY İKİNCİ KISA VADELİ KATILIM SERBEST (TL) FON",
+   "tarih": "2026-12-21",
+   "onceki": "2026-12-18",
+   "akis_tl": 5016096323,
+   "buyukluk_tl": 55899065357.71,
+   "pay_degisim": 0.09858103120147099,
+   "yatirimci": 578,
+   "yatirimci_fark": -2
+  },
   {
    "kod": "PUC",
    "unvan": "AK PORTFÖY BİRİNCİ KISA VADELİ SERBEST (TL)  FON",
@@ -9834,20 +9845,20 @@
    "pay_degisim": 0.013696844307888645,
    "yatirimci": 1294,
    "yatirimci_fark": 2
-  },
-  {
-   "kod": "PYS",
-   "unvan": "YAPI KREDİ PORTFÖY PY HARBİYE SERBEST (DÖVİZ) ÖZEL FON",
-   "tarih": "2026-12-21",
-   "onceki": "2026-12-18",
-   "akis_tl": 400267207,
-   "buyukluk_tl": 1250233430.19,
-   "pay_degisim": 0.4709213149502718,
-   "yatirimci": 37,
-   "yatirimci_fark": 8
   }
  ],
  "akis_cikis": [
+  {
+   "kod": "KHP",
+   "unvan": "KUVEYT TÜRK PORTFÖY PAYLAŞIMLI HESAP PARA PİYASASI KATILIM FONU",
+   "tarih": "2026-12-21",
+   "onceki": "2026-12-18",
+   "akis_tl": -6365158042,
+   "buyukluk_tl": 1288580308.51,
+   "pay_degisim": -0.8316403638611802,
+   "yatirimci": 66,
+   "yatirimci_fark": -490
+  },
   {
    "kod": "ZP8",
    "unvan": "ZİRAAT PORTFÖY KEHRİBAR PARA PİYASASI KATILIM SERBEST (TL) FON",
@@ -10001,20 +10012,17 @@
    "pay_degisim": -0.002409448488007393,
    "yatirimci": 23390,
    "yatirimci_fark": -16
-  },
-  {
-   "kod": "DCB",
-   "unvan": "DENİZ PORTFÖY PARA PİYASASI SERBEST (TL) FON",
-   "tarih": "2026-12-21",
-   "onceki": "2026-12-18",
-   "akis_tl": -448739620,
-   "buyukluk_tl": 94240311110.51,
-   "pay_degisim": -0.004739086956866756,
-   "yatirimci": 16705,
-   "yatirimci_fark": -50
   }
  ],
  "akis_tum": [
+  {
+   "kod": "KKT",
+   "unvan": "KUVEYT TÜRK PORTFÖY İKİNCİ KISA VADELİ KATILIM SERBEST (TL) FON",
+   "akis_tl": 5016096323,
+   "buyukluk_tl": 55899065358,
+   "pay_degisim": 0.0986,
+   "yatirimci_fark": -2
+  },
   {
    "kod": "PUC",
    "unvan": "AK PORTFÖY BİRİNCİ KISA VADELİ SERBEST (TL)  FON",
@@ -10152,6 +10160,14 @@
    "yatirimci_fark": 8
   },
   {
+   "kod": "KZL",
+   "unvan": "KUVEYT TÜRK PORTFÖY ALTIN KATILIM FONU",
+   "akis_tl": 264196224,
+   "buyukluk_tl": 64810929487,
+   "pay_degisim": 0.0041,
+   "yatirimci_fark": -73
+  },
+  {
    "kod": "YHT",
    "unvan": "YAPI KREDİ PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU",
    "akis_tl": 262348636,
@@ -10198,6 +10214,14 @@
    "buyukluk_tl": 30888618820,
    "pay_degisim": 0.0076,
    "yatirimci_fark": -4
+  },
+  {
+   "kod": "KAV",
+   "unvan": "KUVEYT TÜRK PORTFÖY ALTINCI KATILIM SERBEST (DÖVİZ-AVRO) FON",
+   "akis_tl": 230318043,
+   "buyukluk_tl": 15291028010,
+   "pay_degisim": 0.0153,
+   "yatirimci_fark": 1
   },
   {
    "kod": "UNT",
@@ -10320,6 +10344,14 @@
    "yatirimci_fark": 11
   },
   {
+   "kod": "VKI",
+   "unvan": "VAKIF KATILIM PORTFÖY İKİNCİ KISA VADELİ KATILIM SERBEST (TL) FON",
+   "akis_tl": 75294745,
+   "buyukluk_tl": 3375793788,
+   "pay_degisim": 0.0228,
+   "yatirimci_fark": -1
+  },
+  {
    "kod": "IDL",
    "unvan": "AKTİF PORTFÖY PARA PİYASASI (TL) FONU",
    "akis_tl": 74101346,
@@ -10366,6 +10398,14 @@
    "buyukluk_tl": 1833951405,
    "pay_degisim": 0.0343,
    "yatirimci_fark": 2
+  },
+  {
+   "kod": "HTS",
+   "unvan": "HSBC PORTFÖY ALTINCI SERBEST (DÖVİZ) FON",
+   "akis_tl": 57782767,
+   "buyukluk_tl": 4686480892,
+   "pay_degisim": 0.0125,
+   "yatirimci_fark": -3
   },
   {
    "kod": "OJB",
@@ -10416,6 +10456,14 @@
    "yatirimci_fark": 3
   },
   {
+   "kod": "DK1",
+   "unvan": "KUVEYT TÜRK PORTFÖY DÜNYA KATILIM BANKASI KISA VADELİ KATILIM SERBEST FON",
+   "akis_tl": 40002516,
+   "buyukluk_tl": 1344490121,
+   "pay_degisim": 0.0307,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "GBL",
    "unvan": "AZİMUT PYŞ KISA VADELİ BORÇLANMA ARAÇLARI FONU",
    "akis_tl": 35645191,
@@ -10430,6 +10478,14 @@
    "buyukluk_tl": 4192736895,
    "pay_degisim": 0.0083,
    "yatirimci_fark": 26
+  },
+  {
+   "kod": "KDS",
+   "unvan": "KUVEYT TÜRK PORTFÖY YEDİNCİ KATILIM SERBEST (DÖVİZ) FON",
+   "akis_tl": 33382060,
+   "buyukluk_tl": 26276650095,
+   "pay_degisim": 0.0013,
+   "yatirimci_fark": 0
   },
   {
    "kod": "GPL",
@@ -10450,8 +10506,8 @@
   {
    "kod": "HME",
    "unvan": "HSBC PORTFÖY DÖRDÜNCÜ SERBEST (DÖVİZ) FON",
-   "akis_tl": 31209606,
-   "buyukluk_tl": 28577285431,
+   "akis_tl": 31209604,
+   "buyukluk_tl": 28577282767,
    "pay_degisim": 0.0011,
    "yatirimci_fark": -1
   },
@@ -10506,8 +10562,8 @@
   {
    "kod": "RBL",
    "unvan": "QNB PORTFÖY ROBOTİK VE BLOCKCHAİN TEKNOLOJİLERİ SERBEST FON",
-   "akis_tl": 20293383,
-   "buyukluk_tl": 192038850,
+   "akis_tl": 20279208,
+   "buyukluk_tl": 191904755,
    "pay_degisim": 0.1182,
    "yatirimci_fark": 1
   },
@@ -10560,6 +10616,14 @@
    "yatirimci_fark": -29
   },
   {
+   "kod": "KTJ",
+   "unvan": "KUVEYT TÜRK PORTFÖY TEKNOLOJİ KATILIM FONU",
+   "akis_tl": 14797134,
+   "buyukluk_tl": 1347808038,
+   "pay_degisim": 0.0111,
+   "yatirimci_fark": -30
+  },
+  {
    "kod": "PRV",
    "unvan": "ASTRA PORTFÖY PARA PİYASASI SERBEST FON",
    "akis_tl": 13319876,
@@ -10584,6 +10648,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "GO6",
+   "unvan": "ONE PORTFÖY PARA PİYASASI (TL) FONU",
+   "akis_tl": 12181309,
+   "buyukluk_tl": 605448080,
+   "pay_degisim": 0.0205,
+   "yatirimci_fark": -2
+  },
+  {
    "kod": "KMF",
    "unvan": "AZİMUT PORTFÖY ALTIN KATILIM FONU",
    "akis_tl": 11769587,
@@ -10606,6 +10678,14 @@
    "buyukluk_tl": 19379440609,
    "pay_degisim": 0.0005,
    "yatirimci_fark": -1
+  },
+  {
+   "kod": "ARL",
+   "unvan": "AK PORTFÖY BİRİNCİ FON SEPETİ FONU",
+   "akis_tl": 9660460,
+   "buyukluk_tl": 4559630105,
+   "pay_degisim": 0.0021,
+   "yatirimci_fark": 12
   },
   {
    "kod": "PLR",
@@ -10688,6 +10768,30 @@
    "yatirimci_fark": 55
   },
   {
+   "kod": "KSR",
+   "unvan": "KUVEYT TÜRK PORTFÖY SÜRDÜRÜLEBİLİRLİK KATILIM FONU",
+   "akis_tl": 6734965,
+   "buyukluk_tl": 177043383,
+   "pay_degisim": 0.0395,
+   "yatirimci_fark": -5
+  },
+  {
+   "kod": "SGT",
+   "unvan": "GARANTİ PORTFÖY SİBER GÜVENLİK TEKNOLOJİLERİ DEĞİŞKEN FON",
+   "akis_tl": 6512441,
+   "buyukluk_tl": 408773106,
+   "pay_degisim": 0.0162,
+   "yatirimci_fark": 37
+  },
+  {
+   "kod": "VKK",
+   "unvan": "VAKIF KATILIM PORTFÖY KİRA SERTİFİKALARI KATILIM FONU",
+   "akis_tl": 6198160,
+   "buyukluk_tl": 327564669,
+   "pay_degisim": 0.0193,
+   "yatirimci_fark": 9
+  },
+  {
    "kod": "YBS",
    "unvan": "YAPI KREDİ PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU",
    "akis_tl": 6088002,
@@ -10718,6 +10822,14 @@
    "buyukluk_tl": 846021053,
    "pay_degisim": 0.0059,
    "yatirimci_fark": 2
+  },
+  {
+   "kod": "VPP",
+   "unvan": "VEGA PORTFÖY PARLA SERBEST (DÖVİZ) FON",
+   "akis_tl": 4707637,
+   "buyukluk_tl": 1095588810,
+   "pay_degisim": 0.0043,
+   "yatirimci_fark": -1
   },
   {
    "kod": "NSA",
@@ -10800,6 +10912,14 @@
    "yatirimci_fark": 10
   },
   {
+   "kod": "FTL",
+   "unvan": "ONE PORTFÖY PARA PİYASASI KATILIM FONU",
+   "akis_tl": 2847340,
+   "buyukluk_tl": 315444567,
+   "pay_degisim": 0.0091,
+   "yatirimci_fark": 3
+  },
+  {
    "kod": "EKF",
    "unvan": "ASTRA PORTFÖY KİRA SERTİFİKASI KATILIM (TL) FONU",
    "akis_tl": 2749889,
@@ -10810,8 +10930,8 @@
   {
    "kod": "TOT",
    "unvan": "TEB PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU",
-   "akis_tl": 2590883,
-   "buyukluk_tl": 176499607,
+   "akis_tl": 2590837,
+   "buyukluk_tl": 176496490,
    "pay_degisim": 0.0149,
    "yatirimci_fark": 3
   },
@@ -10822,6 +10942,22 @@
    "buyukluk_tl": 2376410190,
    "pay_degisim": 0.0011,
    "yatirimci_fark": -12
+  },
+  {
+   "kod": "KLU",
+   "unvan": "KUVEYT TÜRK PORTFÖY PARA PİYASASI KATILIM (TL) FONU",
+   "akis_tl": 2543456,
+   "buyukluk_tl": 79751214116,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 35
+  },
+  {
+   "kod": "TPJ",
+   "unvan": "TEB PORTFÖY BİRİNCİ SERBEST (DÖVİZ) FON",
+   "akis_tl": 2512014,
+   "buyukluk_tl": 2446271256,
+   "pay_degisim": 0.001,
+   "yatirimci_fark": -4
   },
   {
    "kod": "KNI",
@@ -10848,6 +10984,14 @@
    "yatirimci_fark": 32
   },
   {
+   "kod": "FD1",
+   "unvan": "ONE PORTFÖY BİRİNCİ DEĞİŞKEN FON",
+   "akis_tl": 2084037,
+   "buyukluk_tl": 7221172,
+   "pay_degisim": 0.4057,
+   "yatirimci_fark": 2
+  },
+  {
    "kod": "BBP",
    "unvan": "ALLBATROSS PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI FONU",
    "akis_tl": 2040158,
@@ -10858,8 +11002,8 @@
   {
    "kod": "RPD",
    "unvan": "RE-PIE PORTFÖY BİRİNCİ DEĞİŞKEN FON",
-   "akis_tl": 2028111,
-   "buyukluk_tl": 79628698,
+   "akis_tl": 2027723,
+   "buyukluk_tl": 79613446,
    "pay_degisim": 0.0261,
    "yatirimci_fark": -2
   },
@@ -10870,6 +11014,14 @@
    "buyukluk_tl": 174617124,
    "pay_degisim": 0.0106,
    "yatirimci_fark": 1
+  },
+  {
+   "kod": "ARM",
+   "unvan": "AK PORTFÖY İKİNCİ FON SEPETİ FONU",
+   "akis_tl": 1706804,
+   "buyukluk_tl": 3010738176,
+   "pay_degisim": 0.0006,
+   "yatirimci_fark": 11
   },
   {
    "kod": "BVF",
@@ -10904,20 +11056,20 @@
    "yatirimci_fark": -8
   },
   {
+   "kod": "KTN",
+   "unvan": "KUVEYT TÜRK PORTFÖY KİRA SERTİFİKALARI KATILIM (TL) FONU",
+   "akis_tl": 1381032,
+   "buyukluk_tl": 321018347,
+   "pay_degisim": 0.0043,
+   "yatirimci_fark": 3
+  },
+  {
    "kod": "DPK",
    "unvan": "DENİZ PORTFÖY KİRA SERTİFİKALARI KATILIM (TL) FONU",
    "akis_tl": 1373164,
    "buyukluk_tl": 829371051,
    "pay_degisim": 0.0017,
    "yatirimci_fark": 2
-  },
-  {
-   "kod": "FTL",
-   "unvan": "ONE PORTFÖY PARA PİYASASI KATILIM FONU",
-   "akis_tl": 1229970,
-   "buyukluk_tl": 315444567,
-   "pay_degisim": 0.0039,
-   "yatirimci_fark": 3
   },
   {
    "kod": "OBR",
@@ -10971,7 +11123,7 @@
    "kod": "OSL",
    "unvan": "OSMANLI PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU",
    "akis_tl": 926026,
-   "buyukluk_tl": 1069407038,
+   "buyukluk_tl": 1069406744,
    "pay_degisim": 0.0009,
    "yatirimci_fark": -44
   },
@@ -11018,8 +11170,8 @@
   {
    "kod": "HOY",
    "unvan": "HSBC PORTFÖY YABANCI BYF FON SEPETI",
-   "akis_tl": 720181,
-   "buyukluk_tl": 1221240900,
+   "akis_tl": 722089,
+   "buyukluk_tl": 1224472488,
    "pay_degisim": 0.0006,
    "yatirimci_fark": 1
   },
@@ -11056,6 +11208,22 @@
    "yatirimci_fark": 1
   },
   {
+   "kod": "VMV",
+   "unvan": "VEGA PORTFÖY MAVİ SERBEST FON",
+   "akis_tl": 551437,
+   "buyukluk_tl": 8105580269,
+   "pay_degisim": 0.0001,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KPP",
+   "unvan": "KARE PORTFÖY PARA PİYASASI FONU",
+   "akis_tl": 530831,
+   "buyukluk_tl": 240834010,
+   "pay_degisim": 0.0022,
+   "yatirimci_fark": 1
+  },
+  {
    "kod": "AFV",
    "unvan": "AK PORTFÖY AVRUPA YABANCI HİSSE SENEDİ FONU",
    "akis_tl": 439458,
@@ -11080,10 +11248,18 @@
    "yatirimci_fark": -24
   },
   {
+   "kod": "OFS",
+   "unvan": "OYAK PORTFÖY BİRİNCİ FON SEPETİ FONU",
+   "akis_tl": 348733,
+   "buyukluk_tl": 184418665,
+   "pay_degisim": 0.0019,
+   "yatirimci_fark": 1
+  },
+  {
    "kod": "GUF",
    "unvan": "İŞ PORTFÖY GÜMÜŞ FON SEPETİ FONU",
-   "akis_tl": 334617,
-   "buyukluk_tl": 486957995,
+   "akis_tl": 334259,
+   "buyukluk_tl": 486437822,
    "pay_degisim": 0.0007,
    "yatirimci_fark": -7
   },
@@ -11104,20 +11280,20 @@
    "yatirimci_fark": -3
   },
   {
+   "kod": "DSP",
+   "unvan": "DENİZ PORTFÖY DENGELİ FON SEPETİ FONU",
+   "akis_tl": 309934,
+   "buyukluk_tl": 100740812,
+   "pay_degisim": 0.0031,
+   "yatirimci_fark": -4
+  },
+  {
    "kod": "IVY",
    "unvan": "İSTANBUL PORTFÖY BLOCKCHAIN TEKNOLOJİLERİ DEĞİŞKEN FON",
    "akis_tl": 308608,
    "buyukluk_tl": 442884878,
    "pay_degisim": 0.0007,
    "yatirimci_fark": -26
-  },
-  {
-   "kod": "DSP",
-   "unvan": "DENİZ PORTFÖY DENGELİ FON SEPETİ FONU",
-   "akis_tl": 308461,
-   "buyukluk_tl": 100262009,
-   "pay_degisim": 0.0031,
-   "yatirimci_fark": -4
   },
   {
    "kod": "KIE",
@@ -11130,8 +11306,8 @@
   {
    "kod": "ZND",
    "unvan": "ZİRAAT PORTFÖY NADİR TOPRAK ELEMENTLERİ VE STRATEJİK METALLER FON SEPETİ FONU",
-   "akis_tl": 294430,
-   "buyukluk_tl": 18865164,
+   "akis_tl": 295281,
+   "buyukluk_tl": 18919714,
    "pay_degisim": 0.0159,
    "yatirimci_fark": 7
   },
@@ -11208,6 +11384,14 @@
    "yatirimci_fark": 6
   },
   {
+   "kod": "KPU",
+   "unvan": "KUVEYT TÜRK PORTFÖY İKİNCİ KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": 195723,
+   "buyukluk_tl": 278268501,
+   "pay_degisim": 0.0007,
+   "yatirimci_fark": -11
+  },
+  {
    "kod": "ACC",
    "unvan": "İSTANBUL PORTFÖY DÖRDÜNCÜ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN)",
    "akis_tl": 195336,
@@ -11234,8 +11418,8 @@
   {
    "kod": "OLE",
    "unvan": "OSMANLI PORTFÖY BİRİNCİ FON SEPETİ FONU",
-   "akis_tl": 148650,
-   "buyukluk_tl": 312799088,
+   "akis_tl": 149110,
+   "buyukluk_tl": 313767860,
    "pay_degisim": 0.0005,
    "yatirimci_fark": 0
   },
@@ -11254,6 +11438,14 @@
    "buyukluk_tl": 71388412,
    "pay_degisim": 0.002,
    "yatirimci_fark": -5
+  },
+  {
+   "kod": "TIP",
+   "unvan": "TEB PORTFÖY ING BANK ÖZEL BANKACILIK VE PLATİNUM SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 136371,
+   "buyukluk_tl": 3885577018,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 1
   },
   {
    "kod": "TND",
@@ -11314,8 +11506,8 @@
   {
    "kod": "TMZ",
    "unvan": "İŞ PORTFÖY SÜRDÜRÜLEBİLİRLİK VE TARIM FON SEPETİ FONU",
-   "akis_tl": 78630,
-   "buyukluk_tl": 39333934,
+   "akis_tl": 78906,
+   "buyukluk_tl": 39472277,
    "pay_degisim": 0.002,
    "yatirimci_fark": -6
   },
@@ -11338,8 +11530,8 @@
   {
    "kod": "ZPC",
    "unvan": "ZİRAAT PORTFÖY FON SEPETİ FONU",
-   "akis_tl": 73535,
-   "buyukluk_tl": 2777761627,
+   "akis_tl": 73537,
+   "buyukluk_tl": 2777817346,
    "pay_degisim": 0.0,
    "yatirimci_fark": -5
   },
@@ -11363,7 +11555,7 @@
    "kod": "OLD",
    "unvan": "QNB PORTFÖY TEMİZ ENERJİ VE SU FON SEPETİ FONU",
    "akis_tl": 59970,
-   "buyukluk_tl": 106982886,
+   "buyukluk_tl": 106983270,
    "pay_degisim": 0.0006,
    "yatirimci_fark": -10
   },
@@ -11386,8 +11578,8 @@
   {
    "kod": "FFP",
    "unvan": "QNB PORTFÖY FON SEPETİ FONU",
-   "akis_tl": 47492,
-   "buyukluk_tl": 1625563461,
+   "akis_tl": 47632,
+   "buyukluk_tl": 1630353813,
    "pay_degisim": 0.0,
    "yatirimci_fark": -1
   },
@@ -11414,6 +11606,22 @@
    "buyukluk_tl": 354801984,
    "pay_degisim": 0.0001,
    "yatirimci_fark": -19
+  },
+  {
+   "kod": "GVA",
+   "unvan": "GARANTİ PORTFÖY ELEKTRİKLİ VE OTONOM ARAÇLAR DEĞİŞKEN FON",
+   "akis_tl": 44611,
+   "buyukluk_tl": 70725000,
+   "pay_degisim": 0.0006,
+   "yatirimci_fark": -3
+  },
+  {
+   "kod": "GO9",
+   "unvan": "ONE PORTFÖY BİRİNCİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": 43197,
+   "buyukluk_tl": 118669916,
+   "pay_degisim": 0.0004,
+   "yatirimci_fark": 0
   },
   {
    "kod": "ZBD",
@@ -11490,8 +11698,8 @@
   {
    "kod": "TEJ",
    "unvan": "AZİMUT PORTFÖY TEKNOLOJİ FON SEPETİ FONU",
-   "akis_tl": 28141,
-   "buyukluk_tl": 500132632,
+   "akis_tl": 28174,
+   "buyukluk_tl": 500721059,
    "pay_degisim": 0.0001,
    "yatirimci_fark": -1
   },
@@ -11514,10 +11722,18 @@
   {
    "kod": "GBZ",
    "unvan": "AZİMUT PORTFÖY EMTİA FON SEPETİ FONU",
-   "akis_tl": 22049,
-   "buyukluk_tl": 549892169,
+   "akis_tl": 22096,
+   "buyukluk_tl": 551057808,
    "pay_degisim": 0.0,
    "yatirimci_fark": -2
+  },
+  {
+   "kod": "GPI",
+   "unvan": "GARANTİ PORTFÖY İKİNCİ DEĞİŞKEN FON",
+   "akis_tl": 21016,
+   "buyukluk_tl": 679712717,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": -5
   },
   {
    "kod": "BVI",
@@ -11552,6 +11768,14 @@
    "yatirimci_fark": 1
   },
   {
+   "kod": "GID",
+   "unvan": "GARANTİ PORTFÖY İNŞAAT SEKTÖRÜ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": 13819,
+   "buyukluk_tl": 23291957,
+   "pay_degisim": 0.0006,
+   "yatirimci_fark": -4
+  },
+  {
    "kod": "KRR",
    "unvan": "İŞ PORTFÖY KARMA FON",
    "akis_tl": 13786,
@@ -11584,6 +11808,14 @@
    "yatirimci_fark": 1
   },
   {
+   "kod": "MBL",
+   "unvan": "MEKSA PORTFÖY İKİNCİ DEĞİŞKEN FON",
+   "akis_tl": 12382,
+   "buyukluk_tl": 23823833,
+   "pay_degisim": 0.0005,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "OYT",
    "unvan": "OYAK PORTFÖY BİRİNCİ SERBEST FON",
    "akis_tl": 12135,
@@ -11610,10 +11842,18 @@
   {
    "kod": "OYS",
    "unvan": "OYAK PORTFÖY ÜÇÜNCÜ SERBEST (TL) FON",
-   "akis_tl": 11168,
-   "buyukluk_tl": 12903233889,
+   "akis_tl": 11170,
+   "buyukluk_tl": 12905722028,
    "pay_degisim": 0.0,
    "yatirimci_fark": 3
+  },
+  {
+   "kod": "ODV",
+   "unvan": "AK PORTFÖY ÜÇÜNCÜ FON SEPETİ FONU",
+   "akis_tl": 10429,
+   "buyukluk_tl": 1513564580,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 5
   },
   {
    "kod": "KH1",
@@ -11688,18 +11928,10 @@
    "yatirimci_fark": -4
   },
   {
-   "kod": "BPV",
-   "unvan": "BTCTURK PORTFÖY PARA PİYASASI (TL) FONU",
-   "akis_tl": 6950,
-   "buyukluk_tl": 91903824,
-   "pay_degisim": 0.0001,
-   "yatirimci_fark": 3
-  },
-  {
    "kod": "ZTG",
    "unvan": "ZİRAAT PORTFÖY TARIM VE GIDA FON SEPETİ FONU",
-   "akis_tl": 5275,
-   "buyukluk_tl": 26947119,
+   "akis_tl": 5286,
+   "buyukluk_tl": 27005041,
    "pay_degisim": 0.0002,
    "yatirimci_fark": -3
   },
@@ -11720,12 +11952,28 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "MJB",
+   "unvan": "AKTİF PORTFÖY BİRİNCİ FON SEPETİ FONU",
+   "akis_tl": 4803,
+   "buyukluk_tl": 43782119,
+   "pay_degisim": 0.0001,
+   "yatirimci_fark": -2
+  },
+  {
    "kod": "ICO",
    "unvan": "İNCİR PORTFÖY BİRİNCİ FON SEPETİ FONU",
-   "akis_tl": 4501,
-   "buyukluk_tl": 107431405,
+   "akis_tl": 4513,
+   "buyukluk_tl": 107717999,
    "pay_degisim": 0.0,
    "yatirimci_fark": 1
+  },
+  {
+   "kod": "VHS",
+   "unvan": "VAKIF KATILIM PORTFÖY KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": 4259,
+   "buyukluk_tl": 47726629,
+   "pay_degisim": 0.0001,
+   "yatirimci_fark": -2
   },
   {
    "kod": "GIE",
@@ -11738,8 +11986,8 @@
   {
    "kod": "ZSG",
    "unvan": "ZİRAAT PORTFÖY ESG SÜRDÜRÜLEBİLİRLİK FON SEPETİ FONU",
-   "akis_tl": 3638,
-   "buyukluk_tl": 42045436,
+   "akis_tl": 3644,
+   "buyukluk_tl": 42109480,
    "pay_degisim": 0.0001,
    "yatirimci_fark": -2
   },
@@ -11776,10 +12024,18 @@
    "yatirimci_fark": -1
   },
   {
+   "kod": "YZE",
+   "unvan": "BTCTURK PORTFÖY YAPAY ZEKA TEKNOLOJİLERİ ŞİRKETLERİ DEĞİŞKEN FON",
+   "akis_tl": 2484,
+   "buyukluk_tl": 10894246,
+   "pay_degisim": 0.0002,
+   "yatirimci_fark": 1
+  },
+  {
    "kod": "RFM",
    "unvan": "ROTA PORTFÖY ENERJİ VE METAL FON SEPETİ FONU",
-   "akis_tl": 2137,
-   "buyukluk_tl": 38488169,
+   "akis_tl": 2138,
+   "buyukluk_tl": 38506977,
    "pay_degisim": 0.0001,
    "yatirimci_fark": -3
   },
@@ -11808,10 +12064,18 @@
    "yatirimci_fark": 1
   },
   {
+   "kod": "VHK",
+   "unvan": "V PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": 1902,
+   "buyukluk_tl": 12211164,
+   "pay_degisim": 0.0002,
+   "yatirimci_fark": 1
+  },
+  {
    "kod": "NEE",
    "unvan": "NEO PORTFÖY ENERJİ VE EMTİA ŞİRKETLERİ DEĞİŞKEN FON",
-   "akis_tl": 1812,
-   "buyukluk_tl": 69840462,
+   "akis_tl": 1804,
+   "buyukluk_tl": 69546481,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -11872,6 +12136,14 @@
    "yatirimci_fark": -3
   },
   {
+   "kod": "KYA",
+   "unvan": "KARE PORTFÖY HİSSE SENEDİ FONU(HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": 992,
+   "buyukluk_tl": 33448528,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": -2
+  },
+  {
    "kod": "MPE",
    "unvan": "MT PORTFÖY PARA PİYASASI KATILIM (TL) FONU",
    "akis_tl": 980,
@@ -11906,8 +12178,8 @@
   {
    "kod": "IUH",
    "unvan": "INVEO PORTFÖY DÖNÜŞTÜRÜCÜ TEKNOLOJİLER FON SEPETİ FONU",
-   "akis_tl": 725,
-   "buyukluk_tl": 7266063,
+   "akis_tl": 735,
+   "buyukluk_tl": 7369012,
    "pay_degisim": 0.0001,
    "yatirimci_fark": -2
   },
@@ -12024,6 +12296,14 @@
    "yatirimci_fark": -2
   },
   {
+   "kod": "YCY",
+   "unvan": "İSTANBUL PORTFÖY KATILIM FON SEPETİ FONU",
+   "akis_tl": 198,
+   "buyukluk_tl": 340609830,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 1
+  },
+  {
    "kod": "DLD",
    "unvan": "DENİZ PORTFÖY SÜRDÜRÜLEBİLİRLİK HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 195,
@@ -12128,6 +12408,14 @@
    "yatirimci_fark": 1
   },
   {
+   "kod": "GNZ",
+   "unvan": "AK PORTFÖY ING Z KUŞAĞI FON SEPETİ ÖZEL FONU",
+   "akis_tl": 2,
+   "buyukluk_tl": 1799013,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": -1
+  },
+  {
    "kod": "AAS",
    "unvan": "ATA PORTFÖY FON SEPETİ SERBEST FONU",
    "akis_tl": 0,
@@ -12171,7 +12459,7 @@
    "kod": "AC3",
    "unvan": "PARDUS PORTFÖY ÜÇÜNCÜ SERBEST (DÖVİZ) FON",
    "akis_tl": 0,
-   "buyukluk_tl": 123005055,
+   "buyukluk_tl": 124781746,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -12243,7 +12531,7 @@
    "kod": "AHV",
    "unvan": "AZİMUT PORTFÖY DENGELİ FON SEPETİ FONU",
    "akis_tl": 0,
-   "buyukluk_tl": 118255269,
+   "buyukluk_tl": 118677452,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -12251,7 +12539,7 @@
    "kod": "AHZ",
    "unvan": "AZİMUT PORTFÖY ATAK FON SEPETİ SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 102987880,
+   "buyukluk_tl": 103305029,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -12284,6 +12572,14 @@
    "unvan": "ALBARAKA PORTFÖY ALBARAKA TÜRK KISA VADELİ KATILIM SERBEST (TL) FON",
    "akis_tl": 0,
    "buyukluk_tl": 1431492239,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "AL6",
+   "unvan": "VAKIF KATILIM PORTFÖY BİRİNCİ KISA VADELİ KATILIM SERBEST (TL) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 6266570109,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -12356,6 +12652,14 @@
    "unvan": "AZİMUT PORTFÖY İKİNCİ DEĞİŞKEN FON",
    "akis_tl": 0,
    "buyukluk_tl": 946691509,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "AVC",
+   "unvan": "ATA PORTFÖY İKİNCİ SERBEST (TL) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 131896726,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -12467,7 +12771,7 @@
    "kod": "BFE",
    "unvan": "ALLBATROSS PORTFÖY BİRİNCİ FON SEPETİ FONU",
    "akis_tl": 0,
-   "buyukluk_tl": 1868605,
+   "buyukluk_tl": 1872260,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -12584,6 +12888,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "BRZ",
+   "unvan": "TEB PORTFÖY BURGAZ SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 1629266657,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "BSA",
    "unvan": "İŞ PORTFÖY BAŞAK SERBEST ÖZEL FON",
    "akis_tl": 0,
@@ -12667,7 +12979,7 @@
    "kod": "BVC",
    "unvan": "AK PORTFÖY BİRİNCİ SERBEST (TL) ÖZEL FON",
    "akis_tl": 0,
-   "buyukluk_tl": 7839379138,
+   "buyukluk_tl": 7839252143,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -12971,7 +13283,7 @@
    "kod": "DHM",
    "unvan": "DENİZ PORTFÖY ESG-SÜRDÜRÜLEBİLİRLİK FON SEPETİ FONU",
    "akis_tl": 0,
-   "buyukluk_tl": 20177273,
+   "buyukluk_tl": 20234021,
    "pay_degisim": 0.0,
    "yatirimci_fark": -3
   },
@@ -13195,7 +13507,7 @@
    "kod": "DP4",
    "unvan": "DENİZ PORTFÖY GİZEM SERBEST (DÖVİZ) ÖZEL FON",
    "akis_tl": 0,
-   "buyukluk_tl": 580784222,
+   "buyukluk_tl": 580850324,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -13267,7 +13579,7 @@
    "kod": "DPL",
    "unvan": "DENİZ PORTFÖY NİL SERBEST (DÖVİZ) ÖZEL FON",
    "akis_tl": 0,
-   "buyukluk_tl": 2399974034,
+   "buyukluk_tl": 2399988175,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -13291,7 +13603,7 @@
    "kod": "DRA",
    "unvan": "NEO PORTFÖY DORA SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 34999947,
+   "buyukluk_tl": 35053931,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -13584,10 +13896,10 @@
    "yatirimci_fark": 0
   },
   {
-   "kod": "EYT",
-   "unvan": "AKTİF PORTFÖY İKİNCİ FON SEPETİ FONU",
+   "kod": "EZM",
+   "unvan": "KUVEYT TÜRK PORTFÖY EZM KATILIM SERBEST (DÖVİZ) ÖZEL FON",
    "akis_tl": 0,
-   "buyukluk_tl": 20908078,
+   "buyukluk_tl": 4753087,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -13603,7 +13915,7 @@
    "kod": "FBN",
    "unvan": "FİBA PORTFÖY SAFİR SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 1619571097,
+   "buyukluk_tl": 1619501571,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -13728,6 +14040,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "FR1",
+   "unvan": "ONE PORTFÖY BİRİNCİ SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 480,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "FRA",
    "unvan": "AZİMUT PORTFÖY MAB SERBEST FON",
    "akis_tl": 0,
@@ -13804,6 +14124,14 @@
    "unvan": "FONMAP PORTFÖY SERBEST (DÖVİZ) FON",
    "akis_tl": 0,
    "buyukluk_tl": 37184,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "FSU",
+   "unvan": "TERA PORTFÖY FON SEPETİ FONU",
+   "akis_tl": 0,
+   "buyukluk_tl": 936553444,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -13920,10 +14248,170 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "GAC",
+   "unvan": "GARANTİ PORTFÖY YİRMİBİRİNCİ SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 448238378,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GAJ",
+   "unvan": "GARANTİ PORTFÖY YİRMİÜÇÜNCÜ SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 535316314,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "GAN",
    "unvan": "INVEO PORTFÖY ALFON SERBEST FON",
    "akis_tl": 0,
    "buyukluk_tl": 947390,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GAU",
+   "unvan": "GARANTİ PORTFÖY YİRMİNCİ SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 2295590950,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GAV",
+   "unvan": "GARANTİ PORTFÖY YİRMİİKİNCİ SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 258345196,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GBP",
+   "unvan": "GARANTİ PORTFÖY YİRMİALTINCI SERBEST (DÖVİZ-AVRO) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 3680837283,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GCA",
+   "unvan": "GARANTİ PORTFÖY HM SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 815901546,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GCC",
+   "unvan": "GARANTİ PORTFÖY YİRMİSEKİZİNCİ SERBEST ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 1184488887,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GCI",
+   "unvan": "GARANTİ PORTFÖY KARŞIYAKA SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 231594290,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GCZ",
+   "unvan": "GARANTİ PORTFÖY ZM SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 12665768,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GDJ",
+   "unvan": "GARANTİ PORTFÖY DÖRTLÜ SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 535525317,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GDP",
+   "unvan": "GARANTİ PORTFÖY DOKUZUNCU SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 1637257221,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GEC",
+   "unvan": "GARANTİ PORTFÖY SOYKAN SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 183748305,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GEZ",
+   "unvan": "GARANTİ PORTFÖY ERN SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 437749933,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GFB",
+   "unvan": "GARANTİ PORTFÖY MISIRLI SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 429681663,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GFD",
+   "unvan": "GARANTİ PORTFÖY BAL SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 113268009,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GFI",
+   "unvan": "GARANTİ PORTFÖY YKT SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 1731848369,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GFL",
+   "unvan": "GARANTİ PORTFÖY MİA SERBEST ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 285008001,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GFN",
+   "unvan": "GARANTİ PORTFÖY DAPEİ SERBEST  (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 962489068,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GFY",
+   "unvan": "GARANTİ PORTFÖY OL SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 427032191,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GGA",
+   "unvan": "GARANTİ PORTFÖY YEDİNCİ SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 7998604042,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -13936,10 +14424,98 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "GGD",
+   "unvan": "GARANTİ PORTFÖY SEKİZİNCİ SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 6198134463,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GGM",
+   "unvan": "GARANTİ PORTFÖY GMS SERBEST ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 3212210983,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GGN",
+   "unvan": "GARANTİ PORTFÖY AYDOĞAN SERBEST(DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 517146597,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GGP",
+   "unvan": "GARANTİ PORTFÖY ALTINCI SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 4880,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GGR",
+   "unvan": "GARANTİ PORTFÖY ONİKİNCİ SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 1630127116,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GJA",
+   "unvan": "GARANTİ PORTFÖY ONYEDİNCİ SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 988340184,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GJD",
+   "unvan": "GARANTİ PORTFÖY ORTAS SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 426381374,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GJE",
+   "unvan": "GARANTİ PORTFÖY ECZ SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 32594724,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GJF",
+   "unvan": "GARANTİ PORTFÖY BEREKET SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 232666980,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "GJM",
    "unvan": "GLOBAL MD PORTFÖY ADA SERBEST FON",
    "akis_tl": 0,
    "buyukluk_tl": 353323080,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GJO",
+   "unvan": "GARANTİ PORTFÖY ONALTINCI SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 620362315,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GKK",
+   "unvan": "GARANTİ PORTFÖY ONDÖRDÜNCÜ SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 2117291191,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -13952,10 +14528,10 @@
    "yatirimci_fark": 0
   },
   {
-   "kod": "GLC",
-   "unvan": "AKTİF PORTFÖY ÜÇÜNCÜ FON SEPETİ FONU",
+   "kod": "GLL",
+   "unvan": "GOLDEN GLOBAL PORTFÖY ALTIN KATILIM FONU",
    "akis_tl": 0,
-   "buyukluk_tl": 1705057,
+   "buyukluk_tl": 7749119,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -13964,6 +14540,14 @@
    "unvan": "ATLAS PORTFÖY ÜÇÜNCÜ SERBEST (TL) FON",
    "akis_tl": 0,
    "buyukluk_tl": 413267,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GLP",
+   "unvan": "GARANTİ PORTFÖY PRUVA SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 595400306,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -14008,6 +14592,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "GMP",
+   "unvan": "GARANTİ PORTFÖY GM SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 1351015052,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "GMZ",
    "unvan": "İŞ PORTFÖY MZ SERBEST ÖZEL FON",
    "akis_tl": 0,
@@ -14024,10 +14616,34 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "GNL",
+   "unvan": "GARANTİ PORTFÖY UNL SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 1863480704,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "GO4",
    "unvan": "ONE PORTFÖY DÖRDÜNCÜ FON SEPETİ FONU",
    "akis_tl": 0,
-   "buyukluk_tl": 24561124,
+   "buyukluk_tl": 24601319,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GOF",
+   "unvan": "GARANTİ PORTFÖY AGRESİF SERBEST (DÖVİZ) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 376202507,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GOK",
+   "unvan": "GOLDEN GLOBAL PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM FONU",
+   "akis_tl": 0,
+   "buyukluk_tl": 41381166,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -14036,6 +14652,30 @@
    "unvan": "AZİMUT PORTFÖY AEB SERBEST (TL) ÖZEL FON",
    "akis_tl": 0,
    "buyukluk_tl": 117718109,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GPH",
+   "unvan": "GARANTİ PORTFÖY ONSEKİZİNCİ SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 2814725,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GPJ",
+   "unvan": "GARANTİ PORTFÖY PORTAKAL SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 820948169,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GPM",
+   "unvan": "GARANTİ PORTFÖY MİB SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 1359025797,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -14064,12 +14704,148 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "GSR",
+   "unvan": "GARANTİ PORTFÖY EGL SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 281037427,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GTK",
+   "unvan": "GARANTİ PORTFÖY KAMU BORÇLANMA ARAÇLARI ÖZEL FONU",
+   "akis_tl": 0,
+   "buyukluk_tl": 30729798870,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GTN",
+   "unvan": "GARANTİ PORTFÖY GTH SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 1545107203,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GUA",
+   "unvan": "GARANTİ PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 2226636982,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GVB",
+   "unvan": "GARANTİ PORTFÖY ACE SERBEST (DÖVİZ-ABD DOLARI) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 3727535006,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GVC",
+   "unvan": "GARANTİ PORTFÖY ERG SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 320707790,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GVD",
+   "unvan": "GARANTİ PORTFÖY KARABAĞLI SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 405652,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GVL",
+   "unvan": "GARANTİ  PORTFÖY ZYT SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 555817866,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GVZ",
+   "unvan": "GARANTİ PORTFÖY ACE SERBEST (DÖVİZ-AVRO) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 399215419,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GYC",
+   "unvan": "GARANTİ PORTFÖY YİRMİBEŞİNCİ SERBEST ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 22901972381,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GYG",
+   "unvan": "GARANTİ PORTFÖY TEKOS SERBEST (DÖVİZ-AVRO) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 488340203,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GYN",
+   "unvan": "GARANTİ PORTFÖY HCR SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 1475232290,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GYR",
+   "unvan": "GARANTİ PORTFÖY TEKOS SERBEST (DÖVİZ-ABD DOLARI) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 607489298,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GZB",
+   "unvan": "GARANTİ PORTFÖY ÖPY İKİNCİ SERBEST ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 1324952353,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GZD",
+   "unvan": "GARANTİ PORTFÖY ONÜCÜNCÜ SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 51818797,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "GZO",
+   "unvan": "GARANTİ PORTFÖY ÖZM SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 81389525,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "GZR",
    "unvan": "GARANTİ PORTFÖY SÜRDÜRÜLEBİLİRLİK HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 0,
    "buyukluk_tl": 887357260,
    "pay_degisim": 0.0,
    "yatirimci_fark": -6
+  },
+  {
+   "kod": "GZU",
+   "unvan": "GARANTİ PORTFÖY EKE SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 489984928,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
   },
   {
    "kod": "HAE",
@@ -14080,10 +14856,42 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "HAM",
+   "unvan": "HEDEF PORTFÖY ALTIN KATILIM FONU",
+   "akis_tl": 0,
+   "buyukluk_tl": 835211907,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "HAR",
    "unvan": "BV PORTFÖY HARMONY SERBEST FON",
    "akis_tl": 0,
    "buyukluk_tl": 245386,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "HCV",
+   "unvan": "HEDEF PORTFÖY ATAK ÇOKLU VARLIK KATILIM FONU",
+   "akis_tl": 0,
+   "buyukluk_tl": 138494979,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "HDJ",
+   "unvan": "HEDEF PORTFÖY ARTI SERBEST (TL) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 80608625,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "HDS",
+   "unvan": "HEDEF PORTFÖY SERBEST (TL) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 530649999,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -14104,6 +14912,22 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "HGM",
+   "unvan": "HEDEF PORTFÖY İKİNCİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": 0,
+   "buyukluk_tl": 121881497,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "HGR",
+   "unvan": "HEDEF PORTFÖY ALGORİTMİK STRATEJİLER SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 32135431,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "HGT",
    "unvan": "AZİMUT PORTFÖY 15.0 SERBEST (DÖVİZ) FON",
    "akis_tl": 0,
@@ -14115,7 +14939,31 @@
    "kod": "HGU",
    "unvan": "HSBC PORTFÖY GÜÇLÜ SERBEST ÖZEL FON",
    "akis_tl": 0,
-   "buyukluk_tl": 2046048663,
+   "buyukluk_tl": 2049275978,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "HGV",
+   "unvan": "HEDEF PORTFÖY BİRİNCİ SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 17842364,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "HIA",
+   "unvan": "HEDEF PORTFÖY İSTATİSTİKSEL ARBİTRAJ SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 859754906,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "HIF",
+   "unvan": "HEDEF PORTFÖY İKİNCİ SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 10719027,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -14128,6 +14976,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "HIS",
+   "unvan": "HEDEF PORTFÖY ÜÇÜNCÜ SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 962004,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "HJA",
    "unvan": "AZİMUT PORTFÖY BİRİNCİ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 0,
@@ -14136,10 +14992,42 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "HJB",
+   "unvan": "HEDEF PORTFÖY BİRİNCİ DEĞİŞKEN FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 94875624,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "HKH",
+   "unvan": "HEDEF PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": 0,
+   "buyukluk_tl": 618724349,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "HLA",
    "unvan": "NEO PORTFÖY ÜÇÜNCÜ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 0,
    "buyukluk_tl": 8093482,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "HMC",
+   "unvan": "HEDEF PORTFÖY EKİNOKS SERBEST (TL) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 7645600,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "HML",
+   "unvan": "HEDEF PORTFÖY KATILIM SERBEST (DÖVİZ) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 82874106,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -14160,6 +15048,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "HP3",
+   "unvan": "HEDEF PORTFÖY LİDYA SERBEST (DÖVİZ) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 775082501,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "HPJ",
    "unvan": "AZİMUT PORTFÖY HP HİSSE SENEDİ SERBEST ÖZEL FON (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 0,
@@ -14176,6 +15072,22 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "HTJ",
+   "unvan": "HEDEF PORTFÖY TEKNOLOJİ DEĞİŞKEN FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 36800580,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "HTZ",
+   "unvan": "HEDEF PORTFÖY TURKUAZ SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 35284280,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "HUI",
    "unvan": "AZİMUT PORTFÖY CAN HİSSE SENEDİ SERBEST ÖZEL FON (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 0,
@@ -14184,10 +15096,42 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "HVK",
+   "unvan": "HEDEF PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI (TL) FONU",
+   "akis_tl": 0,
+   "buyukluk_tl": 344504349,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "HVL",
+   "unvan": "HEDEF PORTFÖY POYRAZ SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 934037,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "HVN",
+   "unvan": "HEDEF PORTFÖY DÖRDÜNCÜ SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 993244,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "HVV",
    "unvan": "AK PORTFÖY HERAKLES SERBEST (DÖVİZ) ÖZEL FON",
    "akis_tl": 0,
    "buyukluk_tl": 3292294514,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "HYK",
+   "unvan": "HEDEF PORTFÖY AKDENİZ SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 34395359,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -14456,6 +15400,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "IJH",
+   "unvan": "TEB PORTFÖY ICBC TURKEY FON SEPETİ FONU",
+   "akis_tl": 0,
+   "buyukluk_tl": 24582618,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": -1
+  },
+  {
    "kod": "IJK",
    "unvan": "İSTANBUL PORTFÖY KEREM SERBEST (DÖVİZ) ÖZEL FON",
    "akis_tl": 0,
@@ -14651,7 +15603,7 @@
    "kod": "IPF",
    "unvan": "PERFORM PORTFÖY İKİNCİ SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 184126480,
+   "buyukluk_tl": 184099334,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -14899,7 +15851,7 @@
    "kod": "IZB",
    "unvan": "İSTANBUL PORTFÖY BİRİNCİ FON SEPETİ SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 119682534,
+   "buyukluk_tl": 119980780,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -14952,12 +15904,84 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "KAN",
+   "unvan": "KUVEYT TÜRK PORTFÖY ALTIN KATILIM SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 675219896,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "KBJ",
    "unvan": "STRATEJİ PORTFÖY KİBELE SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 470626602,
+   "buyukluk_tl": 470648956,
    "pay_degisim": 0.0,
    "yatirimci_fark": -1
+  },
+  {
+   "kod": "KBP",
+   "unvan": "KUVEYT TÜRK PORTFÖY PY KATILIM HİSSE SENEDİ SERBEST ÖZEL FON (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": 0,
+   "buyukluk_tl": 166324072,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KBZ",
+   "unvan": "KUVEYT TÜRK PORTFÖY SBZ KATILIM SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 169420411,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KDI",
+   "unvan": "KARE PORTFÖY İKİNCİ SERBEST (DÖVİZ) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 15529910,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KDK",
+   "unvan": "KUVEYT TÜRK PORTFÖY BİRİNCİ KATILIM SERBEST (DÖVİZ-ABD DOLARI) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 52793443,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KEI",
+   "unvan": "KUVEYT TÜRK PORTFÖY KATILIM EMEKLİLİK İKİNCİ KATILIM SERBEST ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 288401513,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KEO",
+   "unvan": "KUVEYT TÜRK PORTFÖY KATILIM EMEKLİLİK BİRİNCİ KATILIM SERBEST ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 80046230,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KFZ",
+   "unvan": "KUVEYT TÜRK PORTFÖY KFZ KATILIM SERBEST ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 11438637,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KHB",
+   "unvan": "KARE PORTFÖY BIST 100 DIŞI ŞİRKETLER HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": 0,
+   "buyukluk_tl": 6392585,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
   },
   {
    "kod": "KHC",
@@ -14984,12 +16008,52 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "KHU",
+   "unvan": "KUVEYT TÜRK PORTFÖY BİRİNCİ KATILIM SERBEST (DÖVİZ-AVRO) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 3408201,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "KIA",
    "unvan": "TRIVE PORTFÖY MUTLAK GETİRİ HEDEFLİ DEĞİŞKEN FON",
    "akis_tl": 0,
    "buyukluk_tl": 2963073,
    "pay_degisim": 0.0,
    "yatirimci_fark": -1
+  },
+  {
+   "kod": "KJK",
+   "unvan": "KUVEYT TÜRK PORTFÖY KUVEYT TÜRK YABANCI KATILIM SERBEST ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 52370834,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KKB",
+   "unvan": "KUVEYT TÜRK PORTFÖY EKAS KATILIM SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 2712095,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KKC",
+   "unvan": "KARE PORTFÖY KATILIM SERBEST (DÖVİZ-AVRO) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 5972314,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KKE",
+   "unvan": "KUVEYT TÜRK PORTFÖY USTA KATILIM SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 97208436,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
   },
   {
    "kod": "KKP",
@@ -15000,10 +16064,34 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "KLL",
+   "unvan": "KUVEYT TÜRK PORTFÖY TLL KATILIM SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 12215262,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "KLM",
    "unvan": "İŞ PORTFÖY KALAMIŞ SERBEST (DÖVİZ) ÖZEL FON",
    "akis_tl": 0,
    "buyukluk_tl": 1054229341,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KMA",
+   "unvan": "KUVEYT TÜRK PORTFÖY KMA KATILIM SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 13531735,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KMT",
+   "unvan": "KUVEYT TÜRK PORTFÖY KAM KATILIM SERBEST (TL) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 6889197,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -15028,6 +16116,14 @@
    "unvan": "AK PORTFÖY KOR SERBEST (DÖVİZ) ÖZEL FON",
    "akis_tl": 0,
    "buyukluk_tl": 173899073,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KNS",
+   "unvan": "KUVEYT TÜRK PORTFÖY NKS KATILIM SERBEST (TL) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 5721605166,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -15064,6 +16160,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "KP3",
+   "unvan": "KARE PORTFÖY ÜÇÜNCÜ SERBEST (DÖVİZ) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 13608481,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "KPK",
    "unvan": "İŞ PORTFÖY DURUSU SERBEST (DÖVİZ) ÖZEL FON",
    "akis_tl": 0,
@@ -15072,10 +16176,26 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "KPM",
+   "unvan": "KARE PORTFÖY SEKİZİNCİ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": 0,
+   "buyukluk_tl": 1243097,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "KPS",
    "unvan": "QNB PORTFÖY KAR PAYI ÖDEYEN ONİKİNCİ SERBEST (DÖVİZ) FON",
    "akis_tl": 0,
    "buyukluk_tl": 24560362503,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KRC",
+   "unvan": "KARE PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI FONU",
+   "akis_tl": 0,
+   "buyukluk_tl": 25857550,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -15092,6 +16212,14 @@
    "unvan": "QNB PORTFÖY KAR PAYI ÖDEYEN ALTINCI SERBEST (DÖVİZ) FON",
    "akis_tl": 0,
    "buyukluk_tl": 5913339593,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KSC",
+   "unvan": "KUVEYT TÜRK PORTFÖY ASC KATILIM SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 26507078,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -15120,6 +16248,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "KTE",
+   "unvan": "KUVEYT TÜRK PORTFÖY CEYLAN KİRA SERTİFİKALARI KATILIM SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 116325753,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "KTI",
    "unvan": "AZİMUT PORTFÖY KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 0,
@@ -15128,10 +16264,42 @@
    "yatirimci_fark": -3
   },
   {
+   "kod": "KTT",
+   "unvan": "KUVEYT TÜRK PORTFÖY DÖRDÜNCÜ KATILIM SERBEST (DÖVİZ) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 4110475562,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KTU",
+   "unvan": "KUVEYT TÜRK PORTFÖY NEOVA KATILIM SERBEST (TL) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 886248413,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "KUP",
    "unvan": "AK PORTFÖY KAR PAYI ÖDEYEN SERBEST (DÖVİZ) FON",
    "akis_tl": 0,
    "buyukluk_tl": 2031953735,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KVA",
+   "unvan": "KUVEYT TÜRK PORTFÖY KTYMD KISA VADELİ KATILIM SERBEST ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 790099201,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KVK",
+   "unvan": "HEDEF PORTFÖY KATILIM İSTATİSTİKSEL ARBİTRAJ SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 884981184,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -15148,6 +16316,14 @@
    "unvan": "BV PORTFÖY ÜÇÜNCÜ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 0,
    "buyukluk_tl": 526764,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "KYS",
+   "unvan": "KARE PORTFÖY YEDİNCİ SERBEST (DÖVİZ) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 11598187,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -15195,7 +16371,7 @@
    "kod": "LRT",
    "unvan": "ATA PORTFÖY ALGORİTMİK STRATEJİLER SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 1537778962,
+   "buyukluk_tl": 1537756640,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -15206,6 +16382,14 @@
    "buyukluk_tl": 16495054,
    "pay_degisim": 0.0,
    "yatirimci_fark": -1
+  },
+  {
+   "kod": "LTS",
+   "unvan": "HEDEF PORTFÖY LOTUS SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 21968853,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
   },
   {
    "kod": "LZV",
@@ -15240,14 +16424,6 @@
    "yatirimci_fark": 0
   },
   {
-   "kod": "MJB",
-   "unvan": "AKTİF PORTFÖY BİRİNCİ FON SEPETİ FONU",
-   "akis_tl": 0,
-   "buyukluk_tl": 43314816,
-   "pay_degisim": 0.0,
-   "yatirimci_fark": -2
-  },
-  {
    "kod": "MJE",
    "unvan": "ALBARAKA PORTFÖY KATILIM SERBEST (DÖVİZ-AVRO) FON",
    "akis_tl": 0,
@@ -15256,18 +16432,10 @@
    "yatirimci_fark": 0
   },
   {
-   "kod": "MJG",
-   "unvan": "AKTİF PORTFÖY GÜMÜŞ FON SEPETİ FONU",
-   "akis_tl": 0,
-   "buyukluk_tl": 560796473,
-   "pay_degisim": 0.0,
-   "yatirimci_fark": -9
-  },
-  {
    "kod": "MJH",
    "unvan": "AKTİF PORTFÖY FORTUNA SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 28133925,
+   "buyukluk_tl": 27906415,
    "pay_degisim": 0.0,
    "yatirimci_fark": -1
   },
@@ -15299,7 +16467,31 @@
    "kod": "MOZ",
    "unvan": "EMAA BLUE PORTFÖY MOZAİK SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 371910282,
+   "buyukluk_tl": 373828631,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "MP2",
+   "unvan": "MT PORTFÖY İKİNCİ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": 0,
+   "buyukluk_tl": 19093,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "MPI",
+   "unvan": "MEKSA PORTFÖY İSTATİSTİKSEL ARBİTRAJ SERBEST (TL) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 69957540,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "MRI",
+   "unvan": "TEB PORTFÖY MERİDYEN SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 12519379,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -15316,6 +16508,14 @@
    "unvan": "ASTRA PORTFÖY MSK SERBEST (DÖVİZ) ÖZEL FON",
    "akis_tl": 0,
    "buyukluk_tl": 531194714,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "MSR",
+   "unvan": "MEKSA PORTFÖY ALGORİTMİK STRATEJİLER SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 23394880,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -15392,10 +16592,10 @@
    "yatirimci_fark": 0
   },
   {
-   "kod": "MTS",
-   "unvan": "AKTİF PORTFÖY TARIM VE SÜRDÜRÜLEBİLİRLİK FON SEPETİ FONU",
+   "kod": "MTU",
+   "unvan": "MT PORTFÖY ÜÇÜNCÜ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 0,
-   "buyukluk_tl": 22814723,
+   "buyukluk_tl": 20289235,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -15472,10 +16672,26 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "NFF",
+   "unvan": "NEO PORTFÖY FON SEPETİ SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 516842,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "NFH",
    "unvan": "NEO PORTFÖY HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 0,
    "buyukluk_tl": 69009760,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "NHP",
+   "unvan": "NEO PORTFÖY BİRİNCİ FON SEPETİ FONU",
+   "akis_tl": 0,
+   "buyukluk_tl": 1605387337,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -15560,6 +16776,22 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "NKV",
+   "unvan": "KUVEYT TÜRK PORTFÖY NKV KATILIM SERBEST ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 17950100494,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "NLC",
+   "unvan": "TEB PORTFÖY ONALTINCI SERBEST (DÖVİZ) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 200467773,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "NLD",
    "unvan": "AZİMUT PORTFÖY NL-2 SERBEST (DÖVİZ) ÖZEL FON",
    "akis_tl": 0,
@@ -15580,6 +16812,14 @@
    "unvan": "NEO PORTFÖY İKİNCİ SERBEST FON",
    "akis_tl": 0,
    "buyukluk_tl": 270044642,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "NNF",
+   "unvan": "HEDEF PORTFÖY BİRİNCİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": 0,
+   "buyukluk_tl": 1403023870,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -15619,7 +16859,7 @@
    "kod": "NP1",
    "unvan": "NEO PORTFÖY YASEMİN SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 1331544196,
+   "buyukluk_tl": 1346224504,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -15715,7 +16955,7 @@
    "kod": "NVC",
    "unvan": "NEO PORTFÖY VENTO SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 106240706,
+   "buyukluk_tl": 106500058,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -15819,7 +17059,7 @@
    "kod": "OIL",
    "unvan": "OSMANLI PORTFÖY ALTIN FON SEPETİ FONU",
    "akis_tl": 0,
-   "buyukluk_tl": 22101143,
+   "buyukluk_tl": 22041838,
    "pay_degisim": 0.0,
    "yatirimci_fark": -2
   },
@@ -15884,6 +17124,14 @@
    "unvan": "PARDUS PORTFÖY EVREN SERBEST FON",
    "akis_tl": 0,
    "buyukluk_tl": 25916367,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "ONB",
+   "unvan": "TEB PORTFÖY ALTERNATİF BANK SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 3785508695,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -16040,6 +17288,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "PA2",
+   "unvan": "PUSULA PORTFÖY ALTIN KATILIM FONU",
+   "akis_tl": 0,
+   "buyukluk_tl": 1215822,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "PAC",
    "unvan": "AZİMUT PORTFÖY AC HİSSE SENEDİ SERBEST ÖZEL FON (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 0,
@@ -16048,10 +17304,18 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "PBE",
+   "unvan": "PUSULA PORTFÖY BATI SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 320214,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "PBI",
    "unvan": "PARDUS PORTFÖY BİRİNCİ FON SEPETİ FONU",
    "akis_tl": 0,
-   "buyukluk_tl": 92970610,
+   "buyukluk_tl": 93362674,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -16088,6 +17352,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "PDE",
+   "unvan": "PUSULA PORTFÖY DENGE KATILIM SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 780502023,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "PDF",
    "unvan": "ASTRA PORTFÖY BİRİNCİ SERBEST (DÖVİZ) FON",
    "akis_tl": 0,
@@ -16115,7 +17387,7 @@
    "kod": "PFS",
    "unvan": "ATLAS PORTFÖY FON SEPETİ FONU",
    "akis_tl": 0,
-   "buyukluk_tl": 13646078,
+   "buyukluk_tl": 13702259,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -16136,10 +17408,26 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "PKL",
+   "unvan": "PUSULA PORTFÖY KATILIM SERBEST (TL) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 3782016060,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "PKN",
    "unvan": "PİRAMİT PORTFÖY İKİNCİ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 0,
    "buyukluk_tl": 21413291,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "PLA",
+   "unvan": "YAPI KREDİ PORTFÖY PLAY FON SEPETİ ÖZEL FONU",
+   "akis_tl": 0,
+   "buyukluk_tl": 592557,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -16284,6 +17572,14 @@
    "unvan": "PERFORM PORTFÖY ÜÇÜNCÜ HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 0,
    "buyukluk_tl": 395748892,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "PUK",
+   "unvan": "PUSULA PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": 0,
+   "buyukluk_tl": 38831691,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -16451,7 +17747,7 @@
    "kod": "RHD",
    "unvan": "ROTA PORTFÖY HEDEF SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 115759323,
+   "buyukluk_tl": 115849930,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -16608,6 +17904,14 @@
    "yatirimci_fark": -1
   },
   {
+   "kod": "RYA",
+   "unvan": "SPARTA PORTFÖY ARYA HİSSE SENEDİ SERBEST ÖZEL FON (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": 0,
+   "buyukluk_tl": 289507195,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "RYD",
    "unvan": "ROTA PORTFÖY YİRMİDÖRDÜNCÜ SERBEST FON",
    "akis_tl": 0,
@@ -16675,9 +17979,17 @@
    "kod": "SCZ",
    "unvan": "AK PORTFÖY SEKİZİNCİ SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 111026743,
+   "buyukluk_tl": 111020904,
    "pay_degisim": 0.0,
    "yatirimci_fark": -1
+  },
+  {
+   "kod": "SD1",
+   "unvan": "SPARTA PORTFÖY BİRİNCİ DEĞİŞKEN FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 9138246,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
   },
   {
    "kod": "SER",
@@ -16702,6 +18014,14 @@
    "buyukluk_tl": 10408922,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
+  },
+  {
+   "kod": "SHE",
+   "unvan": "TEB PORTFÖY ÖNCE KADIN DEĞİŞKEN FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 57894083,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": -1
   },
   {
    "kod": "SJP",
@@ -16744,6 +18064,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "SOS",
+   "unvan": "HEDEF PORTFÖY SAĞLIK SEKTÖRÜ DEĞİŞKEN FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 23560004,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "SPA",
    "unvan": "AZİMUT PORTFÖY 6.0 SERBEST (DÖVİZ) FON",
    "akis_tl": 0,
@@ -16758,14 +18086,6 @@
    "buyukluk_tl": 362520539,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
-  },
-  {
-   "kod": "SPT",
-   "unvan": "AKTİF PORTFÖY KATILIM FON SEPETİ FONU",
-   "akis_tl": 0,
-   "buyukluk_tl": 71263382,
-   "pay_degisim": 0.0,
-   "yatirimci_fark": -1
   },
   {
    "kod": "SRE",
@@ -16912,6 +18232,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "TAO",
+   "unvan": "TEB PORTFÖY ALARKO GRUBU DEĞİŞKEN ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 1210869666,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "TAZ",
    "unvan": "AZİMUT PORTFÖY TAF HİSSE SENEDİ SERBEST ÖZEL FON (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 0,
@@ -16923,7 +18251,7 @@
    "kod": "TBP",
    "unvan": "İŞ PORTFÖY PRİVİA BANKACILIK FON SEPETİ ÖZEL FONU",
    "akis_tl": 0,
-   "buyukluk_tl": 417881192,
+   "buyukluk_tl": 417553432,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -16948,6 +18276,14 @@
    "unvan": "TACİRLER PORTFÖY SİRİUS HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 0,
    "buyukluk_tl": 1075551976,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "TDP",
+   "unvan": "TEB PORTFÖY İKİNCİ SERBEST (DÖVİZ) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 152211216,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -16995,7 +18331,7 @@
    "kod": "THO",
    "unvan": "AZİMUT PORTFÖY 20.0 SERBEST (DÖVİZ) FON",
    "akis_tl": 0,
-   "buyukluk_tl": 5102685684,
+   "buyukluk_tl": 5102626344,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -17016,12 +18352,28 @@
    "yatirimci_fark": -3
   },
   {
+   "kod": "THV",
+   "unvan": "ATA PORTFÖY BARBAROS HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": 0,
+   "buyukluk_tl": 21784957,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "TJB",
    "unvan": "TACİRLER PORTFÖY BDR SERBEST ÖZEL FON",
    "akis_tl": 0,
    "buyukluk_tl": 717678414,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
+  },
+  {
+   "kod": "TJI",
+   "unvan": "TEB PORTFÖY İKİNCİ FON SEPETİ FONU",
+   "akis_tl": 0,
+   "buyukluk_tl": 374124885,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": -1
   },
   {
    "kod": "TJL",
@@ -17048,6 +18400,22 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "TLT",
+   "unvan": "TEB PORTFÖY YAHŞİ SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 425445028,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "TLU",
+   "unvan": "TEB PORTFÖY ONİKİNCİ SERBEST (DÖVİZ) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 7043898083,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "TLZ",
    "unvan": "ATA PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 0,
@@ -17067,7 +18435,15 @@
    "kod": "TMM",
    "unvan": "TERA PORTFÖY İKİNCİ SERBEST (DÖVİZ) FON",
    "akis_tl": 0,
-   "buyukluk_tl": 1138735418,
+   "buyukluk_tl": 1138744850,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "TMR",
+   "unvan": "TEB PORTFÖY MAKRO SERBEST ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 8991278187,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -17083,7 +18459,23 @@
    "kod": "TMU",
    "unvan": "AZİMUT PORTFÖY TEMKİNLİ FON SEPETİ FONU",
    "akis_tl": 0,
-   "buyukluk_tl": 21313599,
+   "buyukluk_tl": 21385512,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "TNB",
+   "unvan": "TEB PORTFÖY ING BANK KAR PAYI ÖDEYEN SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 623346376,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "TNF",
+   "unvan": "TEB PORTFÖY ONUNCU SERBEST (TL) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 5846852193,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -17104,6 +18496,22 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "TO8",
+   "unvan": "TEB PORTFÖY ONSEKİZİNCİ SERBEST (DÖVİZ-AVRO) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 709729696,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "TP1",
+   "unvan": "TEB PORTFÖY UYUM SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 394730706,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "TPE",
    "unvan": "İŞ PORTFÖY PY EUROBOND BORÇLANMA ARAÇLARI (DÖVİZ) ÖZEL FONU",
    "akis_tl": 0,
@@ -17116,6 +18524,14 @@
    "unvan": "İŞ PORTFÖY PY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI (TL) ÖZEL FONU",
    "akis_tl": 0,
    "buyukluk_tl": 117863801,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "TPP",
+   "unvan": "TEB PORTFÖY PUSULA SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 1334030083,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -17152,6 +18568,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "TRU",
+   "unvan": "TERA PORTFÖY KATILIM SERBEST (DÖVİZ) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 281778487,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "TSP",
    "unvan": "AZİMUT PORTFÖY TESA SERBEST (DÖVİZ) ÖZEL FON",
    "akis_tl": 0,
@@ -17166,6 +18590,22 @@
    "buyukluk_tl": 225567104,
    "pay_degisim": 0.0,
    "yatirimci_fark": -1
+  },
+  {
+   "kod": "TTP",
+   "unvan": "TEB PORTFÖY ÜÇÜNCÜ SERBEST (DÖVİZ) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 115882891,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "TTS",
+   "unvan": "TEB PORTFÖY DÖRDÜNCÜ SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 2251095735,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
   },
   {
    "kod": "TTV",
@@ -17203,7 +18643,7 @@
    "kod": "UAB",
    "unvan": "ÜNLÜ PORTFÖY BONCUK SERBEST (DÖVİZ) ÖZEL FON",
    "akis_tl": 0,
-   "buyukluk_tl": 660980991,
+   "buyukluk_tl": 660946447,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -17267,7 +18707,7 @@
    "kod": "UPS",
    "unvan": "ÜNLÜ PORTFÖY SESA SERBEST ÖZEL FON",
    "akis_tl": 0,
-   "buyukluk_tl": 1072257409,
+   "buyukluk_tl": 1072221670,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -17347,7 +18787,7 @@
    "kod": "UZY",
    "unvan": "ÜNLÜ PORTFÖY İKİNCİ İSTATİSTİKSEL ARBİTRAJ SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 406106062,
+   "buyukluk_tl": 406148973,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -17364,6 +18804,14 @@
    "unvan": "AZİMUT PORTFÖY DÖRDÜNCÜ SERBEST (TL) FON",
    "akis_tl": 0,
    "buyukluk_tl": 2234957000,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "VNK",
+   "unvan": "VEGA PORTFÖY ANKA SERBEST FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 3421119516,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -17408,10 +18856,18 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "YCH",
+   "unvan": "YAPI KREDİ PORTFÖY ODEABANK AYRICALIKLI VE ÖZEL BANKACILIK FON SEPETİ ÖZEL FONU",
+   "akis_tl": 0,
+   "buyukluk_tl": 91259842,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": -1
+  },
+  {
    "kod": "YCL",
    "unvan": "ATA PORTFÖY BEŞİNCİ SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 107385592,
+   "buyukluk_tl": 107459050,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -17672,6 +19128,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "ZAD",
+   "unvan": "KUVEYT TÜRK PORTFÖY SEPET HESAP KATILIM SERBEST (DÖVİZ) FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 14474662,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "ZBN",
    "unvan": "ZİRAAT PORTFÖY HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": 0,
@@ -17760,6 +19224,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "ZLB",
+   "unvan": "TEB PORTFÖY TEB ÖZEL BANKACILIK SERBEST (DÖVİZ) ÖZEL FON",
+   "akis_tl": 0,
+   "buyukluk_tl": 264531584,
+   "pay_degisim": 0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "ZLG",
    "unvan": "AK PORTFÖY MARAL SERBEST (DÖVİZ) ÖZEL FON",
    "akis_tl": 0,
@@ -17787,7 +19259,7 @@
    "kod": "ZOS",
    "unvan": "ZİRAAT PORTFÖY ONBEŞİNCİ SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 607715820,
+   "buyukluk_tl": 608474206,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -17803,7 +19275,7 @@
    "kod": "ZP2",
    "unvan": "ZİRAAT PORTFÖY İKİNCİ İSTATİSTİKSEL ARBİTRAJ SERBEST (TL) ÖZEL FON",
    "akis_tl": 0,
-   "buyukluk_tl": 307294582,
+   "buyukluk_tl": 307359026,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -17851,7 +19323,7 @@
    "kod": "ZSB",
    "unvan": "ZİRAAT PORTFÖY İKİNCİ İSTATİSTİKSEL ARBİTRAJ SERBEST FON",
    "akis_tl": 0,
-   "buyukluk_tl": 1611044430,
+   "buyukluk_tl": 1611182552,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -17875,7 +19347,7 @@
    "kod": "ZTF",
    "unvan": "ZİRAAT PORTFÖY BİRİNCİ İSTATİSTİKSEL ARBİTRAJ SERBEST (TL) ÖZEL FON",
    "akis_tl": 0,
-   "buyukluk_tl": 2334281160,
+   "buyukluk_tl": 2334325940,
    "pay_degisim": 0.0,
    "yatirimci_fark": 0
   },
@@ -18168,6 +19640,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "KCL",
+   "unvan": "KARE PORTFÖY ÇOKLU VARLIK KATILIM FONU",
+   "akis_tl": -8,
+   "buyukluk_tl": 9700514,
+   "pay_degisim": -0.0,
+   "yatirimci_fark": -1
+  },
+  {
    "kod": "UPH",
    "unvan": "ÜNLÜ PORTFÖY HİSSE SENEDİ (TL) FONU(HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": -28,
@@ -18368,6 +19848,14 @@
    "yatirimci_fark": -1
   },
   {
+   "kod": "MTS",
+   "unvan": "AKTİF PORTFÖY TARIM VE SÜRDÜRÜLEBİLİRLİK FON SEPETİ FONU",
+   "akis_tl": -346,
+   "buyukluk_tl": 23048814,
+   "pay_degisim": -0.0,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "KST",
    "unvan": "ALLBATROSS PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": -373,
@@ -18378,8 +19866,8 @@
   {
    "kod": "SFS",
    "unvan": "AZİMUT PORTFÖY AGRESİF FON SEPETİ FONU",
-   "akis_tl": -445,
-   "buyukluk_tl": 28837195,
+   "akis_tl": -448,
+   "buyukluk_tl": 28978834,
    "pay_degisim": -0.0,
    "yatirimci_fark": -1
   },
@@ -18395,7 +19883,7 @@
    "kod": "PFO",
    "unvan": "PHİLLİP PORTFÖY FON SEPETİ FONU",
    "akis_tl": -485,
-   "buyukluk_tl": 65040328,
+   "buyukluk_tl": 65018655,
    "pay_degisim": -0.0,
    "yatirimci_fark": -2
   },
@@ -18414,6 +19902,22 @@
    "buyukluk_tl": 2010536797,
    "pay_degisim": -0.0,
    "yatirimci_fark": -1
+  },
+  {
+   "kod": "KIH",
+   "unvan": "KARE PORTFÖY İSTATİSTİKSEL ARBİTRAJ SERBEST FON",
+   "akis_tl": -699,
+   "buyukluk_tl": 462613,
+   "pay_degisim": -0.0015,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "MGH",
+   "unvan": "TEB PORTFÖY MUTLAK GETİRİ HEDEFLİ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": -700,
+   "buyukluk_tl": 412316398,
+   "pay_degisim": -0.0,
+   "yatirimci_fark": 0
   },
   {
    "kod": "ZVO",
@@ -18438,6 +19942,22 @@
    "buyukluk_tl": 57677591,
    "pay_degisim": -0.0,
    "yatirimci_fark": -1
+  },
+  {
+   "kod": "APJ",
+   "unvan": "AK PORTFÖY BIST ŞİRKETLERİ FON SEPETİ FONU",
+   "akis_tl": -977,
+   "buyukluk_tl": 68433305,
+   "pay_degisim": -0.0,
+   "yatirimci_fark": -1
+  },
+  {
+   "kod": "KIB",
+   "unvan": "TRIVE PORTFÖY ROBOTİK TEKNOLOJİLERİ DEĞİŞKEN FON",
+   "akis_tl": -987,
+   "buyukluk_tl": 7190057,
+   "pay_degisim": -0.0001,
+   "yatirimci_fark": -2
   },
   {
    "kod": "BIG",
@@ -18530,8 +20050,8 @@
   {
    "kod": "GO1",
    "unvan": "ONE PORTFÖY BİRİNCİ FON SEPETİ FONU",
-   "akis_tl": -1310,
-   "buyukluk_tl": 26698989,
+   "akis_tl": -1311,
+   "buyukluk_tl": 26722706,
    "pay_degisim": -0.0,
    "yatirimci_fark": -1
   },
@@ -18562,8 +20082,8 @@
   {
    "kod": "IAM",
    "unvan": "İŞ PORTFÖY AGRESİF FON SEPETİ FONU",
-   "akis_tl": -1592,
-   "buyukluk_tl": 62188530,
+   "akis_tl": -1600,
+   "buyukluk_tl": 62523742,
    "pay_degisim": -0.0,
    "yatirimci_fark": -5
   },
@@ -18584,6 +20104,14 @@
    "yatirimci_fark": -23
   },
   {
+   "kod": "GUM",
+   "unvan": "AK PORTFÖY GÜMÜŞ FON SEPETI FONU",
+   "akis_tl": -1979,
+   "buyukluk_tl": 4194545947,
+   "pay_degisim": -0.0,
+   "yatirimci_fark": -63
+  },
+  {
    "kod": "DXP",
    "unvan": "DENİZ PORTFÖY İHRACATÇI ŞİRKETLER HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": -2025,
@@ -18602,16 +20130,16 @@
   {
    "kod": "OIR",
    "unvan": "OSMANLI PORTFÖY DENGELİ FON SEPETİ FONU",
-   "akis_tl": -2039,
-   "buyukluk_tl": 16497794,
+   "akis_tl": -2047,
+   "buyukluk_tl": 16563403,
    "pay_degisim": -0.0001,
    "yatirimci_fark": -1
   },
   {
    "kod": "GRL",
    "unvan": "QNB PORTFÖY AGRESİF SERBEST FON",
-   "akis_tl": -2106,
-   "buyukluk_tl": 81272431,
+   "akis_tl": -2105,
+   "buyukluk_tl": 81219023,
    "pay_degisim": -0.0,
    "yatirimci_fark": 0
   },
@@ -18626,8 +20154,8 @@
   {
    "kod": "MDF",
    "unvan": "FİBA PORTFÖY MODEL EMTİA FON SEPETİ SERBEST FON",
-   "akis_tl": -2282,
-   "buyukluk_tl": 270668958,
+   "akis_tl": -2281,
+   "buyukluk_tl": 270512991,
    "pay_degisim": -0.0,
    "yatirimci_fark": -1
   },
@@ -18648,6 +20176,14 @@
    "yatirimci_fark": -1
   },
   {
+   "kod": "YNF",
+   "unvan": "AK PORTFÖY AKBANK YENİ NESİL FON SEPETİ ÖZEL FONU",
+   "akis_tl": -2483,
+   "buyukluk_tl": 1389250,
+   "pay_degisim": -0.0018,
+   "yatirimci_fark": -5
+  },
+  {
    "kod": "SUC",
    "unvan": "ÜNLÜ PORTFÖY ÜÇÜNCÜ DEĞIŞKEN FON",
    "akis_tl": -2661,
@@ -18662,6 +20198,14 @@
    "buyukluk_tl": 50334589,
    "pay_degisim": -0.0001,
    "yatirimci_fark": -1
+  },
+  {
+   "kod": "MTX",
+   "unvan": "TEB PORTFÖY ÜÇÜNCÜ DEĞİŞKEN FON",
+   "akis_tl": -2956,
+   "buyukluk_tl": 62140100,
+   "pay_degisim": -0.0,
+   "yatirimci_fark": -3
   },
   {
    "kod": "HVU",
@@ -18784,6 +20328,14 @@
    "yatirimci_fark": -9
   },
   {
+   "kod": "TJF",
+   "unvan": "TEB PORTFÖY SÜRDÜRÜLEBİLİRLİK FON SEPETİ FONU",
+   "akis_tl": -5181,
+   "buyukluk_tl": 45030372,
+   "pay_degisim": -0.0001,
+   "yatirimci_fark": -1
+  },
+  {
    "kod": "PHI",
    "unvan": "PİRAMİT PORTFÖY HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": -5187,
@@ -18835,15 +20387,15 @@
    "kod": "ENS",
    "unvan": "QNB PORTFÖY ENPARA DEĞİŞKEN ÖZEL FON",
    "akis_tl": -6116,
-   "buyukluk_tl": 35741533,
+   "buyukluk_tl": 35743578,
    "pay_degisim": -0.0002,
    "yatirimci_fark": -6
   },
   {
    "kod": "DNF",
    "unvan": "A1 CAPİTAL PORTFÖY DİNAMİK FON SEPETİ FONU",
-   "akis_tl": -6197,
-   "buyukluk_tl": 27505542,
+   "akis_tl": -6216,
+   "buyukluk_tl": 27587078,
    "pay_degisim": -0.0002,
    "yatirimci_fark": -1
   },
@@ -18928,12 +20480,28 @@
    "yatirimci_fark": -1
   },
   {
+   "kod": "MAD",
+   "unvan": "MEKSA PORTFÖY BİRİNCİ DEĞİŞKEN FON",
+   "akis_tl": -8061,
+   "buyukluk_tl": 19797080,
+   "pay_degisim": -0.0004,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "FSH",
    "unvan": "FİBA PORTFÖY FON SEPETİ SERBEST FON",
-   "akis_tl": -8362,
-   "buyukluk_tl": 271669210,
+   "akis_tl": -8455,
+   "buyukluk_tl": 274678165,
    "pay_degisim": -0.0,
    "yatirimci_fark": -2
+  },
+  {
+   "kod": "FAL",
+   "unvan": "ONE PORTFÖY ALTIN FONU",
+   "akis_tl": -8903,
+   "buyukluk_tl": 210054750,
+   "pay_degisim": -0.0,
+   "yatirimci_fark": -1
   },
   {
    "kod": "EDU",
@@ -18958,6 +20526,22 @@
    "buyukluk_tl": 49348025,
    "pay_degisim": -0.0002,
    "yatirimci_fark": -3
+  },
+  {
+   "kod": "BPV",
+   "unvan": "BTCTURK PORTFÖY PARA PİYASASI (TL) FONU",
+   "akis_tl": -10771,
+   "buyukluk_tl": 91903824,
+   "pay_degisim": -0.0001,
+   "yatirimci_fark": 3
+  },
+  {
+   "kod": "IRF",
+   "unvan": "İSTANBUL PORTFÖY BİRİNCİ FON SEPETİ FONU",
+   "akis_tl": -10948,
+   "buyukluk_tl": 280673080,
+   "pay_degisim": -0.0,
+   "yatirimci_fark": 0
   },
   {
    "kod": "HFR",
@@ -19048,6 +20632,14 @@
    "yatirimci_fark": -3
   },
   {
+   "kod": "GZV",
+   "unvan": "GARANTİ PORTFÖY ESG SÜRDÜRÜLEBİLİRLİK FON SEPETİ FONU",
+   "akis_tl": -14970,
+   "buyukluk_tl": 88456757,
+   "pay_degisim": -0.0002,
+   "yatirimci_fark": -7
+  },
+  {
    "kod": "HIZ",
    "unvan": "AZİMUT PORTFÖY DİNAMİK DEĞİŞKEN FON",
    "akis_tl": -15140,
@@ -19067,7 +20659,7 @@
    "kod": "DGH",
    "unvan": "ATA PORTFÖY PARA PİYASASI SERBEST (TL) FON",
    "akis_tl": -16034,
-   "buyukluk_tl": 2113046069,
+   "buyukluk_tl": 2113116652,
    "pay_degisim": -0.0,
    "yatirimci_fark": -1
   },
@@ -19160,6 +20752,14 @@
    "yatirimci_fark": -3
   },
   {
+   "kod": "GUK",
+   "unvan": "GARANTİ PORTFÖY GÜMÜŞ KATILIM SERBEST FON",
+   "akis_tl": -20968,
+   "buyukluk_tl": 1146399177,
+   "pay_degisim": -0.0,
+   "yatirimci_fark": -4
+  },
+  {
    "kod": "GNS",
    "unvan": "GARANTİ PORTFÖY ENERJİ ŞİRKETLERİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": -21183,
@@ -19178,8 +20778,8 @@
   {
    "kod": "ZJI",
    "unvan": "ZİRAAT PORTFÖY İKİNCİ SERBEST (TL) FON",
-   "akis_tl": -21637,
-   "buyukluk_tl": 11860906746,
+   "akis_tl": -21638,
+   "buyukluk_tl": 11861099139,
    "pay_degisim": -0.0,
    "yatirimci_fark": 0
   },
@@ -19210,8 +20810,8 @@
   {
    "kod": "IPG",
    "unvan": "İŞ PORTFÖY ATAK FON SEPETİ FONU",
-   "akis_tl": -23851,
-   "buyukluk_tl": 340212553,
+   "akis_tl": -23865,
+   "buyukluk_tl": 340406792,
    "pay_degisim": -0.0001,
    "yatirimci_fark": -4
   },
@@ -19280,6 +20880,14 @@
    "yatirimci_fark": -4
   },
   {
+   "kod": "TE3",
+   "unvan": "TEB PORTFÖY MUTLAK GETİRİ HEDEFLİ DEĞİŞKEN FON",
+   "akis_tl": -29990,
+   "buyukluk_tl": 818020628,
+   "pay_degisim": -0.0,
+   "yatirimci_fark": -5
+  },
+  {
    "kod": "TGA",
    "unvan": "GARANTİ PORTFÖY AGRESİF DEĞİŞKEN FON",
    "akis_tl": -30775,
@@ -19314,10 +20922,18 @@
   {
    "kod": "GJB",
    "unvan": "INVEO PORTFÖY BİRİNCİ FON SEPETİ FONU",
-   "akis_tl": -33054,
-   "buyukluk_tl": 56676186,
+   "akis_tl": -33286,
+   "buyukluk_tl": 57074076,
    "pay_degisim": -0.0006,
    "yatirimci_fark": -2
+  },
+  {
+   "kod": "GTY",
+   "unvan": "GARANTİ PORTFÖY TREND SERBEST FON",
+   "akis_tl": -34147,
+   "buyukluk_tl": 331126360,
+   "pay_degisim": -0.0001,
+   "yatirimci_fark": -1
   },
   {
    "kod": "MBR",
@@ -19328,6 +20944,14 @@
    "yatirimci_fark": -1
   },
   {
+   "kod": "SBH",
+   "unvan": "SPARTA PORTFÖY BİRİNCİ HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": -34754,
+   "buyukluk_tl": 170793899,
+   "pay_degisim": -0.0002,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "IIH",
    "unvan": "İSTANBUL PORTFÖY ÜÇÜNCÜ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": -35696,
@@ -19336,10 +20960,18 @@
    "yatirimci_fark": -32
   },
   {
+   "kod": "KRF",
+   "unvan": "KARE PORTFÖY BİRİNCİ DEĞİŞKEN FON",
+   "akis_tl": -36156,
+   "buyukluk_tl": 21330593,
+   "pay_degisim": -0.0017,
+   "yatirimci_fark": 1
+  },
+  {
    "kod": "ZJB",
    "unvan": "ZİRAAT PORTFÖY BİRİNCİ SERBEST (TL) FON",
-   "akis_tl": -36875,
-   "buyukluk_tl": 13081971285,
+   "akis_tl": -36876,
+   "buyukluk_tl": 13082163621,
    "pay_degisim": -0.0,
    "yatirimci_fark": -2
   },
@@ -19376,14 +21008,6 @@
    "yatirimci_fark": -6
   },
   {
-   "kod": "CIN",
-   "unvan": "AKTİF PORTFÖY BİRİNCİ SERBEST FON",
-   "akis_tl": -38418,
-   "buyukluk_tl": 11387205,
-   "pay_degisim": -0.0034,
-   "yatirimci_fark": 0
-  },
-  {
    "kod": "RPM",
    "unvan": "ROTA PORTFÖY İLAÇ VE MEDİKAL TEKNOLOJİLERİ DEĞİŞKEN FON",
    "akis_tl": -38609,
@@ -19408,6 +21032,14 @@
    "yatirimci_fark": -3
   },
   {
+   "kod": "CIN",
+   "unvan": "AKTİF PORTFÖY BİRİNCİ SERBEST FON",
+   "akis_tl": -39823,
+   "buyukluk_tl": 11803527,
+   "pay_degisim": -0.0034,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "DTM",
    "unvan": "DENİZ PORTFÖY TEMETTÜ ÖDEYEN ŞİRKETLER DEĞİŞKEN FON",
    "akis_tl": -41876,
@@ -19424,6 +21056,22 @@
    "yatirimci_fark": -2
   },
   {
+   "kod": "SPT",
+   "unvan": "AKTİF PORTFÖY KATILIM FON SEPETİ FONU",
+   "akis_tl": -45388,
+   "buyukluk_tl": 71392588,
+   "pay_degisim": -0.0006,
+   "yatirimci_fark": -1
+  },
+  {
+   "kod": "GLC",
+   "unvan": "AKTİF PORTFÖY ÜÇÜNCÜ FON SEPETİ FONU",
+   "akis_tl": -46494,
+   "buyukluk_tl": 1671876,
+   "pay_degisim": -0.0271,
+   "yatirimci_fark": 0
+  },
+  {
    "kod": "EML",
    "unvan": "AK PORTFÖY EMLAK SEKTÖRÜ DEĞİŞKEN FON",
    "akis_tl": -46674,
@@ -19434,8 +21082,8 @@
   {
    "kod": "TAR",
    "unvan": "AK PORTFÖY TARIM VE GIDA TEKNOLOJİLERİ DEĞİŞKEN FON",
-   "akis_tl": -46898,
-   "buyukluk_tl": 110632248,
+   "akis_tl": -46933,
+   "buyukluk_tl": 110715151,
    "pay_degisim": -0.0004,
    "yatirimci_fark": -10
   },
@@ -19576,6 +21224,30 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "KRT",
+   "unvan": "KARE PORTFÖY TÜRKİYE ODAKLI SERBEST (DÖVİZ ) FON",
+   "akis_tl": -62956,
+   "buyukluk_tl": 243093713,
+   "pay_degisim": -0.0003,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "VPH",
+   "unvan": "V PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": -63268,
+   "buyukluk_tl": 20472778,
+   "pay_degisim": -0.0031,
+   "yatirimci_fark": -2
+  },
+  {
+   "kod": "VFO",
+   "unvan": "V PORTFÖY ALTIN KATILIM FONU",
+   "akis_tl": -63776,
+   "buyukluk_tl": 351809802,
+   "pay_degisim": -0.0002,
+   "yatirimci_fark": -14
+  },
+  {
    "kod": "YDK",
    "unvan": "YAPI KREDİ PORTFÖY ÇALIŞAN HESAP KISA VADELİ BORÇLANMA ARAÇLARI FONU",
    "akis_tl": -65001,
@@ -19587,7 +21259,7 @@
    "kod": "PPH",
    "unvan": "PARDUS PORTFÖY BIST 100 DIŞI ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": -65180,
-   "buyukluk_tl": 17993231,
+   "buyukluk_tl": 17993232,
    "pay_degisim": -0.0036,
    "yatirimci_fark": -13
   },
@@ -19618,10 +21290,18 @@
   {
    "kod": "RIK",
    "unvan": "RE-PIE PORTFÖY İKİNCİ DEĞİŞKEN FON",
-   "akis_tl": -74020,
-   "buyukluk_tl": 153659449,
+   "akis_tl": -74013,
+   "buyukluk_tl": 153644959,
    "pay_degisim": -0.0005,
    "yatirimci_fark": -5
+  },
+  {
+   "kod": "KUB",
+   "unvan": "KARE PORTFÖY DEĞİŞKEN  (DÖVİZ) FONU",
+   "akis_tl": -75159,
+   "buyukluk_tl": 238239298,
+   "pay_degisim": -0.0003,
+   "yatirimci_fark": -4
   },
   {
    "kod": "OPH",
@@ -19638,6 +21318,22 @@
    "buyukluk_tl": 136607099,
    "pay_degisim": -0.0006,
    "yatirimci_fark": -1
+  },
+  {
+   "kod": "KME",
+   "unvan": "KUVEYT TÜRK PORTFÖY TEMKİNLİ KATILIM FONU",
+   "akis_tl": -80638,
+   "buyukluk_tl": 73546137,
+   "pay_degisim": -0.0011,
+   "yatirimci_fark": -1
+  },
+  {
+   "kod": "IDY",
+   "unvan": "TEB PORTFÖY İKİNCİ DEĞİŞKEN FON",
+   "akis_tl": -80684,
+   "buyukluk_tl": 429429553,
+   "pay_degisim": -0.0002,
+   "yatirimci_fark": -5
   },
   {
    "kod": "KMN",
@@ -19662,6 +21358,14 @@
    "buyukluk_tl": 518768103,
    "pay_degisim": -0.0002,
    "yatirimci_fark": 0
+  },
+  {
+   "kod": "KIK",
+   "unvan": "KUVEYT TÜRK PORTFÖY İKİNCİ KATILIM FONU",
+   "akis_tl": -85619,
+   "buyukluk_tl": 121790759,
+   "pay_degisim": -0.0007,
+   "yatirimci_fark": -1
   },
   {
    "kod": "ZCG",
@@ -19762,8 +21466,8 @@
   {
    "kod": "BRF",
    "unvan": "DENİZ PORTFÖY BİRİNCİ FON SEPETİ FONU",
-   "akis_tl": -105350,
-   "buyukluk_tl": 55534587,
+   "akis_tl": -105560,
+   "buyukluk_tl": 55645370,
    "pay_degisim": -0.0019,
    "yatirimci_fark": -2
   },
@@ -19819,9 +21523,17 @@
    "kod": "BUB",
    "unvan": "BULLS PORTFÖY BİRİNCİ FON SEPETİ FONU",
    "akis_tl": -114457,
-   "buyukluk_tl": 13311736,
+   "buyukluk_tl": 13311800,
    "pay_degisim": -0.0085,
    "yatirimci_fark": -16
+  },
+  {
+   "kod": "OFI",
+   "unvan": "OYAK PORTFÖY İKİNCİ FON SEPETİ FONU",
+   "akis_tl": -114648,
+   "buyukluk_tl": 146064887,
+   "pay_degisim": -0.0008,
+   "yatirimci_fark": -1
   },
   {
    "kod": "BIO",
@@ -19834,10 +21546,18 @@
   {
    "kod": "KKH",
    "unvan": "İŞ PORTFÖY DENGELİ FON SEPETİ FONU",
-   "akis_tl": -121881,
-   "buyukluk_tl": 462322813,
+   "akis_tl": -121759,
+   "buyukluk_tl": 461858797,
    "pay_degisim": -0.0003,
    "yatirimci_fark": -9
+  },
+  {
+   "kod": "EYT",
+   "unvan": "AKTİF PORTFÖY İKİNCİ FON SEPETİ FONU",
+   "akis_tl": -122062,
+   "buyukluk_tl": 20876449,
+   "pay_degisim": -0.0058,
+   "yatirimci_fark": 0
   },
   {
    "kod": "KLI",
@@ -19866,8 +21586,8 @@
   {
    "kod": "ZCD",
    "unvan": "ZİRAAT PORTFÖY ALTINCI SERBEST (TL) FON",
-   "akis_tl": -127787,
-   "buyukluk_tl": 1097462016,
+   "akis_tl": -127740,
+   "buyukluk_tl": 1097057765,
    "pay_degisim": -0.0001,
    "yatirimci_fark": 0
   },
@@ -19936,6 +21656,14 @@
    "yatirimci_fark": 2
   },
   {
+   "kod": "FBC",
+   "unvan": "ONE PORTFÖY KAR PAYI ÖDEYEN KATILIM FONU",
+   "akis_tl": -150156,
+   "buyukluk_tl": 109017079,
+   "pay_degisim": -0.0014,
+   "yatirimci_fark": -7
+  },
+  {
    "kod": "STZ",
    "unvan": "STRATEJİ PORTFÖY HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": -151659,
@@ -19954,8 +21682,8 @@
   {
    "kod": "PIL",
    "unvan": "ROTA PORTFÖY PİL TEKNOLOJİLERİ VE ENERJİ FON SEPETİ FONU",
-   "akis_tl": -157720,
-   "buyukluk_tl": 203530764,
+   "akis_tl": -158009,
+   "buyukluk_tl": 203904054,
    "pay_degisim": -0.0008,
    "yatirimci_fark": -9
   },
@@ -19966,6 +21694,14 @@
    "buyukluk_tl": 164980263,
    "pay_degisim": -0.001,
    "yatirimci_fark": -7
+  },
+  {
+   "kod": "MPP",
+   "unvan": "MEKSA PORTFÖY PRİME SERBEST FON",
+   "akis_tl": -165241,
+   "buyukluk_tl": 255570029,
+   "pay_degisim": -0.0006,
+   "yatirimci_fark": -1
   },
   {
    "kod": "IRB",
@@ -20002,8 +21738,8 @@
   {
    "kod": "ZMY",
    "unvan": "ZİRAAT PORTFÖY METAVERSE VE YENİ TEKNOLOJİLER DEĞİŞKEN FON",
-   "akis_tl": -174341,
-   "buyukluk_tl": 153262558,
+   "akis_tl": -174325,
+   "buyukluk_tl": 153248828,
    "pay_degisim": -0.0011,
    "yatirimci_fark": -3
   },
@@ -20030,6 +21766,14 @@
    "buyukluk_tl": 793051955,
    "pay_degisim": -0.0002,
    "yatirimci_fark": -2
+  },
+  {
+   "kod": "GPU",
+   "unvan": "GARANTİ PORTFÖY ÜÇÜNCÜ DEĞİŞKEN FON",
+   "akis_tl": -181997,
+   "buyukluk_tl": 306567624,
+   "pay_degisim": -0.0006,
+   "yatirimci_fark": -9
   },
   {
    "kod": "YDI",
@@ -20096,6 +21840,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "GZH",
+   "unvan": "GARANTİ PORTFÖY TEMİZ ENERJİ DEĞİŞKEN FON",
+   "akis_tl": -201977,
+   "buyukluk_tl": 266776351,
+   "pay_degisim": -0.0008,
+   "yatirimci_fark": -8
+  },
+  {
    "kod": "AJE",
    "unvan": "AK PORTFÖY ÜÇÜNCÜ SERBEST ( DÖVİZ ) FON",
    "akis_tl": -205328,
@@ -20106,8 +21858,8 @@
   {
    "kod": "SPR",
    "unvan": "BV PORTFÖY SPOR ENDÜSTRİSİ DEĞİŞKEN FON",
-   "akis_tl": -208445,
-   "buyukluk_tl": 3618727,
+   "akis_tl": -208679,
+   "buyukluk_tl": 3622792,
    "pay_degisim": -0.0545,
    "yatirimci_fark": -2
   },
@@ -20126,6 +21878,14 @@
    "buyukluk_tl": 1427514622,
    "pay_degisim": -0.0001,
    "yatirimci_fark": 0
+  },
+  {
+   "kod": "VPS",
+   "unvan": "VEGA PORTFÖY SALUR HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": -213694,
+   "buyukluk_tl": 602760875,
+   "pay_degisim": -0.0004,
+   "yatirimci_fark": -6
   },
   {
    "kod": "BCK",
@@ -20155,7 +21915,7 @@
    "kod": "RTP",
    "unvan": "RE-PIE PORTFÖY BİRİNCİ SERBEST FON",
    "akis_tl": -223451,
-   "buyukluk_tl": 187184901,
+   "buyukluk_tl": 187185684,
    "pay_degisim": -0.0012,
    "yatirimci_fark": -2
   },
@@ -20182,6 +21942,14 @@
    "buyukluk_tl": 1043622519,
    "pay_degisim": -0.0002,
    "yatirimci_fark": -7
+  },
+  {
+   "kod": "GZZ",
+   "unvan": "GARANTİ PORTFÖY FİNANSAL TEKNOLOJİLER DEĞİŞKEN FON",
+   "akis_tl": -228308,
+   "buyukluk_tl": 48938909,
+   "pay_degisim": -0.0046,
+   "yatirimci_fark": 0
   },
   {
    "kod": "HDV",
@@ -20224,6 +21992,14 @@
    "yatirimci_fark": -7
   },
   {
+   "kod": "TPL",
+   "unvan": "TEB PORTFÖY EUROBOND (DÖVİZ) BORÇLANMA ARAÇLARI FONU",
+   "akis_tl": -260458,
+   "buyukluk_tl": 518380222,
+   "pay_degisim": -0.0005,
+   "yatirimci_fark": 1
+  },
+  {
    "kod": "ACD",
    "unvan": "İSTANBUL PORTFÖY İKİNCİ DEĞİŞKEN FON",
    "akis_tl": -267982,
@@ -20234,8 +22010,8 @@
   {
    "kod": "ILZ",
    "unvan": "İŞ PORTFÖY TEMKİNLİ FON SEPETİ FONU",
-   "akis_tl": -268375,
-   "buyukluk_tl": 941964095,
+   "akis_tl": -268002,
+   "buyukluk_tl": 940656997,
    "pay_degisim": -0.0003,
    "yatirimci_fark": -15
   },
@@ -20280,10 +22056,26 @@
    "yatirimci_fark": -8
   },
   {
+   "kod": "KUD",
+   "unvan": "KUVEYT TÜRK PORTFÖY DİNAMİK KATILIM FONU",
+   "akis_tl": -299929,
+   "buyukluk_tl": 128928508,
+   "pay_degisim": -0.0023,
+   "yatirimci_fark": -19
+  },
+  {
+   "kod": "KU3",
+   "unvan": "KUVEYT TÜRK PORTFÖY ÜÇÜNCÜ KATILIM FONU",
+   "akis_tl": -302928,
+   "buyukluk_tl": 197271931,
+   "pay_degisim": -0.0015,
+   "yatirimci_fark": -6
+  },
+  {
    "kod": "EPK",
    "unvan": "EMAA BLUE PORTFÖY KIYMETLİ MADENLER KATILIM FON SEPETİ FONU",
-   "akis_tl": -303133,
-   "buyukluk_tl": 196638207,
+   "akis_tl": -303090,
+   "buyukluk_tl": 196609838,
    "pay_degisim": -0.0015,
    "yatirimci_fark": 0
   },
@@ -20360,6 +22152,14 @@
    "yatirimci_fark": -6
   },
   {
+   "kod": "MJG",
+   "unvan": "AKTİF PORTFÖY GÜMÜŞ FON SEPETİ FONU",
+   "akis_tl": -322436,
+   "buyukluk_tl": 552221770,
+   "pay_degisim": -0.0006,
+   "yatirimci_fark": -9
+  },
+  {
    "kod": "YVB",
    "unvan": "YAPI KREDİ PORTFÖY UZUN VADELİ BORÇLANMA ARAÇLARI FONU",
    "akis_tl": -328553,
@@ -20408,11 +22208,43 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "HBN",
+   "unvan": "HSBC PORTFÖY BİRİNCİ FON SEPETİ FONU",
+   "akis_tl": -353478,
+   "buyukluk_tl": 458194526,
+   "pay_degisim": -0.0008,
+   "yatirimci_fark": -1
+  },
+  {
    "kod": "YPC",
    "unvan": "YAPI KREDİ PORTFÖY SÜRDÜRÜLEBİLİRLİK DEĞİŞKEN FON",
    "akis_tl": -354518,
    "buyukluk_tl": 45160679,
    "pay_degisim": -0.0078,
+   "yatirimci_fark": -2
+  },
+  {
+   "kod": "KLK",
+   "unvan": "KUVEYT TÜRK PORTFÖY ELEKTRİFİKASYON KATILIM FONU",
+   "akis_tl": -358719,
+   "buyukluk_tl": 32043804,
+   "pay_degisim": -0.0111,
+   "yatirimci_fark": 1
+  },
+  {
+   "kod": "KPD",
+   "unvan": "KUVEYT TÜRK PORTFÖY KAR PAYI ÖDEYEN KATILIM SERBEST (DÖVİZ) FON",
+   "akis_tl": -367367,
+   "buyukluk_tl": 214464832,
+   "pay_degisim": -0.0017,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "VPE",
+   "unvan": "V PORTFÖY İKİNCİ DEĞİŞKEN FON",
+   "akis_tl": -374975,
+   "buyukluk_tl": 5976777,
+   "pay_degisim": -0.059,
    "yatirimci_fark": -2
   },
   {
@@ -20422,6 +22254,14 @@
    "buyukluk_tl": 295974990,
    "pay_degisim": -0.0013,
    "yatirimci_fark": 0
+  },
+  {
+   "kod": "GAH",
+   "unvan": "GARANTİ PORTFÖY MUTLAK GETİRİ HEDEFLİ DEĞİŞKEN FON",
+   "akis_tl": -383521,
+   "buyukluk_tl": 314463948,
+   "pay_degisim": -0.0012,
+   "yatirimci_fark": -3
   },
   {
    "kod": "PTO",
@@ -20456,12 +22296,36 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "GZE",
+   "unvan": "GARANTİ PORTFÖY EMTİA SERBEST FON",
+   "akis_tl": -410900,
+   "buyukluk_tl": 1141863139,
+   "pay_degisim": -0.0004,
+   "yatirimci_fark": -10
+  },
+  {
    "kod": "OSD",
    "unvan": "OSMANLI PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU",
    "akis_tl": -416303,
    "buyukluk_tl": 294210003,
    "pay_degisim": -0.0014,
    "yatirimci_fark": -2
+  },
+  {
+   "kod": "MET",
+   "unvan": "GARANTİ PORTFÖY METAVERSE VE YENİ TEKNOLOJİLER DEĞİŞKEN FON",
+   "akis_tl": -426107,
+   "buyukluk_tl": 756569489,
+   "pay_degisim": -0.0006,
+   "yatirimci_fark": -9
+  },
+  {
+   "kod": "VLT",
+   "unvan": "VAKIF KATILIM PORTFÖY ALTIN KATILIM FONU",
+   "akis_tl": -431038,
+   "buyukluk_tl": 65556330,
+   "pay_degisim": -0.0065,
+   "yatirimci_fark": -6
   },
   {
    "kod": "GBG",
@@ -20490,8 +22354,8 @@
   {
    "kod": "DNM",
    "unvan": "QNB PORTFÖY DİNAMİK DAĞILIMLI SERBEST (DÖVİZ) FON",
-   "akis_tl": -445569,
-   "buyukluk_tl": 1215461024,
+   "akis_tl": -445039,
+   "buyukluk_tl": 1214016078,
    "pay_degisim": -0.0004,
    "yatirimci_fark": -2
   },
@@ -20520,10 +22384,18 @@
    "yatirimci_fark": -11
   },
   {
+   "kod": "KPA",
+   "unvan": "KUVEYT TÜRK PORTFÖY KAR PAYI ÖDEYEN KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": -460647,
+   "buyukluk_tl": 341409420,
+   "pay_degisim": -0.0013,
+   "yatirimci_fark": -21
+  },
+  {
    "kod": "FZJ",
    "unvan": "FİBA PORTFÖY BİRİNCİ FON SEPETİ FONU",
-   "akis_tl": -459282,
-   "buyukluk_tl": 872543068,
+   "akis_tl": -461514,
+   "buyukluk_tl": 876783271,
    "pay_degisim": -0.0005,
    "yatirimci_fark": -4
   },
@@ -20534,6 +22406,14 @@
    "buyukluk_tl": 3307144275,
    "pay_degisim": -0.0001,
    "yatirimci_fark": -18
+  },
+  {
+   "kod": "KZU",
+   "unvan": "KUVEYT TÜRK PORTFÖY İKİNCİ ALTIN KATILIM FONU",
+   "akis_tl": -486835,
+   "buyukluk_tl": 308669582,
+   "pay_degisim": -0.0016,
+   "yatirimci_fark": -14
   },
   {
    "kod": "RBH",
@@ -20576,6 +22456,14 @@
    "yatirimci_fark": -13
   },
   {
+   "kod": "KNJ",
+   "unvan": "KUVEYT TÜRK PORTFÖY ENERJİ KATILIM FONU",
+   "akis_tl": -549865,
+   "buyukluk_tl": 852196552,
+   "pay_degisim": -0.0006,
+   "yatirimci_fark": -43
+  },
+  {
    "kod": "URA",
    "unvan": "ATA PORTFÖY ENERJİ DEĞİŞKEN FON",
    "akis_tl": -562208,
@@ -20610,8 +22498,8 @@
   {
    "kod": "OJT",
    "unvan": "QNB PORTFÖY TEKNOLOJİ FON SEPETİ FONU",
-   "akis_tl": -581316,
-   "buyukluk_tl": 3185795736,
+   "akis_tl": -581354,
+   "buyukluk_tl": 3186003360,
    "pay_degisim": -0.0002,
    "yatirimci_fark": -14
   },
@@ -20704,6 +22592,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "KGM",
+   "unvan": "KUVEYT TÜRK PORTFÖY GÜMÜŞ KATILIM FON SEPETİ FONU",
+   "akis_tl": -714403,
+   "buyukluk_tl": 1893865074,
+   "pay_degisim": -0.0004,
+   "yatirimci_fark": -55
+  },
+  {
    "kod": "ARE",
    "unvan": "İSTANBUL PORTFÖY YABANCI HİSSE SENEDİ FONU",
    "akis_tl": -719504,
@@ -20760,6 +22656,14 @@
    "yatirimci_fark": -13
   },
   {
+   "kod": "GMC",
+   "unvan": "TEB PORTFÖY GÜMÜŞ FON SEPETİ FONU",
+   "akis_tl": -816394,
+   "buyukluk_tl": 2278431471,
+   "pay_degisim": -0.0004,
+   "yatirimci_fark": -38
+  },
+  {
    "kod": "HOA",
    "unvan": "HSBC PORTFÖY TEKNOLOJİ DEĞİŞKEN FON",
    "akis_tl": -822020,
@@ -20774,6 +22678,30 @@
    "buyukluk_tl": 53102477,
    "pay_degisim": -0.0156,
    "yatirimci_fark": -1
+  },
+  {
+   "kod": "YTD",
+   "unvan": "YAPI KREDİ PORTFÖY YABANCI FON SEPETİ FONU",
+   "akis_tl": -849701,
+   "buyukluk_tl": 1288252035,
+   "pay_degisim": -0.0007,
+   "yatirimci_fark": -18
+  },
+  {
+   "kod": "GZY",
+   "unvan": "GARANTİ PORTFÖY TURİZM VE SEYAHAT SEKTÖRÜ DEĞİŞKEN FON",
+   "akis_tl": -850783,
+   "buyukluk_tl": 70170603,
+   "pay_degisim": -0.012,
+   "yatirimci_fark": -5
+  },
+  {
+   "kod": "KTM",
+   "unvan": "KUVEYT TÜRK PORTFÖY BİRİNCİ KATILIM (TL) FONU",
+   "akis_tl": -851137,
+   "buyukluk_tl": 494765365,
+   "pay_degisim": -0.0017,
+   "yatirimci_fark": -16
   },
   {
    "kod": "YOT",
@@ -20792,10 +22720,18 @@
    "yatirimci_fark": -1
   },
   {
+   "kod": "KTS",
+   "unvan": "KUVEYT TÜRK PORTFÖY KATILIM HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": -872584,
+   "buyukluk_tl": 89911584,
+   "pay_degisim": -0.0096,
+   "yatirimci_fark": -2
+  },
+  {
    "kod": "OVD",
    "unvan": "QNB PORTFÖY EMTİA FON SEPETİ FONU",
-   "akis_tl": -878546,
-   "buyukluk_tl": 529392283,
+   "akis_tl": -878789,
+   "buyukluk_tl": 529538388,
    "pay_degisim": -0.0017,
    "yatirimci_fark": -12
   },
@@ -20818,10 +22754,18 @@
   {
    "kod": "DMG",
    "unvan": "DENİZ PORTFÖY GÜMÜŞ FON SEPETİ FONU",
-   "akis_tl": -928105,
-   "buyukluk_tl": 1943159352,
+   "akis_tl": -927862,
+   "buyukluk_tl": 1942650657,
    "pay_degisim": -0.0005,
    "yatirimci_fark": -16
+  },
+  {
+   "kod": "ZAY",
+   "unvan": "KUVEYT TÜRK PORTFÖY SEPET HESAP PARA PİYASASI KATILIM (TL) FONU",
+   "akis_tl": -938537,
+   "buyukluk_tl": 1070648290,
+   "pay_degisim": -0.0009,
+   "yatirimci_fark": 1
   },
   {
    "kod": "TAU",
@@ -20830,6 +22774,22 @@
    "buyukluk_tl": 1904633472,
    "pay_degisim": -0.0005,
    "yatirimci_fark": -25
+  },
+  {
+   "kod": "GVI",
+   "unvan": "GARANTİ PORTFÖY ÜÇÜNCÜ FON SEPETİ FONU",
+   "akis_tl": -950570,
+   "buyukluk_tl": 816602690,
+   "pay_degisim": -0.0012,
+   "yatirimci_fark": -4
+  },
+  {
+   "kod": "GZG",
+   "unvan": "GARANTİ PORTFÖY SAĞLIK VE GENETİK TEKNOLOJİLERİ DEĞİŞKEN FON",
+   "akis_tl": -970732,
+   "buyukluk_tl": 376606340,
+   "pay_degisim": -0.0026,
+   "yatirimci_fark": -12
   },
   {
    "kod": "VCY",
@@ -20904,6 +22864,14 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "GPB",
+   "unvan": "GARANTİ PORTFÖY BİRİNCİ DEĞİŞKEN FON",
+   "akis_tl": -1098997,
+   "buyukluk_tl": 1222897812,
+   "pay_degisim": -0.0009,
+   "yatirimci_fark": -4
+  },
+  {
    "kod": "CPU",
    "unvan": "AKTİF PORTFÖY TEKNOLOJİ KATILIM FONU",
    "akis_tl": -1099901,
@@ -20918,6 +22886,30 @@
    "buyukluk_tl": 3800888771,
    "pay_degisim": -0.0003,
    "yatirimci_fark": -22
+  },
+  {
+   "kod": "OTJ",
+   "unvan": "OYAK PORTFÖY KIYMETLİ MADENLER KATILIM FON SEPETİ FONU",
+   "akis_tl": -1116761,
+   "buyukluk_tl": 2207544491,
+   "pay_degisim": -0.0005,
+   "yatirimci_fark": -25
+  },
+  {
+   "kod": "VPD",
+   "unvan": "V PORTFÖY BİRİNCİ DEĞİŞKEN FON",
+   "akis_tl": -1171320,
+   "buyukluk_tl": 78268512,
+   "pay_degisim": -0.0147,
+   "yatirimci_fark": -1
+  },
+  {
+   "kod": "GZJ",
+   "unvan": "GARANTİ PORTFÖY İKİNCİ FON SEPETİ FONU",
+   "akis_tl": -1179873,
+   "buyukluk_tl": 1376033060,
+   "pay_degisim": -0.0009,
+   "yatirimci_fark": -12
   },
   {
    "kod": "NAU",
@@ -20946,8 +22938,8 @@
   {
    "kod": "HTK",
    "unvan": "QNB PORTFÖY HAVACILIK VE SAVUNMA TEKNOLOJİLERİ FON SEPETİ FONU",
-   "akis_tl": -1226456,
-   "buyukluk_tl": 76385183,
+   "akis_tl": -1230448,
+   "buyukluk_tl": 76633799,
    "pay_degisim": -0.0158,
    "yatirimci_fark": 0
   },
@@ -21040,6 +23032,14 @@
    "yatirimci_fark": 1
   },
   {
+   "kod": "ONY",
+   "unvan": "TEB PORTFÖY ONYEDİNCİ SERBEST (DÖVİZ-POUND) FON",
+   "akis_tl": -1436815,
+   "buyukluk_tl": 2174882868,
+   "pay_degisim": -0.0007,
+   "yatirimci_fark": -2
+  },
+  {
    "kod": "FIB",
    "unvan": "FİBA PORTFÖY ALTIN FONU",
    "akis_tl": -1461296,
@@ -21066,9 +23066,17 @@
   {
    "kod": "IPP",
    "unvan": "PERFORM PORTFÖY BIRINCI SERBEST FON",
-   "akis_tl": -1503998,
-   "buyukluk_tl": 6115334463,
+   "akis_tl": -1502548,
+   "buyukluk_tl": 6109446818,
    "pay_degisim": -0.0002,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "INH",
+   "unvan": "GARANTİ PORTFÖY ING BANK ÖZEL BANKACILIK VE PLATİNUM DEĞİŞKEN ÖZEL FON",
+   "akis_tl": -1508562,
+   "buyukluk_tl": 167691518,
+   "pay_degisim": -0.0089,
    "yatirimci_fark": 0
   },
   {
@@ -21112,6 +23120,14 @@
    "yatirimci_fark": -6
   },
   {
+   "kod": "MJK",
+   "unvan": "MEKSA PORTFÖY KARDELEN SERBEST FON",
+   "akis_tl": -1615235,
+   "buyukluk_tl": 1320827517,
+   "pay_degisim": -0.0012,
+   "yatirimci_fark": -1
+  },
+  {
    "kod": "FZP",
    "unvan": "FİBA PORTFÖY SERBEST FON",
    "akis_tl": -1663529,
@@ -21120,10 +23136,18 @@
    "yatirimci_fark": 0
   },
   {
+   "kod": "KUA",
+   "unvan": "KUVEYT TÜRK PORTFÖY AGRESİF KATILIM FONU",
+   "akis_tl": -1669648,
+   "buyukluk_tl": 73084528,
+   "pay_degisim": -0.0223,
+   "yatirimci_fark": -3
+  },
+  {
    "kod": "ZCN",
    "unvan": "ZİRAAT PORTFÖY EMTİA FON SEPETİ FONU",
-   "akis_tl": -1669271,
-   "buyukluk_tl": 437095204,
+   "akis_tl": -1671409,
+   "buyukluk_tl": 437655232,
    "pay_degisim": -0.0038,
    "yatirimci_fark": -11
   },
@@ -21160,12 +23184,12 @@
    "yatirimci_fark": -1
   },
   {
-   "kod": "NBE",
-   "unvan": "NEO PORTFÖY BEŞİNCİ SERBEST FON",
-   "akis_tl": -1876022,
-   "buyukluk_tl": 390193811,
-   "pay_degisim": -0.0048,
-   "yatirimci_fark": 0
+   "kod": "TJT",
+   "unvan": "TEB PORTFÖY ALTINCI SERBEST (DÖVİZ-AVRO) FON",
+   "akis_tl": -1878913,
+   "buyukluk_tl": 1861803248,
+   "pay_degisim": -0.001,
+   "yatirimci_fark": -4
   },
   {
    "kod": "GMA",
@@ -21190,6 +23214,22 @@
    "buyukluk_tl": 581481313,
    "pay_degisim": -0.0033,
    "yatirimci_fark": -5
+  },
+  {
+   "kod": "YJK",
+   "unvan": "YAPI KREDİ PORTFÖY ROBOTİK VE YARI İLETKEN TEKNOLOJİLERİ FON SEPETİ FONU",
+   "akis_tl": -1953186,
+   "buyukluk_tl": 777980436,
+   "pay_degisim": -0.0025,
+   "yatirimci_fark": -14
+  },
+  {
+   "kod": "NBE",
+   "unvan": "NEO PORTFÖY BEŞİNCİ SERBEST FON",
+   "akis_tl": -1976345,
+   "buyukluk_tl": 390093813,
+   "pay_degisim": -0.005,
+   "yatirimci_fark": 0
   },
   {
    "kod": "PPS",
@@ -21218,8 +23258,8 @@
   {
    "kod": "TKK",
    "unvan": "İŞ PORTFÖY KUMBARA HESABI FON SEPETİ ÖZEL FON",
-   "akis_tl": -2025445,
-   "buyukluk_tl": 1638207411,
+   "akis_tl": -2030521,
+   "buyukluk_tl": 1642313489,
    "pay_degisim": -0.0012,
    "yatirimci_fark": -34
   },
@@ -21262,6 +23302,30 @@
    "buyukluk_tl": 474454409,
    "pay_degisim": -0.0046,
    "yatirimci_fark": -8
+  },
+  {
+   "kod": "AES",
+   "unvan": "AK PORTFÖY PETROL YABANCI BYF FON SEPETİ FONU",
+   "akis_tl": -2264762,
+   "buyukluk_tl": 1236288315,
+   "pay_degisim": -0.0018,
+   "yatirimci_fark": -61
+  },
+  {
+   "kod": "GP3",
+   "unvan": "GARANTİ PORTFÖY AGRESİF SERBEST (DÖVİZ-AVRO) FON",
+   "akis_tl": -2270167,
+   "buyukluk_tl": 473445598,
+   "pay_degisim": -0.0048,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "YIT",
+   "unvan": "GARANTİ PORTFÖY YARI İLETKEN TEKNOLOJİLERİ DEĞİŞKEN FON",
+   "akis_tl": -2329413,
+   "buyukluk_tl": 1405405091,
+   "pay_degisim": -0.0017,
+   "yatirimci_fark": -29
   },
   {
    "kod": "BBF",
@@ -21320,6 +23384,14 @@
    "yatirimci_fark": -2
   },
   {
+   "kod": "TPC",
+   "unvan": "TEB PORTFÖY KIYMETLİ MADENLER FON SEPETİ FONU",
+   "akis_tl": -2678378,
+   "buyukluk_tl": 3773891772,
+   "pay_degisim": -0.0007,
+   "yatirimci_fark": -8
+  },
+  {
    "kod": "IDD",
    "unvan": "LOGOS PORTFÖY DİNAMİK DAĞIMLI SERBEST FON",
    "akis_tl": -2732698,
@@ -21360,12 +23432,28 @@
    "yatirimci_fark": -3
   },
   {
+   "kod": "TPZ",
+   "unvan": "TEB PORTFÖY KİRA SERTİFİKALARI (DÖVİZ) KATILIM FONU",
+   "akis_tl": -2861086,
+   "buyukluk_tl": 194112263,
+   "pay_degisim": -0.0145,
+   "yatirimci_fark": -3
+  },
+  {
    "kod": "FBZ",
    "unvan": "FİBA PORTFÖY TEKNOLOJİ SERBEST FON",
-   "akis_tl": -2963164,
-   "buyukluk_tl": 210324896,
+   "akis_tl": -2973857,
+   "buyukluk_tl": 211083933,
    "pay_degisim": -0.0139,
    "yatirimci_fark": -1
+  },
+  {
+   "kod": "TCF",
+   "unvan": "TEB PORTFÖY ÜÇÜNCÜ FON SEPETİ FONU",
+   "akis_tl": -3060086,
+   "buyukluk_tl": 2545505848,
+   "pay_degisim": -0.0012,
+   "yatirimci_fark": -4
   },
   {
    "kod": "ANL",
@@ -21432,6 +23520,22 @@
    "yatirimci_fark": -1
   },
   {
+   "kod": "TNI",
+   "unvan": "TEB PORTFÖY ING BANK ÖZEL BANKACILIK VE PLATİNUM DEĞİŞKEN ÖZEL FON",
+   "akis_tl": -3764449,
+   "buyukluk_tl": 5921352057,
+   "pay_degisim": -0.0006,
+   "yatirimci_fark": -5
+  },
+  {
+   "kod": "TFF",
+   "unvan": "TEB PORTFÖY AMERİKA TEKNOLOJİ YABANCI BYF FON SEPETİ FONU",
+   "akis_tl": -3796148,
+   "buyukluk_tl": 1073084796,
+   "pay_degisim": -0.0035,
+   "yatirimci_fark": -21
+  },
+  {
    "kod": "NUB",
    "unvan": "NUROL PORTFÖY BEŞİNCİ SERBEST (DÖVİZ) FON",
    "akis_tl": -3844784,
@@ -21467,7 +23571,7 @@
    "kod": "HDE",
    "unvan": "HSBC PORTFÖY BEŞİNCİ SERBEST (DÖVİZ-AVRO) FON",
    "akis_tl": -3937470,
-   "buyukluk_tl": 9411867973,
+   "buyukluk_tl": 9411866875,
    "pay_degisim": -0.0004,
    "yatirimci_fark": -4
   },
@@ -21482,8 +23586,8 @@
   {
    "kod": "RVS",
    "unvan": "ROTA PORTFÖY ONBEŞİNCİ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
-   "akis_tl": -4051188,
-   "buyukluk_tl": 3990697514,
+   "akis_tl": -4050641,
+   "buyukluk_tl": 3990698115,
    "pay_degisim": -0.001,
    "yatirimci_fark": 0
   },
@@ -21512,12 +23616,28 @@
    "yatirimci_fark": -2
   },
   {
+   "kod": "NBO",
+   "unvan": "NEO PORTFÖY BORÇLANMA ARACI FONLARI FON SEPETİ FONU",
+   "akis_tl": -4312961,
+   "buyukluk_tl": 902484178,
+   "pay_degisim": -0.0048,
+   "yatirimci_fark": -1
+  },
+  {
    "kod": "FNO",
    "unvan": "QNB PORTFÖY BİRİNCİ DEĞİŞKEN FON",
-   "akis_tl": -4330198,
-   "buyukluk_tl": 8280382901,
+   "akis_tl": -4327665,
+   "buyukluk_tl": 8275534356,
    "pay_degisim": -0.0005,
    "yatirimci_fark": -11
+  },
+  {
+   "kod": "GZP",
+   "unvan": "GARANTİ PORTFÖY BİRİNCİ FON SEPETİ FONU",
+   "akis_tl": -4334361,
+   "buyukluk_tl": 3357002653,
+   "pay_degisim": -0.0013,
+   "yatirimci_fark": -23
   },
   {
    "kod": "IPB",
@@ -21560,6 +23680,14 @@
    "yatirimci_fark": -1
   },
   {
+   "kod": "GUH",
+   "unvan": "GARANTİ PORTFÖY YABANCI TEKNOLOJİ HİSSE SENEDİ FONU",
+   "akis_tl": -4702430,
+   "buyukluk_tl": 4165475751,
+   "pay_degisim": -0.0011,
+   "yatirimci_fark": -69
+  },
+  {
    "kod": "HTF",
    "unvan": "HSBC PORTFÖY PARA PİYASASI SERBEST (TL) FON",
    "akis_tl": -4742254,
@@ -21582,6 +23710,22 @@
    "buyukluk_tl": 1197435694,
    "pay_degisim": -0.0041,
    "yatirimci_fark": 0
+  },
+  {
+   "kod": "TOK",
+   "unvan": "TEB PORTFÖY ONBİRİNCİ SERBEST (DÖVİZ - AVRO) FON",
+   "akis_tl": -4939847,
+   "buyukluk_tl": 22037000839,
+   "pay_degisim": -0.0002,
+   "yatirimci_fark": -6
+  },
+  {
+   "kod": "YPV",
+   "unvan": "YAPI KREDİ PORTFÖY ÜÇÜNCÜ FON SEPETİ FONU",
+   "akis_tl": -4944720,
+   "buyukluk_tl": 4816281418,
+   "pay_degisim": -0.001,
+   "yatirimci_fark": -8
   },
   {
    "kod": "DBH",
@@ -21614,6 +23758,14 @@
    "buyukluk_tl": 1604387886,
    "pay_degisim": -0.0031,
    "yatirimci_fark": -21
+  },
+  {
+   "kod": "TE4",
+   "unvan": "TEB PORTFÖY BİRİNCİ DEĞİŞKEN FON",
+   "akis_tl": -5241511,
+   "buyukluk_tl": 1524103490,
+   "pay_degisim": -0.0034,
+   "yatirimci_fark": -6
   },
   {
    "kod": "AN1",
@@ -21688,12 +23840,36 @@
    "yatirimci_fark": -1
   },
   {
+   "kod": "GPC",
+   "unvan": "GARANTİ PORTFÖY UZUN VADELİ SERBEST (DÖVİZ) FON",
+   "akis_tl": -5580757,
+   "buyukluk_tl": 5489304575,
+   "pay_degisim": -0.001,
+   "yatirimci_fark": -6
+  },
+  {
    "kod": "FI3",
    "unvan": "QNB PORTFÖY BORÇLANMA ARAÇLARI FONU",
    "akis_tl": -5667516,
    "buyukluk_tl": 1542640144,
    "pay_degisim": -0.0037,
    "yatirimci_fark": 0
+  },
+  {
+   "kod": "KPC",
+   "unvan": "KUVEYT TÜRK PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+   "akis_tl": -5974015,
+   "buyukluk_tl": 3360825774,
+   "pay_degisim": -0.0018,
+   "yatirimci_fark": -58
+  },
+  {
+   "kod": "KUT",
+   "unvan": "KUVEYT TÜRK PORTFÖY KIYMETLİ MADENLER KATILIM FONU",
+   "akis_tl": -6053473,
+   "buyukluk_tl": 5469640450,
+   "pay_degisim": -0.0011,
+   "yatirimci_fark": -43
   },
   {
    "kod": "DAP",
@@ -21752,6 +23928,30 @@
    "yatirimci_fark": -19
   },
   {
+   "kod": "YAN",
+   "unvan": "YAPI KREDİ PORTFÖY BİRİNCİ FON SEPETİ FONU",
+   "akis_tl": -7780382,
+   "buyukluk_tl": 1909694808,
+   "pay_degisim": -0.0041,
+   "yatirimci_fark": -1
+  },
+  {
+   "kod": "KTR",
+   "unvan": "KUVEYT TÜRK PORTFÖY BİRİNCİ KATILIM SERBEST (TL) FON",
+   "akis_tl": -7870082,
+   "buyukluk_tl": 27370759792,
+   "pay_degisim": -0.0003,
+   "yatirimci_fark": -1
+  },
+  {
+   "kod": "GTZ",
+   "unvan": "GARANTİ PORTFÖY GÜMÜŞ FON SEPETİ FONU",
+   "akis_tl": -8288046,
+   "buyukluk_tl": 8055779296,
+   "pay_degisim": -0.001,
+   "yatirimci_fark": -72
+  },
+  {
    "kod": "KDT",
    "unvan": "GARANTİ PORTFÖY KATILIM SERBEST (DÖVİZ) FON",
    "akis_tl": -8309467,
@@ -21808,12 +24008,28 @@
    "yatirimci_fark": -1
   },
   {
+   "kod": "GBV",
+   "unvan": "GARANTİ PORTFÖY BLOCKCHAİN TEKNOLOJİLERİ DEĞİŞKEN FON",
+   "akis_tl": -9018301,
+   "buyukluk_tl": 1623014323,
+   "pay_degisim": -0.0055,
+   "yatirimci_fark": -33
+  },
+  {
    "kod": "HMG",
    "unvan": "HSBC PYŞ MUTLAK GETİRİ HEDEFLİ HİSSE SENEDİ SERBEST (TL) FON(HİSSE SENEDİ YOĞUN FON)",
    "akis_tl": -9235568,
    "buyukluk_tl": 7037653342,
    "pay_degisim": -0.0013,
    "yatirimci_fark": -9
+  },
+  {
+   "kod": "KRS",
+   "unvan": "KARE PORTFÖY SERBEST (DÖVİZ) FON",
+   "akis_tl": -9319585,
+   "buyukluk_tl": 469067130,
+   "pay_degisim": -0.0195,
+   "yatirimci_fark": 0
   },
   {
    "kod": "ZP6",
@@ -21856,6 +24072,14 @@
    "yatirimci_fark": -7
   },
   {
+   "kod": "KDE",
+   "unvan": "KUVEYT TÜRK PORTFÖY DENGELİ KATILIM FONU",
+   "akis_tl": -11040104,
+   "buyukluk_tl": 337356028,
+   "pay_degisim": -0.0317,
+   "yatirimci_fark": -14
+  },
+  {
    "kod": "YKS",
    "unvan": "YAPI KREDİ PORTFÖY İSTANBUL SERBEST FON",
    "akis_tl": -11042475,
@@ -21896,6 +24120,14 @@
    "yatirimci_fark": -15
   },
   {
+   "kod": "KCV",
+   "unvan": "KUVEYT TÜRK PORTFÖY ÇOKLU VARLIK KATILIM FONU",
+   "akis_tl": -12180201,
+   "buyukluk_tl": 1502081261,
+   "pay_degisim": -0.008,
+   "yatirimci_fark": -39
+  },
+  {
    "kod": "NVZ",
    "unvan": "NEO PORTFÖY ORSA SERBEST (DÖVİZ) FON",
    "akis_tl": -12576309,
@@ -21906,8 +24138,8 @@
   {
    "kod": "TUA",
    "unvan": "TEB PORTFÖY ALTIN FONU",
-   "akis_tl": -12720233,
-   "buyukluk_tl": 12068124913,
+   "akis_tl": -12717176,
+   "buyukluk_tl": 12065219018,
    "pay_degisim": -0.0011,
    "yatirimci_fark": -33
   },
@@ -21968,12 +24200,28 @@
    "yatirimci_fark": -15
   },
   {
+   "kod": "YAC",
+   "unvan": "YAPI KREDİ PORTFÖY İKİNCİ FON SEPETİ FONU",
+   "akis_tl": -14406877,
+   "buyukluk_tl": 4596511486,
+   "pay_degisim": -0.0031,
+   "yatirimci_fark": -11
+  },
+  {
    "kod": "AYR",
    "unvan": "AK PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI (TL) FONU",
    "akis_tl": -15514963,
    "buyukluk_tl": 1392563078,
    "pay_degisim": -0.011,
    "yatirimci_fark": 5
+  },
+  {
+   "kod": "ZA2",
+   "unvan": "KUVEYT TÜRK PORTFÖY İKİNCİ SEPET HESAP PARA PİYASASI KATILIM FONU",
+   "akis_tl": -15637273,
+   "buyukluk_tl": 1590277411,
+   "pay_degisim": -0.0097,
+   "yatirimci_fark": -2
   },
   {
    "kod": "DNP",
@@ -22128,6 +24376,14 @@
    "yatirimci_fark": 52
   },
   {
+   "kod": "KEU",
+   "unvan": "KUVEYT TÜRK PORTFÖY ONUNCU KATILIM SERBEST (DÖVİZ-AVRO) FON",
+   "akis_tl": -22410633,
+   "buyukluk_tl": 4570987432,
+   "pay_degisim": -0.0049,
+   "yatirimci_fark": -1
+  },
+  {
    "kod": "FYT",
    "unvan": "QNB PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU",
    "akis_tl": -22881101,
@@ -22160,12 +24416,28 @@
    "yatirimci_fark": -34
   },
   {
+   "kod": "KSV",
+   "unvan": "KUVEYT TÜRK PORTFÖY KISA VADELİ KATILIM SERBEST (TL) FON",
+   "akis_tl": -24297017,
+   "buyukluk_tl": 23679054001,
+   "pay_degisim": -0.001,
+   "yatirimci_fark": -15
+  },
+  {
    "kod": "SPE",
    "unvan": "AZİMUT PORTFÖY 5.0 SERBEST (DÖVİZ) FON",
    "akis_tl": -25745167,
    "buyukluk_tl": 3846712688,
    "pay_degisim": -0.0066,
    "yatirimci_fark": -3
+  },
+  {
+   "kod": "YZG",
+   "unvan": "YAPI KREDİ PORTFÖY GÜMÜŞ FON SEPETİ FONU",
+   "akis_tl": -25942821,
+   "buyukluk_tl": 6750379937,
+   "pay_degisim": -0.0038,
+   "yatirimci_fark": -48
   },
   {
    "kod": "FFD",
@@ -22248,6 +24520,14 @@
    "yatirimci_fark": -2
   },
   {
+   "kod": "KTV",
+   "unvan": "KUVEYT TÜRK PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU",
+   "akis_tl": -32148812,
+   "buyukluk_tl": 40443847313,
+   "pay_degisim": -0.0008,
+   "yatirimci_fark": -135
+  },
+  {
    "kod": "TCA",
    "unvan": "ZİRAAT PORTFÖY ALTIN KATILIM FONU",
    "akis_tl": -33967216,
@@ -22264,6 +24544,14 @@
    "yatirimci_fark": -2
   },
   {
+   "kod": "KDZ",
+   "unvan": "KUVEYT TÜRK PORTFÖY SEKİZINCİ KATILIM SERBEST (DÖVİZ) FON",
+   "akis_tl": -34668908,
+   "buyukluk_tl": 3166956601,
+   "pay_degisim": -0.0108,
+   "yatirimci_fark": -2
+  },
+  {
    "kod": "RS1",
    "unvan": "ROTA PORTFÖY BİRİNCİ KISA VADELİ SERBEST FON",
    "akis_tl": -36954505,
@@ -22275,9 +24563,17 @@
    "kod": "OJK",
    "unvan": "QNB PORTFÖY ALTIN FONU",
    "akis_tl": -37693183,
-   "buyukluk_tl": 39270994320,
+   "buyukluk_tl": 39270994674,
    "pay_degisim": -0.001,
    "yatirimci_fark": -24
+  },
+  {
+   "kod": "GZL",
+   "unvan": "GARANTİ PORTFÖY TARIM VE GIDA SEKTÖRÜ DEĞİŞKEN FON",
+   "akis_tl": -39534988,
+   "buyukluk_tl": 302626870,
+   "pay_degisim": -0.1155,
+   "yatirimci_fark": -7
   },
   {
    "kod": "PPI",
@@ -22288,12 +24584,28 @@
    "yatirimci_fark": -1
   },
   {
+   "kod": "KDL",
+   "unvan": "KUVEYT TÜRK PORTFÖY BEŞİNCİ KATILIM SERBEST (DÖVİZ) FON",
+   "akis_tl": -45363599,
+   "buyukluk_tl": 23926824363,
+   "pay_degisim": -0.0019,
+   "yatirimci_fark": -3
+  },
+  {
    "kod": "ECB",
    "unvan": "GLOBAL MD PORTFÖY PARA PİYASASI (TL) FONU",
    "akis_tl": -45388403,
    "buyukluk_tl": 877015107,
    "pay_degisim": -0.0492,
    "yatirimci_fark": -2
+  },
+  {
+   "kod": "VPA",
+   "unvan": "VAKIF KATILIM PORTFÖY PARA PİYASASI KATILIM FONU",
+   "akis_tl": -46325772,
+   "buyukluk_tl": 4252370807,
+   "pay_degisim": -0.0108,
+   "yatirimci_fark": -10
   },
   {
    "kod": "OTF",
@@ -22318,6 +24630,22 @@
    "buyukluk_tl": 642581016,
    "pay_degisim": -0.0754,
    "yatirimci_fark": 0
+  },
+  {
+   "kod": "KOB",
+   "unvan": "KUVEYT TÜRK PORTFÖY KUVEYT TÜRK KATILIM BANKASI ÖZEL BANKACILIK KATILIM SERBEST ÖZEL FON",
+   "akis_tl": -56512590,
+   "buyukluk_tl": 4337374848,
+   "pay_degisim": -0.0129,
+   "yatirimci_fark": 0
+  },
+  {
+   "kod": "TB9",
+   "unvan": "TEB PORTFÖY DOKUZUNCU SERBEST (DÖVİZ) FON",
+   "akis_tl": -58438892,
+   "buyukluk_tl": 41724983626,
+   "pay_degisim": -0.0014,
+   "yatirimci_fark": -11
   },
   {
    "kod": "DZM",
@@ -22374,6 +24702,14 @@
    "buyukluk_tl": 9909702358,
    "pay_degisim": -0.0064,
    "yatirimci_fark": -17
+  },
+  {
+   "kod": "KPR",
+   "unvan": "KUVEYT TÜRK PORTFÖY PARA PİYASASI KATILIM SERBEST FON",
+   "akis_tl": -74987146,
+   "buyukluk_tl": 15305170487,
+   "pay_degisim": -0.0049,
+   "yatirimci_fark": -5
   },
   {
    "kod": "FBI",
@@ -22458,10 +24794,18 @@
   {
    "kod": "FPZ",
    "unvan": "QNB PORTFÖY BİRİNCİ SERBEST (DÖVİZ) FON",
-   "akis_tl": -107025180,
-   "buyukluk_tl": 136463465174,
+   "akis_tl": -107024440,
+   "buyukluk_tl": 136462519792,
    "pay_degisim": -0.0008,
    "yatirimci_fark": -19
+  },
+  {
+   "kod": "GOP",
+   "unvan": "GOLDEN GLOBAL PORTFÖY PARA PİYASASI KATILIM FONU",
+   "akis_tl": -110345958,
+   "buyukluk_tl": 131463356,
+   "pay_degisim": -0.4563,
+   "yatirimci_fark": -176
   },
   {
    "kod": "DOV",
@@ -22512,12 +24856,28 @@
    "yatirimci_fark": -1
   },
   {
+   "kod": "VKV",
+   "unvan": "VAKIF KATILIM PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM FONU",
+   "akis_tl": -161261662,
+   "buyukluk_tl": 3225784497,
+   "pay_degisim": -0.0476,
+   "yatirimci_fark": -5
+  },
+  {
    "kod": "GAG",
    "unvan": "INVEO PORTFÖY BİRİNCİ SERBEST (DÖVİZ) FON",
    "akis_tl": -176277026,
    "buyukluk_tl": 378813634,
    "pay_degisim": -0.3176,
    "yatirimci_fark": 0
+  },
+  {
+   "kod": "ONT",
+   "unvan": "TEB PORTFÖY ONDÖRDÜNCÜ SERBEST (DÖVİZ) FON",
+   "akis_tl": -181808622,
+   "buyukluk_tl": 4584865360,
+   "pay_degisim": -0.0381,
+   "yatirimci_fark": -11
   },
   {
    "kod": "NLK",
@@ -22590,6 +24950,14 @@
    "buyukluk_tl": 26065849979,
    "pay_degisim": -0.0127,
    "yatirimci_fark": -14
+  },
+  {
+   "kod": "KDV",
+   "unvan": "KUVEYT TÜRK PORTFÖY DOKUZUNCU KATILIM SERBEST (DÖVİZ) FON",
+   "akis_tl": -358203336,
+   "buyukluk_tl": 26102776631,
+   "pay_degisim": -0.0135,
+   "yatirimci_fark": -1
   },
   {
    "kod": "DLY",
@@ -22758,17 +25126,33 @@
    "buyukluk_tl": 24330112133,
    "pay_degisim": -0.0621,
    "yatirimci_fark": -12
+  },
+  {
+   "kod": "KHP",
+   "unvan": "KUVEYT TÜRK PORTFÖY PAYLAŞIMLI HESAP PARA PİYASASI KATILIM FONU",
+   "akis_tl": -6365158042,
+   "buyukluk_tl": 1288580309,
+   "pay_degisim": -0.8316,
+   "yatirimci_fark": -490
   }
  ],
- "akis_n": 1593,
+ "akis_n": 1890,
  "sirket_akis": [
   {
    "sirket": "ZİRAAT",
    "fon": 80,
-   "giris_tl": 4622753097,
-   "cikis_tl": -2476776779,
-   "net_tl": 2145976318,
-   "buyukluk_tl": 659905399409
+   "giris_tl": 4622753967,
+   "cikis_tl": -2476778856,
+   "net_tl": 2145975111,
+   "buyukluk_tl": 659907164152
+  },
+  {
+   "sirket": "KUVEYT TÜRK",
+   "fon": 62,
+   "giris_tl": 5609647476,
+   "cikis_tl": -7080544087,
+   "net_tl": -1470896611,
+   "buyukluk_tl": 465095193898
   },
   {
    "sirket": "ALBARAKA",
@@ -22781,18 +25165,18 @@
   {
    "sirket": "İŞ",
    "fon": 156,
-   "giris_tl": 1616536584,
-   "cikis_tl": -2959750121,
-   "net_tl": -1343213537,
-   "buyukluk_tl": 1029496960146
+   "giris_tl": 1616536502,
+   "cikis_tl": -2959754724,
+   "net_tl": -1343218222,
+   "buyukluk_tl": 1029499114971
   },
   {
    "sirket": "V",
-   "fon": 3,
-   "giris_tl": 1333112788,
-   "cikis_tl": -13040153,
-   "net_tl": 1320072635,
-   "buyukluk_tl": 86151934090
+   "fon": 8,
+   "giris_tl": 1333114690,
+   "cikis_tl": -14713492,
+   "net_tl": 1318401198,
+   "buyukluk_tl": 86620673123
   },
   {
    "sirket": "EMLAK KATILIM",
@@ -22803,68 +25187,68 @@
    "buyukluk_tl": 35756799187
   },
   {
-   "sirket": "AZİMUT",
-   "fon": 133,
-   "giris_tl": 2046965123,
-   "cikis_tl": -1107845223,
-   "net_tl": 939119900,
-   "buyukluk_tl": 179902974311
+   "sirket": "AK",
+   "fon": 126,
+   "giris_tl": 4017953755,
+   "cikis_tl": -3073797032,
+   "net_tl": 944156723,
+   "buyukluk_tl": 973853562005
   },
   {
-   "sirket": "AK",
-   "fon": 118,
-   "giris_tl": 4006576060,
-   "cikis_tl": -3071526796,
-   "net_tl": 935049264,
-   "buyukluk_tl": 959267223246
+   "sirket": "AZİMUT",
+   "fon": 133,
+   "giris_tl": 2046965203,
+   "cikis_tl": -1107845226,
+   "net_tl": 939119977,
+   "buyukluk_tl": 179905621921
   },
   {
    "sirket": "DENİZ",
    "fon": 134,
-   "giris_tl": 373168754,
-   "cikis_tl": -1296203109,
-   "net_tl": -923034355,
-   "buyukluk_tl": 530553240411
+   "giris_tl": 373170227,
+   "cikis_tl": -1296203076,
+   "net_tl": -923032849,
+   "buyukluk_tl": 530553458292
   },
   {
    "sirket": "GARANTİ",
-   "fon": 44,
-   "giris_tl": 1450880189,
-   "cikis_tl": -2098608943,
-   "net_tl": -647728754,
-   "buyukluk_tl": 884689074474
+   "fon": 126,
+   "giris_tl": 1457472076,
+   "cikis_tl": -2183129818,
+   "net_tl": -725657742,
+   "buyukluk_tl": 1032931575975
+  },
+  {
+   "sirket": "HSBC",
+   "fon": 30,
+   "giris_tl": 415512825,
+   "cikis_tl": -57902996,
+   "net_tl": 357609829,
+   "buyukluk_tl": 127755819324
   },
   {
    "sirket": "AKTİF",
    "fon": 35,
-   "giris_tl": 747564796,
-   "cikis_tl": -439878398,
-   "net_tl": 307686398,
-   "buyukluk_tl": 33861204569
-  },
-  {
-   "sirket": "HSBC",
-   "fon": 28,
-   "giris_tl": 357728152,
-   "cikis_tl": -57549518,
-   "net_tl": 300178634,
-   "buyukluk_tl": 122604688766
+   "giris_tl": 747569599,
+   "cikis_tl": -440416529,
+   "net_tl": 307153070,
+   "buyukluk_tl": 33853584470
   },
   {
    "sirket": "YAPI KREDİ",
-   "fon": 105,
+   "fon": 113,
    "giris_tl": 2802721888,
-   "cikis_tl": -2518067516,
-   "net_tl": 284654372,
-   "buyukluk_tl": 901578001236
+   "cikis_tl": -2573945203,
+   "net_tl": 228776685,
+   "buyukluk_tl": 921808953754
   },
   {
    "sirket": "FİBA",
    "fon": 30,
    "giris_tl": 79725542,
-   "cikis_tl": -303514885,
-   "net_tl": -223789343,
-   "buyukluk_tl": 81282201962
+   "cikis_tl": -303527902,
+   "net_tl": -223802360,
+   "buyukluk_tl": 81289984664
   },
   {
    "sirket": "NUROL",
@@ -22877,34 +25261,50 @@
   {
    "sirket": "INVEO",
    "fon": 32,
-   "giris_tl": 18915620,
-   "cikis_tl": -180562223,
-   "net_tl": -161646603,
-   "buyukluk_tl": 14024600628
+   "giris_tl": 18915630,
+   "cikis_tl": -180562455,
+   "net_tl": -161646825,
+   "buyukluk_tl": 14025101465
   },
   {
    "sirket": "TEB",
-   "fon": 27,
-   "giris_tl": 375071586,
-   "cikis_tl": -250770522,
-   "net_tl": 124301064,
-   "buyukluk_tl": 167169609884
+   "fon": 67,
+   "giris_tl": 377719925,
+   "cikis_tl": -521868575,
+   "net_tl": -144148650,
+   "buyukluk_tl": 300926149591
   },
   {
    "sirket": "NEO",
-   "fon": 42,
-   "giris_tl": 9388213,
-   "cikis_tl": -132133459,
-   "net_tl": -122745246,
-   "buyukluk_tl": 26772020731
+   "fon": 45,
+   "giris_tl": 9388205,
+   "cikis_tl": -136546743,
+   "net_tl": -127158538,
+   "buyukluk_tl": 29295008752
+  },
+  {
+   "sirket": "VAKIF KATILIM",
+   "fon": 7,
+   "giris_tl": 81497164,
+   "cikis_tl": -208018472,
+   "net_tl": -126521308,
+   "buyukluk_tl": 17561366829
+  },
+  {
+   "sirket": "GOLDEN GLOBAL",
+   "fon": 3,
+   "giris_tl": 0,
+   "cikis_tl": -110345958,
+   "net_tl": -110345958,
+   "buyukluk_tl": 180593641
   },
   {
    "sirket": "ROTA",
    "fon": 51,
-   "giris_tl": 6402393,
-   "cikis_tl": -89818286,
-   "net_tl": -83415893,
-   "buyukluk_tl": 40670560421
+   "giris_tl": 6402394,
+   "cikis_tl": -89818028,
+   "net_tl": -83415634,
+   "buyukluk_tl": 40671043727
   },
   {
    "sirket": "GLOBAL MD",
@@ -22916,19 +25316,19 @@
   },
   {
    "sirket": "İSTANBUL",
-   "fon": 45,
-   "giris_tl": 13240679,
-   "cikis_tl": -61582740,
-   "net_tl": -48342061,
-   "buyukluk_tl": 20284365902
+   "fon": 47,
+   "giris_tl": 13240877,
+   "cikis_tl": -61593688,
+   "net_tl": -48352811,
+   "buyukluk_tl": 20905947058
   },
   {
    "sirket": "QNB",
    "fon": 69,
-   "giris_tl": 226786782,
-   "cikis_tl": -269372539,
-   "net_tl": -42585757,
-   "buyukluk_tl": 503089544923
+   "giris_tl": 226772747,
+   "cikis_tl": -269373008,
+   "net_tl": -42600261,
+   "buyukluk_tl": 503087514027
   },
   {
    "sirket": "PARDUS",
@@ -22936,23 +25336,23 @@
    "giris_tl": 0,
    "cikis_tl": -34694696,
    "net_tl": -34694696,
-   "buyukluk_tl": 4762257150
+   "buyukluk_tl": 4764425904
   },
   {
    "sirket": "OYAK",
-   "fon": 20,
-   "giris_tl": 31279149,
-   "cikis_tl": -60437627,
-   "net_tl": -29158478,
-   "buyukluk_tl": 32713623277
+   "fon": 23,
+   "giris_tl": 31627884,
+   "cikis_tl": -61669036,
+   "net_tl": -30041152,
+   "buyukluk_tl": 35254139459
   },
   {
    "sirket": "ATA",
-   "fon": 20,
+   "fon": 22,
    "giris_tl": 102136,
    "cikis_tl": -28006628,
    "net_tl": -27904492,
-   "buyukluk_tl": 10212980413
+   "buyukluk_tl": 10366783816
   },
   {
    "sirket": "ALLBATROSS",
@@ -22960,7 +25360,7 @@
    "giris_tl": 25562787,
    "cikis_tl": -14803,
    "net_tl": 25547984,
-   "buyukluk_tl": 5155193366
+   "buyukluk_tl": 5155197021
   },
   {
    "sirket": "PHİLLİP",
@@ -22968,15 +25368,15 @@
    "giris_tl": 0,
    "cikis_tl": -18727867,
    "net_tl": -18727867,
-   "buyukluk_tl": 4831584126
+   "buyukluk_tl": 4831562453
   },
   {
    "sirket": "BV",
    "fon": 18,
    "giris_tl": 1745767,
-   "cikis_tl": -18965816,
-   "net_tl": -17220049,
-   "buyukluk_tl": 2443771513
+   "cikis_tl": -18966050,
+   "net_tl": -17220283,
+   "buyukluk_tl": 2443775578
   },
   {
    "sirket": "ASTRA",
@@ -22985,6 +25385,14 @@
    "cikis_tl": -236713,
    "net_tl": 15877922,
    "buyukluk_tl": 21052832499
+  },
+  {
+   "sirket": "ONE",
+   "fon": 19,
+   "giris_tl": 17155883,
+   "cikis_tl": -1678267,
+   "net_tl": 15477616,
+   "buyukluk_tl": 2752806008
   },
   {
    "sirket": "PİRAMİT",
@@ -22997,10 +25405,10 @@
   {
    "sirket": "İNCİR",
    "fon": 3,
-   "giris_tl": 4501,
+   "giris_tl": 4513,
    "cikis_tl": -10231126,
-   "net_tl": -10226625,
-   "buyukluk_tl": 1664744383
+   "net_tl": -10226613,
+   "buyukluk_tl": 1665030977
   },
   {
    "sirket": "STRATEJİ",
@@ -23008,7 +25416,15 @@
    "giris_tl": 256779,
    "cikis_tl": -10214424,
    "net_tl": -9957645,
-   "buyukluk_tl": 3674696761
+   "buyukluk_tl": 3674719115
+  },
+  {
+   "sirket": "KARE",
+   "fon": 15,
+   "giris_tl": 531823,
+   "cikis_tl": -9494563,
+   "net_tl": -8962740,
+   "buyukluk_tl": 1336378523
   },
   {
    "sirket": "TACİRLER",
@@ -23027,20 +25443,28 @@
    "buyukluk_tl": 103981960
   },
   {
+   "sirket": "VEGA",
+   "fon": 4,
+   "giris_tl": 5259074,
+   "cikis_tl": -213694,
+   "net_tl": 5045380,
+   "buyukluk_tl": 13225049469
+  },
+  {
    "sirket": "ÜNLÜ",
    "fon": 16,
    "giris_tl": 2896300,
    "cikis_tl": -7745765,
    "net_tl": -4849465,
-   "buyukluk_tl": 15529061030
+   "buyukluk_tl": 15529033658
   },
   {
    "sirket": "OSMANLI",
    "fon": 19,
-   "giris_tl": 10707125,
-   "cikis_tl": -6338955,
-   "net_tl": 4368170,
-   "buyukluk_tl": 4675000121
+   "giris_tl": 10707585,
+   "cikis_tl": -6338963,
+   "net_tl": 4368622,
+   "buyukluk_tl": 4675974903
   },
   {
    "sirket": "LOGOS",
@@ -23049,6 +25473,14 @@
    "cikis_tl": -2732698,
    "net_tl": -2732698,
    "buyukluk_tl": 3788612
+  },
+  {
+   "sirket": "MEKSA",
+   "fon": 6,
+   "giris_tl": 12382,
+   "cikis_tl": -1788537,
+   "net_tl": -1776155,
+   "buyukluk_tl": 1713370878
   },
   {
    "sirket": "STATECH",
@@ -23064,23 +25496,23 @@
    "giris_tl": 3232,
    "cikis_tl": -1488525,
    "net_tl": -1485293,
-   "buyukluk_tl": 637879325
+   "buyukluk_tl": 637879389
   },
   {
    "sirket": "A1 CAPİTAL",
    "fon": 8,
    "giris_tl": 0,
-   "cikis_tl": -1091250,
-   "net_tl": -1091250,
-   "buyukluk_tl": 137569072
+   "cikis_tl": -1091269,
+   "net_tl": -1091269,
+   "buyukluk_tl": 137650608
   },
   {
    "sirket": "RE-PIE",
    "fon": 25,
-   "giris_tl": 3455737,
-   "cikis_tl": -2563844,
-   "net_tl": 891893,
-   "buyukluk_tl": 1298824706
+   "giris_tl": 3455349,
+   "cikis_tl": -2563837,
+   "net_tl": 891512,
+   "buyukluk_tl": 1298795747
   },
   {
    "sirket": "AHLATCI",
@@ -23094,41 +25526,33 @@
    "sirket": "PERFORM",
    "fon": 9,
    "giris_tl": 743540,
-   "cikis_tl": -1507001,
-   "net_tl": -763461,
-   "buyukluk_tl": 13336585956
+   "cikis_tl": -1505551,
+   "net_tl": -762011,
+   "buyukluk_tl": 13330671165
   },
   {
    "sirket": "EMAA BLUE",
    "fon": 16,
    "giris_tl": 843201,
-   "cikis_tl": -303133,
-   "net_tl": 540068,
-   "buyukluk_tl": 12224497768
-  },
-  {
-   "sirket": "ONE",
-   "fon": 13,
-   "giris_tl": 1229970,
-   "cikis_tl": -1519207,
-   "net_tl": -289237,
-   "buyukluk_tl": 1702330620
+   "cikis_tl": -303090,
+   "net_tl": 540111,
+   "buyukluk_tl": 12226387747
   },
   {
    "sirket": "TRIVE",
-   "fon": 6,
+   "fon": 7,
    "giris_tl": 301169,
-   "cikis_tl": -25472,
-   "net_tl": 275697,
-   "buyukluk_tl": 58871941
+   "cikis_tl": -26459,
+   "net_tl": 274710,
+   "buyukluk_tl": 66061997
   },
   {
    "sirket": "SPARTA",
-   "fon": 4,
+   "fon": 7,
    "giris_tl": 213470,
-   "cikis_tl": 0,
-   "net_tl": 213470,
-   "buyukluk_tl": 245289213
+   "cikis_tl": -34754,
+   "net_tl": 178716,
+   "buyukluk_tl": 714728554
   },
   {
    "sirket": "MARMARA CAPITAL",
@@ -23148,11 +25572,19 @@
   },
   {
    "sirket": "MT",
-   "fon": 19,
+   "fon": 21,
    "giris_tl": 276667,
    "cikis_tl": -183309,
    "net_tl": 93358,
-   "buyukluk_tl": 643590832
+   "buyukluk_tl": 663899160
+  },
+  {
+   "sirket": "BTCTURK",
+   "fon": 2,
+   "giris_tl": 2484,
+   "cikis_tl": -10771,
+   "net_tl": -8287,
+   "buyukluk_tl": 102798069
   },
   {
    "sirket": "FONMAP",
@@ -23161,14 +25593,6 @@
    "cikis_tl": -8028,
    "net_tl": -7998,
    "buyukluk_tl": 74049677
-  },
-  {
-   "sirket": "BTCTURK",
-   "fon": 1,
-   "giris_tl": 6950,
-   "cikis_tl": 0,
-   "net_tl": 6950,
-   "buyukluk_tl": 91903824
   },
   {
    "sirket": "MARMARA CAPİTAL",
@@ -23184,7 +25608,7 @@
    "giris_tl": 0,
    "cikis_tl": 0,
    "net_tl": 0,
-   "buyukluk_tl": 744468452
+   "buyukluk_tl": 744524632
   },
   {
    "sirket": "TRİVE",
@@ -23195,20 +25619,36 @@
    "buyukluk_tl": 1860833
   },
   {
+   "sirket": "TERA",
+   "fon": 4,
+   "giris_tl": 0,
+   "cikis_tl": 0,
+   "net_tl": 0,
+   "buyukluk_tl": 3953550464
+  },
+  {
+   "sirket": "HEDEF",
+   "fon": 25,
+   "giris_tl": 0,
+   "cikis_tl": 0,
+   "net_tl": 0,
+   "buyukluk_tl": 6993908678
+  },
+  {
+   "sirket": "PUSULA",
+   "fon": 5,
+   "giris_tl": 0,
+   "cikis_tl": 0,
+   "net_tl": 0,
+   "buyukluk_tl": 4602885810
+  },
+  {
    "sirket": "AZIMUT",
    "fon": 1,
    "giris_tl": 0,
    "cikis_tl": 0,
    "net_tl": 0,
    "buyukluk_tl": 345143156
-  },
-  {
-   "sirket": "TERA",
-   "fon": 2,
-   "giris_tl": 0,
-   "cikis_tl": 0,
-   "net_tl": 0,
-   "buyukluk_tl": 2735209101
   },
   {
    "sirket": "HAS",
@@ -23220,5 +25660,5 @@
   }
  ],
  "toplam_yatirimci_fon_toplami": 726739,
- "toplam_buyukluk": 585551591907.3201
+ "toplam_buyukluk": 585526312424.8301
 }
