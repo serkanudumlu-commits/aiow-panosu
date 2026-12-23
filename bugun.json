@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-22",
- "onceki": "2026-12-21",
+ "tarih": "2026-12-23",
+ "onceki": "2026-12-22",
  "tasfiye": {
   "veri_veren": 119,
   "onceki_veri_veren": 119,
@@ -8,91 +8,98 @@
   "nav_cokusu": [],
   "en_buyuk_fiyat_hareketi": [
    {
-    "kod": "HPH",
-    "sirket": "HEDEF",
-    "degisim": 0.1898,
-    "fiyat": 0.007358,
-    "onceki_buyukluk_tl": 10207496
-   },
-   {
     "kod": "DFI",
     "sirket": "ATLAS",
-    "degisim": -0.061,
-    "fiyat": 0.237167,
-    "onceki_buyukluk_tl": 1258959590
+    "degisim": -0.0589,
+    "fiyat": 0.223208,
+    "onceki_buyukluk_tl": 1182206306
    },
    {
     "kod": "PHB",
     "sirket": "PUSULA",
-    "degisim": -0.0381,
-    "fiyat": 0.240202,
-    "onceki_buyukluk_tl": 1314253593
+    "degisim": -0.0457,
+    "fiyat": 0.229214,
+    "onceki_buyukluk_tl": 1264139104
+   },
+   {
+    "kod": "HPH",
+    "sirket": "HEDEF",
+    "degisim": 0.019,
+    "fiyat": 0.007498,
+    "onceki_buyukluk_tl": 12144429
    },
    {
     "kod": "PBH",
     "sirket": "PUSULA",
-    "degisim": 0.0094,
-    "fiyat": 0.000643,
-    "onceki_buyukluk_tl": 1528330
+    "degisim": 0.0093,
+    "fiyat": 0.000649,
+    "onceki_buyukluk_tl": 1542373
    },
    {
     "kod": "HYV",
     "sirket": "HEDEF",
-    "degisim": 0.0091,
-    "fiyat": 0.001217,
-    "onceki_buyukluk_tl": 1116628
+    "degisim": 0.009,
+    "fiyat": 0.001228,
+    "onceki_buyukluk_tl": 1126823
    }
   ],
   "mikro_fon_sayisi": 32,
   "mikro_esik_tl": 1000000,
-  "ortak_fonlar_buyukluk_tl": 78586619930,
-  "ortak_fonlar_onceki_buyukluk_tl": 79042251307
+  "ortak_fonlar_buyukluk_tl": 78449530036,
+  "ortak_fonlar_onceki_buyukluk_tl": 78586619930
  },
  "aktif": {
   "n": 1891,
   "giris": [
    {
-    "kod": "KKT",
-    "unvan": "KUVEYT TÜRK PORTFÖY İKİNCİ KISA VADELİ KATILIM SERBEST (TL) FON",
-    "akis_tl": 10026364273,
-    "buyukluk_tl": 65980166804.71
-   },
-   {
     "kod": "GJH",
     "unvan": "GARANTİ PORTFÖY PARA PİYASASI SERBEST (TL) FON",
-    "akis_tl": 2821703972,
-    "buyukluk_tl": 84417069437.51
+    "akis_tl": 13208216467,
+    "buyukluk_tl": 97710653801.25
    },
    {
-    "kod": "YA1",
-    "unvan": "YAPI KREDİ PORTFÖY BİRİNCİ SERBEST FON",
-    "akis_tl": 2045581701,
-    "buyukluk_tl": 46153737461.72
+    "kod": "ALE",
+    "unvan": "AK PORTFÖY PARA PİYASASI (TL) FONU",
+    "akis_tl": 9914972554,
+    "buyukluk_tl": 90667041665.64
+   },
+   {
+    "kod": "KKT",
+    "unvan": "KUVEYT TÜRK PORTFÖY İKİNCİ KISA VADELİ KATILIM SERBEST (TL) FON",
+    "akis_tl": 6115185596,
+    "buyukluk_tl": 72160142818.64
    }
   ],
   "cikis": [
    {
-    "kod": "PTE",
-    "unvan": "TEB PORTFÖY BİRİNCİ PARA PİYASASI SERBEST (TL) FON",
-    "akis_tl": -9031344013,
-    "buyukluk_tl": 47390713355.93
+    "kod": "GAL",
+    "unvan": "GARANTİ PORTFÖY İKİNCİ PARA PİYASASI (TL) FONU",
+    "akis_tl": -13586442584,
+    "buyukluk_tl": 65677644036.14
    },
    {
-    "kod": "ZBJ",
-    "unvan": "ZİRAAT PORTFÖY BAŞAK PARA PİYASASI (TL) FONU",
-    "akis_tl": -8814360707,
-    "buyukluk_tl": 46954989763.04
+    "kod": "YTY",
+    "unvan": "YAPI KREDİ PORTFÖY TARABYA SERBEST (DÖVİZ-AVRO) FON",
+    "akis_tl": -7080788836,
+    "buyukluk_tl": 135354174800.41
    },
    {
-    "kod": "BGP",
-    "unvan": "AK PORTFÖY ÜÇÜNCÜ PARA PİYASASI (TL) FONU",
-    "akis_tl": -5062337490,
-    "buyukluk_tl": 64446791517.87
+    "kod": "KSY",
+    "unvan": "YAPI KREDİ PORTFÖY PY KANDİLLİ SERBEST ÖZEL FON",
+    "akis_tl": -2117858313,
+    "buyukluk_tl": 4096539957.41
    }
   ],
   "not": "Akış = pay farkı × fiyat; türetilmiş değerdir, doğrulanmış nakit akışı değildir."
  },
  "gecmis": [
+  {
+   "tarih": "2026-12-23",
+   "veri_veren": 119,
+   "yeni_sifir": 0,
+   "nav_cokusu": 0,
+   "buyukluk_degisimi_tl": -137089894
+  },
   {
    "tarih": "2026-12-22",
    "veri_veren": 119,
@@ -155,13 +162,6 @@
    "yeni_sifir": 0,
    "nav_cokusu": 0,
    "buyukluk_degisimi_tl": 63211359
-  },
-  {
-   "tarih": "2026-12-09",
-   "veri_veren": 119,
-   "yeni_sifir": 0,
-   "nav_cokusu": 0,
-   "buyukluk_degisimi_tl": 20776151
   }
  ]
 }
