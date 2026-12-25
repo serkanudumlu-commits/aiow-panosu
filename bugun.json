@@ -1,98 +1,296 @@
 {
- "tarih": "2026-12-24",
- "onceki": "2026-12-23",
+ "tarih": "2026-12-25",
+ "onceki": "2026-12-24",
  "tasfiye": {
-  "veri_veren": 119,
+  "veri_veren": 81,
   "onceki_veri_veren": 119,
-  "yeni_sifir": [],
-  "nav_cokusu": [],
-  "en_buyuk_fiyat_hareketi": [
+  "yeni_sifir": [
+   {
+    "kod": "PBH",
+    "sirket": "PUSULA",
+    "son_buyukluk_tl": 1570491
+   },
+   {
+    "kod": "PDG",
+    "sirket": "PUSULA",
+    "son_buyukluk_tl": 700084
+   },
+   {
+    "kod": "PGH",
+    "sirket": "PUSULA",
+    "son_buyukluk_tl": 387642700
+   },
    {
     "kod": "PHB",
     "sirket": "PUSULA",
-    "degisim": -0.0799,
-    "fiyat": 0.2109,
-    "onceki_buyukluk_tl": 1206309377
+    "son_buyukluk_tl": 1109926716
+   },
+   {
+    "kod": "PKD",
+    "sirket": "PUSULA",
+    "son_buyukluk_tl": 2911918
    },
    {
     "kod": "PKM",
     "sirket": "PUSULA",
-    "degisim": -0.0491,
-    "fiyat": 0.883649,
-    "onceki_buyukluk_tl": 290309499
+    "son_buyukluk_tl": 276048061
+   },
+   {
+    "kod": "PKZ",
+    "sirket": "PUSULA",
+    "son_buyukluk_tl": 3800453896
+   },
+   {
+    "kod": "PNU",
+    "sirket": "PUSULA",
+    "son_buyukluk_tl": 16651741810
+   },
+   {
+    "kod": "PRY",
+    "sirket": "PUSULA",
+    "son_buyukluk_tl": 37157641368
+   },
+   {
+    "kod": "DUH",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 5364689
+   },
+   {
+    "kod": "FNT",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 4129860
+   },
+   {
+    "kod": "HAT",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 114433
+   },
+   {
+    "kod": "HBV",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 978788
+   },
+   {
+    "kod": "HDA",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 7559209
+   },
+   {
+    "kod": "HDH",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 23481658
+   },
+   {
+    "kod": "HDK",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 75924
+   },
+   {
+    "kod": "HEH",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 13073
+   },
+   {
+    "kod": "HFI",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 2276148
+   },
+   {
+    "kod": "HGH",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 21426
+   },
+   {
+    "kod": "HGJ",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 489751
+   },
+   {
+    "kod": "HIM",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 18408231
+   },
+   {
+    "kod": "HKJ",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 51818987
+   },
+   {
+    "kod": "HKM",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 744249
+   },
+   {
+    "kod": "HKP",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 3611163
+   },
+   {
+    "kod": "HLR",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 2212509
+   },
+   {
+    "kod": "HMK",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 417955
+   },
+   {
+    "kod": "HMV",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 684625
+   },
+   {
+    "kod": "HPF",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 334120
+   },
+   {
+    "kod": "HPI",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 1075631
+   },
+   {
+    "kod": "HPL",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 2699291
+   },
+   {
+    "kod": "HPZ",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 444224
+   },
+   {
+    "kod": "HVA",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 1852254
+   },
+   {
+    "kod": "HVB",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 88417816
+   },
+   {
+    "kod": "HVC",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 4317254
+   },
+   {
+    "kod": "HYV",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 1147251
    },
    {
     "kod": "HPH",
     "sirket": "HEDEF",
-    "degisim": 0.0208,
-    "fiyat": 0.007654,
-    "onceki_buyukluk_tl": 12375700
+    "son_buyukluk_tl": 12633401
+   },
+   {
+    "kod": "NFK",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 47826109
+   },
+   {
+    "kod": "KSA",
+    "sirket": "HEDEF",
+    "son_buyukluk_tl": 79145554
+   }
+  ],
+  "nav_cokusu": [],
+  "en_buyuk_fiyat_hareketi": [
+   {
+    "kod": "OHI",
+    "sirket": "PARDUS",
+    "degisim": 0.0092,
+    "fiyat": 0.00011,
+    "onceki_buyukluk_tl": 1077396
+   },
+   {
+    "kod": "POU",
+    "sirket": "PARDUS",
+    "degisim": 0.0077,
+    "fiyat": 0.000654,
+    "onceki_buyukluk_tl": 1716033
    },
    {
     "kod": "DFI",
     "sirket": "ATLAS",
-    "degisim": 0.0144,
-    "fiyat": 0.226415,
-    "onceki_buyukluk_tl": 1112625683
+    "degisim": -0.0053,
+    "fiyat": 0.225205,
+    "onceki_buyukluk_tl": 1128613141
    },
    {
-    "kod": "PBH",
-    "sirket": "PUSULA",
-    "degisim": 0.0092,
-    "fiyat": 0.000655,
-    "onceki_buyukluk_tl": 1556424
+    "kod": "PKU",
+    "sirket": "PARDUS",
+    "degisim": 0.0052,
+    "fiyat": 0.002328,
+    "onceki_buyukluk_tl": 1263707
+   },
+   {
+    "kod": "DHI",
+    "sirket": "PARDUS",
+    "degisim": 0.0047,
+    "fiyat": 0.000213,
+    "onceki_buyukluk_tl": 1120891
    }
   ],
-  "mikro_fon_sayisi": 32,
+  "mikro_fon_sayisi": 20,
   "mikro_esik_tl": 1000000,
-  "ortak_fonlar_buyukluk_tl": 78280267819,
-  "ortak_fonlar_onceki_buyukluk_tl": 78449530036
+  "ortak_fonlar_buyukluk_tl": 18523661277,
+  "ortak_fonlar_onceki_buyukluk_tl": 18529335192
  },
  "aktif": {
-  "n": 1890,
+  "n": 1218,
   "giris": [
    {
-    "kod": "PUC",
-    "unvan": "AK PORTFÖY BİRİNCİ KISA VADELİ SERBEST (TL)  FON",
-    "akis_tl": 6034694202,
-    "buyukluk_tl": 41837452173.24
-   },
-   {
-    "kod": "ILH",
-    "unvan": "İŞ PORTFÖY BİRİNCİ PARA PİYASASI SERBEST (TL) FON",
-    "akis_tl": 5006214084,
-    "buyukluk_tl": 110490801784.13
-   },
-   {
-    "kod": "BGP",
-    "unvan": "AK PORTFÖY ÜÇÜNCÜ PARA PİYASASI (TL) FONU",
-    "akis_tl": 4893046435,
-    "buyukluk_tl": 69336640877.39
-   }
-  ],
-  "cikis": [
-   {
-    "kod": "ALE",
-    "unvan": "AK PORTFÖY PARA PİYASASI (TL) FONU",
-    "akis_tl": -10020184556,
-    "buyukluk_tl": 80735233480.83
-   },
-   {
-    "kod": "KKT",
-    "unvan": "KUVEYT TÜRK PORTFÖY İKİNCİ KISA VADELİ KATILIM SERBEST (TL) FON",
-    "akis_tl": -4763469365,
-    "buyukluk_tl": 67468459176.53
+    "kod": "PTE",
+    "unvan": "TEB PORTFÖY BİRİNCİ PARA PİYASASI SERBEST (TL) FON",
+    "akis_tl": 9528468351,
+    "buyukluk_tl": 57448552779.77
    },
    {
     "kod": "ONK",
     "unvan": "AK PORTFÖY ONİKİNCİ SERBEST (DÖVİZ-AVRO) FON",
-    "akis_tl": -4504005525,
-    "buyukluk_tl": 90787153455.24
+    "akis_tl": 5382426476,
+    "buyukluk_tl": 96214088629.67
+   },
+   {
+    "kod": "YTY",
+    "unvan": "YAPI KREDİ PORTFÖY TARABYA SERBEST (DÖVİZ-AVRO) FON",
+    "akis_tl": 3660977883,
+    "buyukluk_tl": 135913891592.71
+   }
+  ],
+  "cikis": [
+   {
+    "kod": "TZL",
+    "unvan": "ZİRAAT PORTFÖY PARA PİYASASI (TL) FONU",
+    "akis_tl": -2289627866,
+    "buyukluk_tl": 86011066389.86
+   },
+   {
+    "kod": "GJH",
+    "unvan": "GARANTİ PORTFÖY PARA PİYASASI SERBEST (TL) FON",
+    "akis_tl": -2180258624,
+    "buyukluk_tl": 96240625810.04
+   },
+   {
+    "kod": "PAL",
+    "unvan": "AK PORTFÖY ALTINCI SERBEST(DÖVİZ) FON",
+    "akis_tl": -1664432371,
+    "buyukluk_tl": 148359306463.18
    }
   ],
   "not": "Akış = pay farkı × fiyat; türetilmiş değerdir, doğrulanmış nakit akışı değildir."
  },
  "gecmis": [
+  {
+   "tarih": "2026-12-25",
+   "veri_veren": 81,
+   "yeni_sifir": 38,
+   "nav_cokusu": 0,
+   "buyukluk_degisimi_tl": -5673914
+  },
   {
    "tarih": "2026-12-24",
    "veri_veren": 119,
@@ -155,13 +353,6 @@
    "yeni_sifir": 0,
    "nav_cokusu": 0,
    "buyukluk_degisimi_tl": -77660933
-  },
-  {
-   "tarih": "2026-12-11",
-   "veri_veren": 119,
-   "yeni_sifir": 0,
-   "nav_cokusu": 0,
-   "buyukluk_degisimi_tl": -4193567
   }
  ]
 }

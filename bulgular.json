@@ -8,7 +8,7 @@
   {
    "baslik": "Sıfıra düşen fonlar",
    "link": "zaman.html#sifir",
-   "metin": "129 tasfiye fonundan 10 tanesi TEFAS'ta sıfır satır döndürüyor; ilk sıfır gün 2026-09-15, son 2026-10-06. Sıfırlar fon fon farklı günlerde başlamış, tek bir günde değil."
+   "metin": "129 tasfiye fonundan 48 tanesi TEFAS'ta sıfır satır döndürüyor; ilk sıfır gün 2026-09-15, son 2026-12-25. Sıfırlar fon fon farklı günlerde başlamış, tek bir günde değil."
   },
   {
    "baslik": "Pusula büyüklüğü karar öncesi düştü",
@@ -46,9 +46,9 @@
    "metin": "Karardan önce yatırımcı sayısı değişen 97 fonda ardışık gün çiftlerinin %54'inde yatırımcı sayısı aynıydı; karardan sonra %99'inde aynı, pay sayısı %99'inde aynı. Yatırımcı sayısının son değiştiği gün çoğu fonda 17–22 Eylül. Bu yüzden karardan sonraki büyüklük değişimi neredeyse tamamen fiyat etkisidir; yatırımcı ve pay sütunları bu dönemde güncellenmiyor görünüyor."
   },
   {
-   "baslik": "Tasfiye dışı en büyük göreli hareket: KHP",
+   "baslik": "Tasfiye dışı en büyük göreli hareket: PTE",
    "link": "akis.html",
-   "metin": "2026-12-24 gününde KHP (KUVEYT TÜRK PORTFÖY PAYLAŞIMLI HESAP PARA PİYASASI KATILIM FONU) fonunda türetilmiş net giriş 1,2 mlr TL: pay sayısı %19,4 arttı, yatırımcı sayısı +46 değişti (441 yatırımcı). Pay hareketi büyük, yatırımcı sayısı değişimi küçükse hareket az sayıda büyük hesapta yoğunlaşmış olabilir; bu veriden bilinmez. Büyüklüğü 5 mlr TL üstü fonlar arasından seçilir."
+   "metin": "2026-12-25 gününde PTE (TEB PORTFÖY BİRİNCİ PARA PİYASASI SERBEST (TL) FON) fonunda türetilmiş net giriş 9,5 mlr TL: pay sayısı %19,9 arttı, yatırımcı sayısı -10 değişti (4.147 yatırımcı). Pay hareketi büyük, yatırımcı sayısı değişimi küçükse hareket az sayıda büyük hesapta yoğunlaşmış olabilir; bu veriden bilinmez. Büyüklüğü 5 mlr TL üstü fonlar arasından seçilir."
   }
  ],
  "sinirlar": [
