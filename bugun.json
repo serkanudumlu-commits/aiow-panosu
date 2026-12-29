@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-25",
- "onceki": "2026-12-24",
+ "tarih": "2026-12-28",
+ "onceki": "2026-12-25",
  "tasfiye": {
   "veri_veren": 119,
   "onceki_veri_veren": 119,
@@ -10,89 +10,96 @@
    {
     "kod": "PHB",
     "sirket": "PUSULA",
-    "degisim": 0.0724,
-    "fiyat": 0.226172,
-    "onceki_buyukluk_tl": 1109926716
+    "degisim": -0.0297,
+    "fiyat": 0.219462,
+    "onceki_buyukluk_tl": 1190299226
+   },
+   {
+    "kod": "HYV",
+    "sirket": "HEDEF",
+    "degisim": 0.0264,
+    "fiyat": 0.001283,
+    "onceki_buyukluk_tl": 1157483
    },
    {
     "kod": "HPH",
     "sirket": "HEDEF",
-    "degisim": 0.0182,
-    "fiyat": 0.007793,
-    "onceki_buyukluk_tl": 12633401
-   },
-   {
-    "kod": "HIM",
-    "sirket": "HEDEF",
-    "degisim": 0.0151,
-    "fiyat": 0.276753,
-    "onceki_buyukluk_tl": 18408231
+    "degisim": 0.0262,
+    "fiyat": 0.007997,
+    "onceki_buyukluk_tl": 12862403
    },
    {
     "kod": "PBH",
     "sirket": "PUSULA",
-    "degisim": 0.0092,
-    "fiyat": 0.000661,
-    "onceki_buyukluk_tl": 1570491
+    "degisim": 0.0257,
+    "fiyat": 0.000678,
+    "onceki_buyukluk_tl": 1584574
    },
    {
-    "kod": "OHI",
+    "kod": "POU",
     "sirket": "PARDUS",
-    "degisim": 0.0092,
-    "fiyat": 0.00011,
-    "onceki_buyukluk_tl": 1077396
+    "degisim": 0.0214,
+    "fiyat": 0.000668,
+    "onceki_buyukluk_tl": 1728653
    }
   ],
   "mikro_fon_sayisi": 32,
   "mikro_esik_tl": 1000000,
-  "ortak_fonlar_buyukluk_tl": 78356482078,
-  "ortak_fonlar_onceki_buyukluk_tl": 78280267819
+  "ortak_fonlar_buyukluk_tl": 78301706677,
+  "ortak_fonlar_onceki_buyukluk_tl": 78356482078
  },
  "aktif": {
-  "n": 1888,
+  "n": 1889,
   "giris": [
    {
-    "kod": "PTE",
-    "unvan": "TEB PORTFÖY BİRİNCİ PARA PİYASASI SERBEST (TL) FON",
-    "akis_tl": 9528468351,
-    "buyukluk_tl": 57448552779.77
+    "kod": "KHP",
+    "unvan": "KUVEYT TÜRK PORTFÖY PAYLAŞIMLI HESAP PARA PİYASASI KATILIM FONU",
+    "akis_tl": 6614396752,
+    "buyukluk_tl": 13740511160.27
    },
    {
-    "kod": "KKT",
-    "unvan": "KUVEYT TÜRK PORTFÖY İKİNCİ KISA VADELİ KATILIM SERBEST (TL) FON",
-    "akis_tl": 6175498373,
-    "buyukluk_tl": 73712812756.36
+    "kod": "PUC",
+    "unvan": "AK PORTFÖY BİRİNCİ KISA VADELİ SERBEST (TL)  FON",
+    "akis_tl": 1563373421,
+    "buyukluk_tl": 43840639028.02
    },
    {
-    "kod": "ONK",
-    "unvan": "AK PORTFÖY ONİKİNCİ SERBEST (DÖVİZ-AVRO) FON",
-    "akis_tl": 5382426476,
-    "buyukluk_tl": 96214088629.67
+    "kod": "YLB",
+    "unvan": "YAPI KREDİ PORTFÖY PARA PİYASASI FONU",
+    "akis_tl": 1196195623,
+    "buyukluk_tl": 115888206567.29
    }
   ],
   "cikis": [
    {
-    "kod": "TZL",
-    "unvan": "ZİRAAT PORTFÖY PARA PİYASASI (TL) FONU",
-    "akis_tl": -2289627866,
-    "buyukluk_tl": 86011066389.86
+    "kod": "KKT",
+    "unvan": "KUVEYT TÜRK PORTFÖY İKİNCİ KISA VADELİ KATILIM SERBEST (TL) FON",
+    "akis_tl": -12146476456,
+    "buyukluk_tl": 61793382352.59
    },
    {
-    "kod": "GJH",
-    "unvan": "GARANTİ PORTFÖY PARA PİYASASI SERBEST (TL) FON",
-    "akis_tl": -2180258624,
-    "buyukluk_tl": 96240625810.04
+    "kod": "YPT",
+    "unvan": "YAPI KREDİ PORTFÖY PARA PİYASASI SERBEST (TL) FON",
+    "akis_tl": -2089645156,
+    "buyukluk_tl": 105494946337.41
    },
    {
-    "kod": "PAL",
-    "unvan": "AK PORTFÖY ALTINCI SERBEST(DÖVİZ) FON",
-    "akis_tl": -1664432371,
-    "buyukluk_tl": 148359306463.18
+    "kod": "PVK",
+    "unvan": "ALBARAKA PORTFÖY KISA VADELİ KATILIM SERBEST (TL) FON",
+    "akis_tl": -1659888355,
+    "buyukluk_tl": 34099531908.55
    }
   ],
   "not": "Akış = pay farkı × fiyat; türetilmiş değerdir, doğrulanmış nakit akışı değildir."
  },
  "gecmis": [
+  {
+   "tarih": "2026-12-28",
+   "veri_veren": 119,
+   "yeni_sifir": 0,
+   "nav_cokusu": 0,
+   "buyukluk_degisimi_tl": -54775401
+  },
   {
    "tarih": "2026-12-25",
    "veri_veren": 119,
@@ -155,13 +162,6 @@
    "yeni_sifir": 0,
    "nav_cokusu": 0,
    "buyukluk_degisimi_tl": 199004763
-  },
-  {
-   "tarih": "2026-12-14",
-   "veri_veren": 119,
-   "yeni_sifir": 0,
-   "nav_cokusu": 0,
-   "buyukluk_degisimi_tl": -77660933
   }
  ]
 }
